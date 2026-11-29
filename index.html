@@ -179,6 +179,18 @@
   @media (max-width:960px){.steps{grid-template-columns:1fr}}
   @media (max-width:640px){.controls-strip{padding:6px}.how{padding:72px 0}}
 
+  /* Who it is for */
+  .who{background:var(--paper);padding:88px 0}
+  .who .intro{color:var(--muted);max-width:680px;margin-bottom:44px;font-size:17.5px}
+  .who-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .who h3{font-size:22px;margin-bottom:6px}
+  .who .group-note{color:var(--muted);margin-bottom:10px}
+  .who-row{border-top:1px solid var(--hairline);padding:18px 0}
+  .who-row .lead{display:block;font-weight:800;font-size:1.06rem;margin-bottom:4px}
+  .who-row p{color:var(--muted)}
+  @media (max-width:960px){.who-grid{grid-template-columns:1fr}}
+  @media (max-width:640px){.who{padding:64px 0}}
+
   /* For racers */
   .racers{background:var(--navy);color:#fff;padding:72px 0}
   .racers .rule{width:48px;height:2px;background:var(--gold);margin-bottom:26px}
@@ -274,18 +286,18 @@
     <nav>
       <a href="#how">How it works</a>
       <a href="#app">What it does</a>
-      <a href="#racers">For racers</a>
+      <a href="#who">Who it is for</a>
       <a href="#roadmap">Coming next</a>
-      <a class="shopbtn" href="shop/">Shop</a>
+      <a class="shopbtn" href="shop/">Buy</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
     <a href="#how">How it works</a>
     <a href="#app">What it does</a>
-    <a href="#racers">For racers</a>
+    <a href="#who">Who it is for</a>
     <a href="#roadmap">Coming next</a>
-    <a class="mshop" href="shop/">Get DayLink</a>
+    <a class="mshop" href="shop/">Buy DayLink</a>
   </div>
 </header>
 
@@ -367,6 +379,48 @@
     </div>
     <div class="controls-strip">
       <img src="assets/crop-controls.jpg" alt="The DayLink controls: Connect, Stop, and Disconnect and Reboot">
+    </div>
+  </div>
+</section>
+
+<section class="who" id="who">
+  <div class="wrap">
+    <span class="eyebrow plain">Who it is for</span>
+    <h2>Racers are not the only ones the weather grounds</h2>
+    <p class="intro">Anyone who flies loses days to the elements. What those days cost you depends on how you fly, and every kind of pilot pays for them in a different way.</p>
+    <div class="who-grid">
+      <div>
+        <h3>Cinematic flyers</h3>
+        <p class="group-note">For pilots whose flights end up on screen.</p>
+        <div class="who-row">
+          <span class="lead">Rehearse the shot</span>
+          <p>Work out the line, the pace, and the reveal in the sim before the day it has to be right. Arrive already knowing how the shot flies.</p>
+        </div>
+        <div class="who-row">
+          <span class="lead">Keep the smooth touch</span>
+          <p>Slow, steady stick work is a perishable skill. Desk reps keep your hands smooth for the flights people will actually watch.</p>
+        </div>
+        <div class="who-row">
+          <span class="lead">Try the bold line safely</span>
+          <p>The gap you would never risk a camera ship on can be flown a hundred times in the sim, until you know exactly where it bites.</p>
+        </div>
+      </div>
+      <div>
+        <h3>Hobbyists</h3>
+        <p class="group-note">For pilots who fly because it is fun.</p>
+        <div class="who-row">
+          <span class="lead">Fly on your schedule</span>
+          <p>Ten free minutes at the desk is a real session now. No packing the car, no drive to the field, no watching the sky and hoping.</p>
+        </div>
+        <div class="who-row">
+          <span class="lead">Crash for free</span>
+          <p>Every lesson costs parts when you learn it outdoors. In the sim the same lesson costs nothing, and nothing waits on shipping.</p>
+        </div>
+        <div class="who-row">
+          <span class="lead">Stay warm between flights</span>
+          <p>Skills fade during long grounded stretches, and coming back rusty takes the fun out of it. A little regular practice keeps the hobby fun.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
