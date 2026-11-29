@@ -52,10 +52,17 @@
   button.apply:hover{background:#eef3fa}
   .msg{min-height:22px;margin-top:10px;font-size:14px}
   .msg.ok{color:var(--good)} .msg.err{color:var(--bad)}
-  .download{display:none;margin-top:18px;width:100%;font:inherit;font-size:17px;
+  .result{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:18px}
+  .download{display:block;width:100%;font:inherit;font-size:17px;text-align:center;
             font-weight:700;padding:15px;border:0;border-radius:12px;cursor:pointer;
-            background:var(--blue);color:#fff}
+            background:var(--blue);color:#fff;text-decoration:none}
   .download:hover{background:var(--navy)}
+  .steps{margin-top:20px}
+  .steps h3{font-size:14px;letter-spacing:1.6px;text-transform:uppercase;
+            color:var(--muted);margin:0 0 10px}
+  .steps ol{margin:0;padding-left:22px}
+  .steps li{margin-bottom:8px}
+  .steps .readme-note{color:var(--muted);font-size:14px;margin-top:12px}
   .fineprint{color:var(--muted);font-size:13px;margin-top:16px}
   .fineprint a{color:var(--blue)}
   footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
@@ -99,12 +106,19 @@
     <div class="coderow">
       <input id="code" type="text" placeholder="Discount code" autocomplete="off"
              autocapitalize="none" spellcheck="false">
-      <button class="apply" id="applyBtn" type="button">Apply code</button>
+      <button class="apply" id="applyBtn" type="button">Apply Code</button>
     </div>
     <div class="msg" id="msg"></div>
-    <button class="download" id="downloadBtn" type="button">Download</button>
+    <div class="result" id="result">
+      <a class="download" id="downloadBtn" href="#" download>Download</a>
+      <div class="steps">
+        <h3>Then, in plain steps</h3>
+        <ol id="stepsList"></ol>
+        <p class="readme-note">The README inside the folder covers the rest, including how to uninstall.</p>
+      </div>
+    </div>
     <p class="fineprint">License is good for up to 3 of your own computers.
-       No code? <a href="../shop/">Buy DayLink for $29</a> —
+       No code? <a href="../#shop">Buy DayLink for $29</a> —
        30 day refunds, no questions.</p>
   </div>
 
@@ -119,22 +133,42 @@ const FILES = {
   mac: { file: "DayLink-Mac-Installer.zip",    label: "Download DayLink for Mac" },
   win: { file: "DayLink-Windows-Installer-Package.zip", label: "Download the Windows package" }
 };
+const STEPS = {
+  mac: [
+    "Unzip the download and open the DayLink for Mac folder.",
+    "Double click Install-DayLink-Mac. If macOS stops it, right click it, choose Open, then Open again.",
+    "When the install finishes, DayLink opens on its own. Plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
+  ],
+  win: [
+    "Unzip the download and open the DayLink for Windows folder.",
+    "Double click install. If SmartScreen appears, choose More info, then Run anyway.",
+    "When the install finishes, plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, and click Connect."
+  ]
+};
 let version = null, codeOk = false;
 
 const $ = id => document.getElementById(id);
 function refresh(){
-  const btn = $("downloadBtn");
+  const panel = $("result");
   if (version && codeOk){
+    const btn = $("downloadBtn");
     btn.textContent = FILES[version].label;
-    btn.style.display = "block";
+    btn.setAttribute("href", FILES[version].file);
+    $("stepsList").innerHTML = STEPS[version].map(s => "<li>" + s + "</li>").join("");
+    panel.style.display = "block";
   } else {
-    btn.style.display = "none";
+    panel.style.display = "none";
   }
 }
 function pick(v){
   version = v;
   $("card-mac").classList.toggle("sel", v === "mac");
   $("card-win").classList.toggle("sel", v === "win");
+  if (codeOk){
+    const msg = $("msg");
+    msg.className = "msg ok";
+    msg.textContent = "Code applied — this one is on us. Your download and the steps are below.";
+  }
   refresh();
 }
 $("card-mac").addEventListener("click", () => pick("mac"));
@@ -154,7 +188,9 @@ async function apply(){
     const now = $("nowPrice");
     now.textContent = "$0.00"; now.classList.add("free");
     msg.className = "msg ok";
-    msg.textContent = "Code applied — this one is on us. Pick your version and download.";
+    msg.textContent = version
+      ? "Code applied — this one is on us. Your download and the steps are below."
+      : "Code applied — this one is on us. Pick your version above and your download will appear here.";
   } else {
     codeOk = false;
     $("wasPrice").textContent = "";
@@ -167,9 +203,6 @@ async function apply(){
 }
 $("applyBtn").addEventListener("click", apply);
 $("code").addEventListener("keydown", e => { if (e.key === "Enter") apply(); });
-$("downloadBtn").addEventListener("click", () => {
-  if (version && codeOk) window.location.href = FILES[version].file;
-});
 </script>
 </body>
 </html>
