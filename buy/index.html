@@ -41,6 +41,7 @@
        background:var(--paper);color:var(--ink);line-height:1.55}
   .wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
   header{display:flex;align-items:center;gap:12px}
+    .brandlink{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
   header img{height:52px;width:auto}
   .wordmark{font-size:26px;font-weight:700;letter-spacing:.2px;color:var(--navy)}
   .wordmark .dot{color:var(--gold)}
@@ -96,8 +97,10 @@
 <body>
 <div class="wrap">
   <header>
-    <img src="../assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
-    <div class="wordmark">DayLink<span class="dot">.</span></div>
+    <a class="brandlink" href="../" aria-label="DayLink home">
+      <img src="../assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+      <span class="wordmark">DayLink<span class="dot">.</span></span>
+    </a>
     
   </header>
 
