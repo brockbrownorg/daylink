@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The DayLink Blog — practice, weather, gear, racing, and the hobby</title>
+<meta name="description" content="Fifty short reads for FPV pilots: simulator practice, grounded day plans, goggles and desk gear, racing craft, and cinematic and hobby flying.">
+<link rel="canonical" href="https://daylink.brockbrown.org/blog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DayLink by DayOneJourneys">
+<meta property="og:title" content="The DayLink Blog — reading for grounded days">
+<meta property="og:description" content="Fifty short, practical reads for FPV pilots, across practice, weather, gear, racing, and the hobby.">
+<meta property="og:url" content="https://daylink.brockbrown.org/blog/">
+<meta property="og:image" content="https://daylink.brockbrown.org/assets/hero-shot.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../assets/DayLink-icon.png">
+<style>
+  :root{--paper:#FAFAF7;--white:#FFFFFF;--tint:#F2F6FA;--cool:#F5F8FA;--ink:#12141D;--muted:#51606F;--hairline:#E7E8E8;--navy:#00345C;--blue:#2C5FA3;--gold:#E8A33D;--gold-tint:#FBF0DC;--navy-soft:#DCE8F2}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:16.5px;line-height:1.65}
+  img{max-width:100%} a{color:var(--blue)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--hairline)}
+  .nav{display:flex;align-items:center;gap:12px;min-height:72px}
+  .nav img.logo{height:44px;width:auto;object-fit:contain}
+  .nav .brand{font-size:26px;font-weight:800;letter-spacing:-.01em;line-height:1;color:var(--ink)}
+  .nav .brand .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-left:3px}
+  .nav nav{margin-left:auto;display:flex;align-items:center;gap:26px}
+  .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;white-space:nowrap}
+  .nav nav a:hover{color:var(--blue)} .nav nav a.here{color:var(--blue)}
+  .nav nav a.shopbtn{background:var(--gold);color:var(--ink);font-weight:700;padding:10px 20px;border-radius:9px}
+  .nav nav a.shopbtn:hover{background:#d18f24;color:var(--ink)}
+  .menu-btn{display:none;margin-left:auto;background:none;border:0;padding:10px;cursor:pointer}
+  .menu-btn span{display:block;width:26px;height:3px;border-radius:2px;background:var(--ink)}
+  .menu-btn span + span{margin-top:5px}
+  .mobile-menu{display:none;border-top:1px solid var(--hairline);background:#fff;padding:6px 24px 14px}
+  .mobile-menu a{display:block;padding:13px 2px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hairline);font-size:1.02rem}
+  .mobile-menu a:last-child{border-bottom:0}
+  .mobile-menu a.mshop{color:var(--blue);font-weight:700}
+  .mobile-menu.open{display:block}
+  @media (max-width:900px){.nav nav{display:none}.menu-btn{display:block}}
+  @media (max-width:640px){.nav img.logo{height:36px}.nav .brand{font-size:22px}.nav .brand .dot{width:6px;height:6px}}
+  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--gold-tint);color:var(--navy);padding:7px 14px;border-radius:999px}
+  .eyebrow.plain{background:none;padding:0;color:var(--blue)}
+  h1{font-size:44px;line-height:1.12;font-weight:800;letter-spacing:-.02em}
+  h2{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
+  @media (max-width:640px){h1{font-size:32px}h2{font-size:25px}body{font-size:16px}}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:700;padding:15px 32px;border-radius:10px;font-size:1.05rem}
+  .btn:hover{background:#d18f24}
+  footer.site{background:var(--paper);border-top:1px solid var(--hairline);padding:44px 0 52px;margin-top:0}
+  .foot{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+  .foot img{width:46px;height:48px;object-fit:contain}
+  .foot .who b{display:block;font-size:1.02rem}.foot .who span{color:var(--muted);font-size:.92rem}
+  .foot .links{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+  .foot .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+  .foot .links a:hover{color:var(--blue)}
+  .fineprint{margin-top:26px;color:var(--muted);font-size:.82rem;max-width:720px}
+  .tagchip{display:inline-block;font-size:.78rem;font-weight:600;background:var(--tint);color:var(--navy);border:1px solid var(--hairline);padding:4px 11px;border-radius:999px;text-decoration:none}
+  a.tagchip:hover{background:var(--gold-tint)}
+  .topiclabel{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+
+  .blog-hero{background:var(--cool);padding:72px 0 56px}
+  .blog-hero h1{margin:18px 0 14px}
+  .blog-hero .lede{font-size:19px;color:var(--muted);max-width:640px}
+  .filters{background:var(--white);border-bottom:1px solid var(--hairline);padding:22px 0;position:sticky;top:72px;z-index:10}
+  .filters .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+  .filters .row:last-child{margin-bottom:0}
+  .filters .flabel{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+  .chip{font:inherit;font-size:.88rem;font-weight:600;background:var(--paper);color:var(--ink);border:1px solid var(--hairline);padding:7px 14px;border-radius:999px;cursor:pointer}
+  .chip:hover{border-color:var(--blue)}
+  .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .grid-sec{background:var(--paper);padding:48px 0 80px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  @media (max-width:960px){.cards{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:640px){.cards{grid-template-columns:1fr}.filters{top:64px}}
+  .card{background:#fff;border:1px solid var(--hairline);border-radius:16px;padding:22px;text-decoration:none;color:var(--ink);display:block}
+  .card:hover{border-color:var(--blue)}
+  .card.flag{border-color:var(--gold);border-width:2px}
+  .card h3{font-size:19px;line-height:1.3;margin:8px 0 8px}
+  .card p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
+  .card .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .card .flagtag{font-size:.72rem;font-weight:700;letter-spacing:.1em;color:var(--navy);background:var(--gold-tint);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:2px}
+  .empty{display:none;color:var(--muted);padding:32px 0}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap nav">
+    <img class="logo" src="../assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+    <div class="brand">DayLink<span class="dot" aria-hidden="true"></span></div>
+    <nav>
+      <a href="../#how">Start</a>
+      <a href="../#app">App</a>
+      <a href="../#who">Pilots</a>
+      <a href="../#roadmap">Next</a>
+      <a class="here" href="../blog/">Blog</a>
+      <a class="shopbtn" href="../buy/">Buy</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../#how">Start</a>
+    <a href="../#app">App</a>
+    <a href="../#who">Pilots</a>
+    <a href="../#roadmap">Next</a>
+    <a href="../blog/">Blog</a>
+    <a class="mshop" href="../buy/">Buy DayLink</a>
+  </div>
+</header>
+<div class="blog-hero">
+  <div class="wrap">
+    <span class="eyebrow">The DayLink Blog</span>
+    <h1>Reading for grounded days.</h1>
+    <p class="lede">Short, practical reads for FPV pilots: how to practice well in the simulator, how to think about the weather that grounds us, the gear on the desk, racing craft, and flying for the camera and for the love of it. Browse by topic or by tag.</p>
+  </div>
+</div>
+<div class="filters">
+  <div class="wrap">
+    <div class="row"><span class="flabel">Topics</span><button class="chip on" data-kind="topic" data-value="all">All</button><button class="chip" data-kind="topic" data-value="practice-craft">Practice Craft</button><button class="chip" data-kind="topic" data-value="grounded-days">Grounded Days</button><button class="chip" data-kind="topic" data-value="gear-and-desk">Goggles, Gear and the Desk</button><button class="chip" data-kind="topic" data-value="racing-craft">Racing Craft</button><button class="chip" data-kind="topic" data-value="camera-and-hobby">The Camera and the Hobby</button></div>
+    <div class="row"><span class="flabel">Tags</span><button class="chip on" data-kind="tag" data-value="all">All</button><button class="chip" data-kind="tag" data-value="batteries">Batteries</button><button class="chip" data-kind="tag" data-value="cold">Cold</button><button class="chip" data-kind="tag" data-value="desk-setup">Desk Setup</button><button class="chip" data-kind="tag" data-value="getting-started">Getting Started</button><button class="chip" data-kind="tag" data-value="goggles-3">Goggles 3</button><button class="chip" data-kind="tag" data-value="muscle-memory">Muscle Memory</button><button class="chip" data-kind="tag" data-value="night-flying">Night Flying</button><button class="chip" data-kind="tag" data-value="practice-plans">Practice Plans</button><button class="chip" data-kind="tag" data-value="race-day">Race Day</button><button class="chip" data-kind="tag" data-value="rain">Rain</button><button class="chip" data-kind="tag" data-value="saving-money">Saving Money</button><button class="chip" data-kind="tag" data-value="shot-planning">Shot Planning</button><button class="chip" data-kind="tag" data-value="smooth-flying">Smooth Flying</button><button class="chip" data-kind="tag" data-value="stick-skills">Stick Skills</button><button class="chip" data-kind="tag" data-value="track-learning">Track Learning</button><button class="chip" data-kind="tag" data-value="wind">Wind</button></div>
+  </div>
+</div>
+<div class="grid-sec">
+  <div class="wrap">
+    <h2 style="margin-bottom:22px">Start with these five</h2>
+    <div class="cards" style="margin-bottom:44px">
+<a class="card flag" href="practice-in-the-goggles-you-fly-with.html" data-topic="practice-craft" data-tags="goggles-3 muscle-memory stick-skills"><span class="topiclabel">Practice Craft</span><span class="flagtag">START HERE</span><h3>Practice in the Goggles You Actually Fly With</h3><p>A simulator on a desk monitor trains your eyes for a screen you will never fly. Here is why the reps count more inside the goggles you wear at the field.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Muscle Memory</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card flag" href="the-weather-does-not-ask-permission.html" data-topic="grounded-days" data-tags="wind rain muscle-memory"><span class="topiclabel">Grounded Days</span><span class="flagtag">START HERE</span><h3>The Weather Does Not Ask Permission</h3><p>Wind picks up, rain moves in, the light goes early. The elements decide when we fly outdoors. They do not get to decide whether we fly at all.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Rain</span><span class="tagchip">Muscle Memory</span></span></a>
+<a class="card flag" href="charge-only-cable-will-not-carry-the-picture.html" data-topic="gear-and-desk" data-tags="desk-setup goggles-3 getting-started"><span class="topiclabel">Goggles, Gear and the Desk</span><span class="flagtag">START HERE</span><h3>A Charge Only Cable Will Not Carry the Picture</h3><p>The most common DayLink problem is not the app. It is a cable that charges fine and carries no picture at all. How to tell the difference before you blame anything else.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span><span class="tagchip">Getting Started</span></span></a>
+<a class="card flag" href="learn-the-track-before-you-see-it.html" data-topic="racing-craft" data-tags="track-learning race-day"><span class="topiclabel">Racing Craft</span><span class="flagtag">START HERE</span><h3>Learn the Track Before You Ever See It</h3><p>Run a new track in the sim until the lines are memorized, gate by gate, and the first time you fly it in person is not really the first time.</p><span class="tags"><span class="tagchip">Track Learning</span><span class="tagchip">Race Day</span></span></a>
+<a class="card flag" href="rehearse-the-shot.html" data-topic="camera-and-hobby" data-tags="shot-planning smooth-flying"><span class="topiclabel">The Camera and the Hobby</span><span class="flagtag">START HERE</span><h3>Rehearse the Shot Before the Day It Has to Be Right</h3><p>Work out the line, the pace, and the reveal in the sim before the day it has to be right. Arrive already knowing how the shot flies.</p><span class="tags"><span class="tagchip">Shot Planning</span><span class="tagchip">Smooth Flying</span></span></a>
+    </div>
+    <h2 style="margin-bottom:22px">All fifty</h2>
+    <div class="cards" id="allCards">
+<a class="card" href="fly-on-your-schedule.html" data-topic="camera-and-hobby" data-tags="night-flying wind"><span class="topiclabel">The Camera and the Hobby</span><h3>Fly on Your Schedule, Not the Sky&#x27;s</h3><p>Ten free minutes at the desk is a real session now. No packing the car, no drive to the field, no watching the sky and hoping.</p><span class="tags"><span class="tagchip">Night Flying</span><span class="tagchip">Wind</span></span></a>
+<a class="card" href="flying-with-friends.html" data-topic="camera-and-hobby" data-tags="muscle-memory race-day"><span class="topiclabel">The Camera and the Hobby</span><h3>Flying With Friends Who Fly at the Field</h3><p>Your flying friends put in their time outdoors. Keeping up from a desk is not cheating the hobby, it is how you stay in the group when life gets busy.</p><span class="tags"><span class="tagchip">Muscle Memory</span><span class="tagchip">Race Day</span></span></a>
+<a class="card" href="flying-for-the-love-of-it.html" data-topic="camera-and-hobby" data-tags="getting-started practice-plans"><span class="topiclabel">The Camera and the Hobby</span><h3>Flying for the Love of It, on a Schedule That Is Not Yours</h3><p>Work, family, weather, daylight. The hobby survives when flying fits into the life you have, in ten minute pieces if that is what there is.</p><span class="tags"><span class="tagchip">Getting Started</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="keep-the-smooth-touch.html" data-topic="camera-and-hobby" data-tags="smooth-flying stick-skills"><span class="topiclabel">The Camera and the Hobby</span><h3>Keep the Smooth Touch</h3><p>Slow, steady stick work is a perishable skill. Desk reps keep your hands smooth for the flights people will actually watch.</p><span class="tags"><span class="tagchip">Smooth Flying</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="rehearse-the-shot.html" data-topic="camera-and-hobby" data-tags="shot-planning smooth-flying"><span class="topiclabel">The Camera and the Hobby</span><h3>Rehearse the Shot Before the Day It Has to Be Right</h3><p>Work out the line, the pace, and the reveal in the sim before the day it has to be right. Arrive already knowing how the shot flies.</p><span class="tags"><span class="tagchip">Shot Planning</span><span class="tagchip">Smooth Flying</span></span></a>
+<a class="card" href="shot-planning-starts-at-the-desk.html" data-topic="camera-and-hobby" data-tags="shot-planning practice-plans"><span class="topiclabel">The Camera and the Hobby</span><h3>Shot Planning Starts at the Desk</h3><p>A good shot is planned long before the quad leaves the ground. The desk is where the plan gets tested, not just written.</p><span class="tags"><span class="tagchip">Shot Planning</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="slow-flying-is-a-skill.html" data-topic="camera-and-hobby" data-tags="smooth-flying stick-skills"><span class="topiclabel">The Camera and the Hobby</span><h3>Slow Flying Is a Skill, Not a Compromise</h3><p>Anyone can pin the throttle. Holding a slow, steady line through a tight space is the skill the camera asks for, and it is trainable like any other.</p><span class="tags"><span class="tagchip">Smooth Flying</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="the-hobby-budget.html" data-topic="camera-and-hobby" data-tags="saving-money batteries"><span class="topiclabel">The Camera and the Hobby</span><h3>The Hobby Budget: What Indoor Practice Saves You</h3><p>Props, arms, motors, packs, shipping. Learning outdoors is billed by the crash. A plain look at what desk practice quietly saves.</p><span class="tags"><span class="tagchip">Saving Money</span><span class="tagchip">Batteries</span></span></a>
+<a class="card" href="try-the-bold-line-safely.html" data-topic="camera-and-hobby" data-tags="shot-planning saving-money"><span class="topiclabel">The Camera and the Hobby</span><h3>Try the Bold Line Safely</h3><p>The gap you would never risk a camera ship on can be flown a hundred times in the sim, until you know exactly where it bites.</p><span class="tags"><span class="tagchip">Shot Planning</span><span class="tagchip">Saving Money</span></span></a>
+<a class="card" href="what-i-want-from-the-next-version.html" data-topic="camera-and-hobby" data-tags="goggles-3 desk-setup"><span class="topiclabel">The Camera and the Hobby</span><h3>What I Want From the Next Version of Practice</h3><p>DayLink is a small app with a short list of jobs. Here is what is in the works, honestly labeled, and why each piece earns its place.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Desk Setup</span></span></a>
+<a class="card" href="charge-only-cable-will-not-carry-the-picture.html" data-topic="gear-and-desk" data-tags="desk-setup goggles-3 getting-started"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>A Charge Only Cable Will Not Carry the Picture</h3><p>The most common DayLink problem is not the app. It is a cable that charges fine and carries no picture at all. How to tell the difference before you blame anything else.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span><span class="tagchip">Getting Started</span></span></a>
+<a class="card" href="a-small-desk-is-big-enough.html" data-topic="gear-and-desk" data-tags="desk-setup getting-started"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>A Small Desk Is Big Enough</h3><p>You do not need a simulator rig, a gaming cave, or a spare room. A corner of a desk and a chair you already own will do the whole job.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Getting Started</span></span></a>
+<a class="card" href="battery-habits-for-indoor-pilots.html" data-topic="gear-and-desk" data-tags="batteries cold"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>Battery Habits for Pilots Who Mostly Fly Indoors</h3><p>When most of your flying is at the desk, your lipos live a strange life: charged, waiting, and quietly aging. How to store and cycle them honestly.</p><span class="tags"><span class="tagchip">Batteries</span><span class="tagchip">Cold</span></span></a>
+<a class="card" href="full-screen-or-app-window.html" data-topic="gear-and-desk" data-tags="desk-setup goggles-3"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>Full Screen or App Window: What to Send</h3><p>DayLink can send your whole screen or just the simulator window. When each one makes sense, and the small gotchas of each.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span></span></a>
+<a class="card" href="goggles-3-care.html" data-topic="gear-and-desk" data-tags="goggles-3 batteries"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>Goggles 3 Care Between Seasons of Use</h3><p>The goggles are the most expensive thing on the desk and the thing everything else depends on. Plain care habits that keep them ready.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Batteries</span></span></a>
+<a class="card" href="one-tap-to-fly.html" data-topic="gear-and-desk" data-tags="getting-started desk-setup"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>One Tap to Fly: Keeping the Start Simple</h3><p>Every extra step between you and flying is a reason to skip practice. Why DayLink is built around one cable and one tap, and how to keep it that way.</p><span class="tags"><span class="tagchip">Getting Started</span><span class="tagchip">Desk Setup</span></span></a>
+<a class="card" href="desk-setup-that-feels-like-flying.html" data-topic="gear-and-desk" data-tags="desk-setup goggles-3"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>The Desk Setup That Feels Like Flying</h3><p>Chair, cable slack, goggles within reach, nothing to fiddle with. A desk arranged so sitting down and flying takes less than a minute.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span></span></a>
+<a class="card" href="the-radio-is-half-the-feel.html" data-topic="gear-and-desk" data-tags="stick-skills desk-setup"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>The Radio Is Half the Feel</h3><p>Goggles get the attention, but your hands learn through the radio. Using the same controller at the desk as at the field is not a detail, it is the point.</p><span class="tags"><span class="tagchip">Stick Skills</span><span class="tagchip">Desk Setup</span></span></a>
+<a class="card" href="troubleshooting-the-first-five-minutes.html" data-topic="gear-and-desk" data-tags="getting-started goggles-3 desk-setup"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>Troubleshooting the First Five Minutes</h3><p>Almost every rough first session comes down to three things. A calm checklist to run before you assume anything is broken.</p><span class="tags"><span class="tagchip">Getting Started</span><span class="tagchip">Goggles 3</span><span class="tagchip">Desk Setup</span></span></a>
+<a class="card" href="what-the-numbers-on-screen-tell-you.html" data-topic="gear-and-desk" data-tags="goggles-3 desk-setup"><span class="topiclabel">Goggles, Gear and the Desk</span><h3>What the Numbers on Screen Actually Tell You</h3><p>DayLink shows live session numbers while you fly. Here is what they mean in plain words, and which one to care about.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Desk Setup</span></span></a>
+<a class="card" href="a-grounded-week-planned-well.html" data-topic="grounded-days" data-tags="practice-plans wind rain"><span class="topiclabel">Grounded Days</span><h3>A Grounded Week, Planned Well</h3><p>The forecast says no all week. Here is a five day desk plan that turns a lost week into the most productive one of your season.</p><span class="tags"><span class="tagchip">Practice Plans</span><span class="tagchip">Wind</span><span class="tagchip">Rain</span></span></a>
+<a class="card" href="cold-fingers-sagging-lipos.html" data-topic="grounded-days" data-tags="cold batteries"><span class="topiclabel">Grounded Days</span><h3>Cold Fingers, Sagging Lipos</h3><p>Cold steals the feel from your fingers and the heart from your packs at the same time. What cold does to flying, and what to do instead.</p><span class="tags"><span class="tagchip">Cold</span><span class="tagchip">Batteries</span></span></a>
+<a class="card" href="every-pilot-has-a-season.html" data-topic="grounded-days" data-tags="muscle-memory rain cold"><span class="topiclabel">Grounded Days</span><h3>Every Pilot Has a Season the Weather Tried to Take</h3><p>A story about the stretch where everything conspired to keep one pilot on the ground, and the small habit that saved the season.</p><span class="tags"><span class="tagchip">Muscle Memory</span><span class="tagchip">Rain</span><span class="tagchip">Cold</span></span></a>
+<a class="card" href="grounded-with-a-broken-quad.html" data-topic="grounded-days" data-tags="saving-money desk-setup practice-plans"><span class="topiclabel">Grounded Days</span><h3>Grounded With a Broken Quad</h3><p>Weather is not the only thing that grounds a pilot. When the quad is on the bench waiting for parts, the season does not have to stop.</p><span class="tags"><span class="tagchip">Saving Money</span><span class="tagchip">Desk Setup</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="rain-on-the-roof-reps-at-the-desk.html" data-topic="grounded-days" data-tags="rain practice-plans"><span class="topiclabel">Grounded Days</span><h3>Rain on the Roof, Reps at the Desk</h3><p>Rain is the least arguable weather there is. The quad stays dry, the goggles come out, and the day still counts.</p><span class="tags"><span class="tagchip">Rain</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="stop-watching-the-sky.html" data-topic="grounded-days" data-tags="wind getting-started"><span class="topiclabel">Grounded Days</span><h3>Stop Watching the Sky</h3><p>Refreshing the forecast and hoping is not a practice plan. The pilots who improve are the ones who stopped waiting on the weather to cooperate.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Getting Started</span></span></a>
+<a class="card" href="the-rust-is-real.html" data-topic="grounded-days" data-tags="muscle-memory stick-skills"><span class="topiclabel">Grounded Days</span><h3>The Rust Is Real</h3><p>Flying is muscle memory, and muscle memory fades. The first packs back should not have to go to relearning what your hands already knew.</p><span class="tags"><span class="tagchip">Muscle Memory</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="the-weather-does-not-ask-permission.html" data-topic="grounded-days" data-tags="wind rain muscle-memory"><span class="topiclabel">Grounded Days</span><h3>The Weather Does Not Ask Permission</h3><p>Wind picks up, rain moves in, the light goes early. The elements decide when we fly outdoors. They do not get to decide whether we fly at all.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Rain</span><span class="tagchip">Muscle Memory</span></span></a>
+<a class="card" href="when-the-light-goes-early.html" data-topic="grounded-days" data-tags="night-flying practice-plans"><span class="topiclabel">Grounded Days</span><h3>When the Light Goes Early</h3><p>By the time work is done, the light is nearly gone. The desk does not care what time the sun sets.</p><span class="tags"><span class="tagchip">Night Flying</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="wind-days-are-for-stick-work.html" data-topic="grounded-days" data-tags="wind stick-skills"><span class="topiclabel">Grounded Days</span><h3>Wind Days Are for Stick Work</h3><p>Wind turns a calm field into a fight you did not sign up for. Take the day back: grounded by wind is a fine day to sharpen the basics.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="how-to-tell-if-practice-is-working.html" data-topic="practice-craft" data-tags="muscle-memory stick-skills race-day"><span class="topiclabel">Practice Craft</span><h3>How to Tell If Practice Is Working</h3><p>Feelings lie and lap times do not, but there are quieter signs too. How to know the desk work is showing up outdoors.</p><span class="tags"><span class="tagchip">Muscle Memory</span><span class="tagchip">Stick Skills</span><span class="tagchip">Race Day</span></span></a>
+<a class="card" href="landing-practice-nobody-wants-to-do.html" data-topic="practice-craft" data-tags="stick-skills practice-plans"><span class="topiclabel">Practice Craft</span><h3>Landing Practice Nobody Wants to Do</h3><p>Everyone practices speed. Almost nobody practices the last ten seconds of a flight, which is where quads and pride get bent.</p><span class="tags"><span class="tagchip">Stick Skills</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="one-skill-at-a-time.html" data-topic="practice-craft" data-tags="stick-skills practice-plans"><span class="topiclabel">Practice Craft</span><h3>One Skill at a Time</h3><p>Free flying is fun and it has its place, but improvement comes from picking one thing and staying with it until your hands know it.</p><span class="tags"><span class="tagchip">Stick Skills</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="practice-plans-that-survive-a-busy-week.html" data-topic="practice-craft" data-tags="practice-plans getting-started"><span class="topiclabel">Practice Craft</span><h3>Practice Plans That Survive a Busy Week</h3><p>A plan that needs an hour and perfect conditions will die by Wednesday. Build one that fits the week you actually have.</p><span class="tags"><span class="tagchip">Practice Plans</span><span class="tagchip">Getting Started</span></span></a>
+<a class="card" href="practice-in-the-goggles-you-fly-with.html" data-topic="practice-craft" data-tags="goggles-3 muscle-memory stick-skills"><span class="topiclabel">Practice Craft</span><h3>Practice in the Goggles You Actually Fly With</h3><p>A simulator on a desk monitor trains your eyes for a screen you will never fly. Here is why the reps count more inside the goggles you wear at the field.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Muscle Memory</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="rates-feel-and-matching-your-quad.html" data-topic="practice-craft" data-tags="stick-skills goggles-3"><span class="topiclabel">Practice Craft</span><h3>Rates, Feel, and Why the Sim Should Match Your Quad</h3><p>Practice transfers when the simulator feels like your own quad. A plain guide to matching rates and feel so the reps carry over.</p><span class="tags"><span class="tagchip">Stick Skills</span><span class="tagchip">Goggles 3</span></span></a>
+<a class="card" href="ten-minutes-at-the-desk.html" data-topic="practice-craft" data-tags="practice-plans getting-started muscle-memory"><span class="topiclabel">Practice Craft</span><h3>Ten Minutes at the Desk Is a Real Session</h3><p>No packing the car, no drive to the field, no watching the sky. A short session you actually do beats a long one you keep postponing.</p><span class="tags"><span class="tagchip">Practice Plans</span><span class="tagchip">Getting Started</span><span class="tagchip">Muscle Memory</span></span></a>
+<a class="card" href="the-ugly-reps.html" data-topic="practice-craft" data-tags="stick-skills saving-money"><span class="topiclabel">Practice Craft</span><h3>The Ugly Reps Are the Ones That Teach You</h3><p>The moves you avoid are the moves you need. In the simulator the ugly reps are free, and every quad walks away whole.</p><span class="tags"><span class="tagchip">Stick Skills</span><span class="tagchip">Saving Money</span></span></a>
+<a class="card" href="warm-up-like-you-mean-it.html" data-topic="practice-craft" data-tags="stick-skills practice-plans muscle-memory"><span class="topiclabel">Practice Craft</span><h3>Warm Up Like You Mean It</h3><p>Cold hands and a cold mind make sloppy first packs, at the field and at the desk. A two minute warm up changes the whole session.</p><span class="tags"><span class="tagchip">Stick Skills</span><span class="tagchip">Practice Plans</span><span class="tagchip">Muscle Memory</span></span></a>
+<a class="card" href="your-first-week-with-daylink.html" data-topic="practice-craft" data-tags="getting-started desk-setup goggles-3"><span class="topiclabel">Practice Craft</span><h3>Your First Week With DayLink</h3><p>New to practicing in your goggles? A gentle first week: set up once, fly a little every day, and end the week with a routine that sticks.</p><span class="tags"><span class="tagchip">Getting Started</span><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span></span></a>
+<a class="card" href="crash-without-cost.html" data-topic="racing-craft" data-tags="saving-money track-learning"><span class="topiclabel">Racing Craft</span><h3>Crash Without Cost</h3><p>Put in the ugly reps. Crash a hundred times in the sim and walk away with every quad whole and every lipo unburned.</p><span class="tags"><span class="tagchip">Saving Money</span><span class="tagchip">Track Learning</span></span></a>
+<a class="card" href="finding-a-second-a-lap.html" data-topic="racing-craft" data-tags="track-learning stick-skills"><span class="topiclabel">Racing Craft</span><h3>Finding a Second a Lap at Your Desk</h3><p>A second a lap sounds small until you count the laps. Where that second hides, and how sim practice finds it corner by corner.</p><span class="tags"><span class="tagchip">Track Learning</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="learn-the-track-before-you-see-it.html" data-topic="racing-craft" data-tags="track-learning race-day"><span class="topiclabel">Racing Craft</span><h3>Learn the Track Before You Ever See It</h3><p>Run a new track in the sim until the lines are memorized, gate by gate, and the first time you fly it in person is not really the first time.</p><span class="tags"><span class="tagchip">Track Learning</span><span class="tagchip">Race Day</span></span></a>
+<a class="card" href="race-day-rewards-practice-in-the-rain.html" data-topic="racing-craft" data-tags="race-day rain muscle-memory"><span class="topiclabel">Racing Craft</span><h3>Race Day Rewards the Pilots Who Practiced in the Rain</h3><p>While everyone else waited on the weather, somebody was at a desk getting faster. Race day has a way of showing who that was.</p><span class="tags"><span class="tagchip">Race Day</span><span class="tagchip">Rain</span><span class="tagchip">Muscle Memory</span></span></a>
+<a class="card" href="race-week-the-last-seven-days.html" data-topic="racing-craft" data-tags="race-day practice-plans"><span class="topiclabel">Racing Craft</span><h3>Race Week: The Last Seven Days</h3><p>The week before a race is not for learning new tricks. It is for sharpening what you have and arriving calm.</p><span class="tags"><span class="tagchip">Race Day</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="reviewing-your-own-flying.html" data-topic="racing-craft" data-tags="track-learning muscle-memory"><span class="topiclabel">Racing Craft</span><h3>Reviewing Your Own Flying Without a Coach</h3><p>No coach, no problem. How to watch your own practice with honest eyes and turn one session into the plan for the next.</p><span class="tags"><span class="tagchip">Track Learning</span><span class="tagchip">Muscle Memory</span></span></a>
+<a class="card" href="smooth-is-fast-even-in-racing.html" data-topic="racing-craft" data-tags="smooth-flying stick-skills"><span class="topiclabel">Racing Craft</span><h3>Smooth Is Fast, Even in Racing</h3><p>The fastest laps rarely look frantic. What cinematic pilots know about smooth hands, and what it does for a race line.</p><span class="tags"><span class="tagchip">Smooth Flying</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="starts-and-first-gates.html" data-topic="racing-craft" data-tags="race-day stick-skills"><span class="topiclabel">Racing Craft</span><h3>Starts, First Gates, and Other Chaos</h3><p>The first ten seconds of a heat are the wildest of the day. They can be rehearsed like anything else.</p><span class="tags"><span class="tagchip">Race Day</span><span class="tagchip">Stick Skills</span></span></a>
+<a class="card" href="weather-cancels-race-week-practice.html" data-topic="racing-craft" data-tags="wind race-day practice-plans"><span class="topiclabel">Racing Craft</span><h3>When the Weather Cancels Practice the Week of the Race</h3><p>The forecast ruins race week for everyone on the entry list. The difference is who has a desk to go to.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Race Day</span><span class="tagchip">Practice Plans</span></span></a>
+<a class="card" href="first-race-of-the-year-ready.html" data-topic="racing-craft" data-tags="race-day getting-started"><span class="topiclabel">Racing Craft</span><h3>Your First Race of the Year, Ready</h3><p>The first race after a long grounded stretch does not have to be a rust removal exercise. Arrive with the track in your hands.</p><span class="tags"><span class="tagchip">Race Day</span><span class="tagchip">Getting Started</span></span></a>
+    </div>
+    <p class="empty" id="emptyMsg">Nothing matches that pair. Try clearing one of the two filters.</p>
+  </div>
+</div>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <img src="../assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+      <div class="who"><b>DayLink by DayOneJourneys</b><span>Keep flying, whatever the weather.</span></div>
+      <div class="links">
+        <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
+      </div>
+    </div>
+    <p class="fineprint">DayLink is a personal project from DayOneJourneys. It is not affiliated with DJI. DJI and Goggles 3 are trademarks of their respective owners.</p>
+  </div>
+</footer>
+<script>
+  (function(){
+    var b=document.getElementById('menuBtn'),m=document.getElementById('mobileMenu');
+    if(!b||!m)return;
+    b.addEventListener('click',function(){
+      var open=m.classList.toggle('open');
+      b.setAttribute('aria-expanded',open?'true':'false');
+      b.setAttribute('aria-label',open?'Close menu':'Open menu');
+    });
+    m.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}
+    });
+  })();
+</script>
+<script>
+  (function(){
+    var topic='all', tag='all';
+    var cards=[].slice.call(document.querySelectorAll('#allCards .card'));
+    function apply(){
+      var n=0;
+      cards.forEach(function(c){
+        var okT = topic==='all' || c.getAttribute('data-topic')===topic;
+        var okG = tag==='all' || (' '+c.getAttribute('data-tags')+' ').indexOf(' '+tag+' ')>=0;
+        var show = okT && okG;
+        c.style.display = show ? '' : 'none';
+        if(show)n++;
+      });
+      document.getElementById('emptyMsg').style.display = n? 'none':'block';
+    }
+    document.querySelectorAll('.chip').forEach(function(ch){
+      ch.addEventListener('click', function(){
+        var kind=ch.getAttribute('data-kind');
+        document.querySelectorAll('.chip[data-kind="'+kind+'"]').forEach(function(x){x.classList.remove('on')});
+        ch.classList.add('on');
+        if(kind==='topic') topic=ch.getAttribute('data-value'); else tag=ch.getAttribute('data-value');
+        apply();
+      });
+    });
+    var q=new URLSearchParams(window.location.search).get('tag');
+    if(q){
+      var btn=document.querySelector('.chip[data-kind="tag"][data-value="'+q+'"]');
+      if(btn) btn.click();
+    }
+    apply();
+  })();
+</script>
+</body>
+</html>
