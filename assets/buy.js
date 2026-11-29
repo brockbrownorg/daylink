@@ -1,0 +1,77 @@
+// Code check: the page carries only a SHA-256 hash of the
+// code, never the code itself.
+const CODE_HASH = "fc26a87052c1a8fd6065459bfed895439c62159637c17bc9ea6ec6293913d647";
+const FILES = {
+  mac: { file: "DayLink-Mac-Installer.zip",    label: "Download DayLink for Mac" },
+  win: { file: "DayLink-Windows-Installer-Package.zip", label: "Download DayLink for Windows" }
+};
+const STEPS = {
+  mac: [
+    "Unzip the download and open the DayLink for Mac folder.",
+    "Double click Install-DayLink-Mac. If macOS stops it, right click it, choose Open, then Open again.",
+    "When the install finishes, DayLink opens on its own. Plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
+  ],
+  win: [
+    "Unzip the download and open the DayLink for Windows folder.",
+    "Double click install. If SmartScreen appears, choose More info, then Run anyway.",
+    "When the install finishes, plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, and click Connect."
+  ]
+};
+let version = null, codeOk = false;
+
+const $ = id => document.getElementById(id);
+function refresh(){
+  const panel = $("result");
+  if (version && codeOk){
+    const btn = $("downloadBtn");
+    btn.textContent = FILES[version].label;
+    btn.setAttribute("href", FILES[version].file);
+    $("stepsList").innerHTML = STEPS[version].map(s => "<li>" + s + "</li>").join("");
+    panel.style.display = "block";
+  } else {
+    panel.style.display = "none";
+  }
+}
+function pick(v){
+  version = v;
+  $("card-mac").classList.toggle("sel", v === "mac");
+  $("card-win").classList.toggle("sel", v === "win");
+  if (codeOk){
+    const msg = $("msg");
+    msg.className = "msg ok";
+    msg.textContent = "Code applied — this one is on us. Your download and the steps are below.";
+  }
+  refresh();
+}
+$("card-mac").addEventListener("click", () => pick("mac"));
+$("card-win").addEventListener("click", () => pick("win"));
+
+async function sha256(text){
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+async function apply(){
+  const val = $("code").value.trim().toLowerCase();
+  const msg = $("msg");
+  if (!val){ msg.className = "msg err"; msg.textContent = "Type your code first."; return; }
+  if (await sha256(val) === CODE_HASH){
+    codeOk = true;
+    $("wasPrice").textContent = "$29.00";
+    const now = $("nowPrice");
+    now.textContent = "$0.00"; now.classList.add("free");
+    msg.className = "msg ok";
+    msg.textContent = version
+      ? "Code applied — this one is on us. Your download and the steps are below."
+      : "Code applied — this one is on us. Pick your version above and your download will appear here.";
+  } else {
+    codeOk = false;
+    $("wasPrice").textContent = "";
+    const now = $("nowPrice");
+    now.textContent = "$29.00"; now.classList.remove("free");
+    msg.className = "msg err";
+    msg.textContent = "That code does not look right. Check it and try again.";
+  }
+  refresh();
+}
+$("applyBtn").addEventListener("click", apply);
+$("code").addEventListener("keydown", e => { if (e.key === "Enter") apply(); });
