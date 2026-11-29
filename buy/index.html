@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get DayLink — DayOneJourneys</title>
+<style>
+  :root{
+    --ink:#12283f; --navy:#00345C; --blue:#2C5FA3; --gold:#E3A81C;
+    --paper:#faf7f1; --card:#ffffff; --line:#e4ddd0; --muted:#5c6b7a;
+    --good:#1e7d46; --bad:#b3382e;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+       background:var(--paper);color:var(--ink);line-height:1.55}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
+  header{display:flex;align-items:center;gap:12px}
+  header img{height:52px;width:auto}
+  .wordmark{font-size:26px;font-weight:700;letter-spacing:.2px;color:var(--navy)}
+  .wordmark .dot{color:var(--gold)}
+  .mocktag{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:1.5px;
+           color:var(--muted);border:1px solid var(--line);border-radius:999px;
+           padding:4px 10px;background:var(--card)}
+  h1{font-size:34px;line-height:1.2;margin:34px 0 10px;color:var(--navy)}
+  .lede{font-size:17px;color:var(--ink);margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 28px}
+  h2{font-size:14px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);
+     margin:30px 0 12px}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:560px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:2px solid var(--line);border-radius:14px;
+        padding:18px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
+  .card:hover{border-color:var(--blue)}
+  .card.sel{border-color:var(--blue);box-shadow:0 0 0 3px rgba(44,95,163,.18)}
+  .card h3{margin:0 0 4px;font-size:19px;color:var(--navy)}
+  .card p{margin:0;color:var(--muted);font-size:14px}
+  .tag{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;
+       letter-spacing:1px;padding:3px 9px;border-radius:999px;
+       background:#eef4ea;color:var(--good)}
+  .tag.beta{background:#fdf3e0;color:#8a5d00}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;
+         padding:20px;margin-top:6px}
+  .priceline{display:flex;align-items:baseline;gap:12px;font-size:18px}
+  .was{color:var(--muted);text-decoration:line-through}
+  .now{font-size:26px;font-weight:700;color:var(--navy)}
+  .now.free{color:var(--good)}
+  .coderow{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+  .coderow input{flex:1;min-width:200px;font:inherit;padding:11px 13px;
+                 border:1px solid var(--line);border-radius:10px;background:#fff}
+  button.apply{font:inherit;font-weight:600;padding:11px 18px;border-radius:10px;
+               border:1px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
+  button.apply:hover{background:#eef3fa}
+  .msg{min-height:22px;margin-top:10px;font-size:14px}
+  .msg.ok{color:var(--good)} .msg.err{color:var(--bad)}
+  .download{display:none;margin-top:18px;width:100%;font:inherit;font-size:17px;
+            font-weight:700;padding:15px;border:0;border-radius:12px;cursor:pointer;
+            background:var(--blue);color:#fff}
+  .download:hover{background:var(--navy)}
+  .fineprint{color:var(--muted);font-size:13px;margin-top:16px}
+  .fineprint a{color:var(--blue)}
+  footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="../assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+    <div class="wordmark">DayLink<span class="dot">.</span></div>
+    
+  </header>
+
+  <h1>Weather grounds the quad. It does not have to ground you.</h1>
+  <p class="lede">DayLink sends your screen, or just your simulator, to your DJI
+     Goggles 3 over one USB cable. Pick your version below — one license covers
+     your own computers, and the other platform joins it on the same license.</p>
+  <p class="sub">Have a code from us? It takes the price to zero.</p>
+
+  <h2>1 · Choose your version</h2>
+  <div class="cards">
+    <button class="card" id="card-mac" type="button">
+      <h3>DayLink for Mac</h3>
+      <p>Apple Silicon · macOS 14 or later · DJI Goggles 3</p>
+      <span class="tag">READY TO FLY</span>
+    </button>
+    <button class="card" id="card-win" type="button">
+      <h3>DayLink for Windows</h3>
+      <p>Windows 10 or 11 · DJI Goggles 3 · installer package</p>
+      <span class="tag beta">PACKAGE</span>
+    </button>
+  </div>
+
+  <h2>2 · Your price</h2>
+  <div class="panel">
+    <div class="priceline">
+      <span class="was" id="wasPrice"></span>
+      <span class="now" id="nowPrice">$29.00</span>
+      <span style="color:var(--muted)">one time · no subscription</span>
+    </div>
+    <div class="coderow">
+      <input id="code" type="text" placeholder="Discount code" autocomplete="off"
+             autocapitalize="none" spellcheck="false">
+      <button class="apply" id="applyBtn" type="button">Apply code</button>
+    </div>
+    <div class="msg" id="msg"></div>
+    <button class="download" id="downloadBtn" type="button">Download</button>
+    <p class="fineprint">License is good for up to 3 of your own computers.
+       No code? <a href="../shop/">Buy DayLink for $29</a> —
+       30 day refunds, no questions.</p>
+  </div>
+
+  <footer>DayOneJourneys · daylink.brockbrown.org · Look up, and keep flying.</footer>
+</div>
+
+<script>
+// Code check: the page carries only a SHA-256 hash of the
+// code, never the code itself.
+const CODE_HASH = "bbfda85c1f09064e582de4103d90a4eaedd9e748fd3a4c522cdfe813611f0d83";
+const FILES = {
+  mac: { file: "DayLink-Mac-Installer.zip",    label: "Download DayLink for Mac" },
+  win: { file: "DayLink-Windows-Installer-Package.zip", label: "Download the Windows package" }
+};
+let version = null, codeOk = false;
+
+const $ = id => document.getElementById(id);
+function refresh(){
+  const btn = $("downloadBtn");
+  if (version && codeOk){
+    btn.textContent = FILES[version].label;
+    btn.style.display = "block";
+  } else {
+    btn.style.display = "none";
+  }
+}
+function pick(v){
+  version = v;
+  $("card-mac").classList.toggle("sel", v === "mac");
+  $("card-win").classList.toggle("sel", v === "win");
+  refresh();
+}
+$("card-mac").addEventListener("click", () => pick("mac"));
+$("card-win").addEventListener("click", () => pick("win"));
+
+async function sha256(text){
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+async function apply(){
+  const val = $("code").value.trim().toLowerCase();
+  const msg = $("msg");
+  if (!val){ msg.className = "msg err"; msg.textContent = "Type your code first."; return; }
+  if (await sha256(val) === CODE_HASH){
+    codeOk = true;
+    $("wasPrice").textContent = "$29.00";
+    const now = $("nowPrice");
+    now.textContent = "$0.00"; now.classList.add("free");
+    msg.className = "msg ok";
+    msg.textContent = "Code applied — this one is on us. Pick your version and download.";
+  } else {
+    codeOk = false;
+    $("wasPrice").textContent = "";
+    const now = $("nowPrice");
+    now.textContent = "$29.00"; now.classList.remove("free");
+    msg.className = "msg err";
+    msg.textContent = "That code does not look right. Check it and try again.";
+  }
+  refresh();
+}
+$("applyBtn").addEventListener("click", apply);
+$("code").addEventListener("keydown", e => { if (e.key === "Enter") apply(); });
+$("downloadBtn").addEventListener("click", () => {
+  if (version && codeOk) window.location.href = FILES[version].file;
+});
+</script>
+</body>
+</html>
