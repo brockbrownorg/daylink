@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DayLink — Mac screen to DJI Goggles 3</title>
+<meta name="description" content="DayLink is a Mac app from DayOneJourneys that sends your Mac screen or a single app window to DJI Goggles 3 over a USB cable. Built for FPV simulator practice.">
+<link rel="icon" type="image/png" href="assets/DayLink-icon.png">
+<style>
+  :root{
+    --navy:#00345C;
+    --navy-deep:#022a49;
+    --navy-card:#0a406e;
+    --accent:#2C5FA3;
+    --accent-bright:#5b93d6;
+    --ink:#eaf2fa;
+    --muted:#b9cfe4;
+    --line:rgba(255,255,255,.14);
+    --gold:#e8a33d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--navy-deep);
+    color:var(--ink);
+    line-height:1.6;
+  }
+  a{color:var(--accent-bright)}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  header.site{
+    position:sticky;top:0;z-index:10;
+    background:rgba(2,42,73,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;gap:14px;padding:14px 0}
+  .nav img.logo{width:44px;height:46px;object-fit:contain}
+  .nav .brand{font-size:1.35rem;font-weight:800;letter-spacing:.14em}
+  .nav .brand small{display:block;font-size:.72rem;font-weight:600;letter-spacing:.08em;color:var(--muted)}
+  .nav nav{margin-left:auto;display:flex;gap:26px}
+  .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+  .nav nav a:hover{color:var(--accent-bright)}
+  @media (max-width:640px){.nav nav{gap:16px}.nav nav a{font-size:.88rem}}
+
+  .hero{padding:64px 0 56px;background:linear-gradient(180deg,var(--navy) 0%,var(--navy-deep) 100%)}
+  .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  .eyebrow{color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;margin-bottom:14px}
+  h1{font-size:2.6rem;line-height:1.15;font-weight:800;margin-bottom:18px}
+  @media (max-width:640px){h1{font-size:2rem}}
+  .hero p.lede{font-size:1.13rem;color:var(--muted);margin-bottom:26px}
+  .stats{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+  .stat{
+    background:var(--navy-card);border:1px solid var(--line);border-radius:12px;
+    padding:10px 16px;text-align:left;
+  }
+  .stat b{display:block;font-size:1.15rem;line-height:1.25}
+  .stat span{font-size:.78rem;color:var(--muted);letter-spacing:.04em}
+  .req{font-size:.92rem;color:var(--muted)}
+  .shot{
+    border-radius:18px;border:1px solid var(--line);
+    box-shadow:0 24px 60px rgba(0,0,0,.45);
+    overflow:hidden;background:var(--navy);
+  }
+  .shot img{display:block;width:100%;height:auto}
+  .shot figcaption{padding:12px 18px;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+
+  section.block{padding:64px 0}
+  section.alt{background:var(--navy)}
+  h2{font-size:1.9rem;font-weight:800;margin-bottom:12px}
+  .section-lede{color:var(--muted);max-width:640px;margin-bottom:36px;font-size:1.05rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:860px){.cards{grid-template-columns:1fr 1fr}}
+  @media (max-width:560px){.cards{grid-template-columns:1fr}}
+  .card{
+    background:var(--navy-card);border:1px solid var(--line);border-radius:16px;padding:24px;
+  }
+  section.alt .card{background:var(--navy-deep)}
+  .card h3{font-size:1.08rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .tag{
+    display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    padding:4px 10px;border-radius:999px;margin-bottom:14px;
+  }
+  .tag.now{background:rgba(91,147,214,.18);color:var(--accent-bright);border:1px solid rgba(91,147,214,.45)}
+  .tag.soon{background:rgba(232,163,61,.14);color:var(--gold);border:1px solid rgba(232,163,61,.45)}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media (max-width:860px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--navy-card);border:1px solid var(--line);border-radius:16px;padding:24px}
+  .step .num{
+    width:38px;height:38px;border-radius:50%;background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px;
+  }
+  .step h3{font-size:1.08rem;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.96rem}
+
+  .note{
+    border:1px solid rgba(232,163,61,.45);background:rgba(232,163,61,.08);
+    border-radius:14px;padding:18px 22px;color:var(--ink);margin-top:28px;font-size:.98rem;
+  }
+
+  footer.site{border-top:1px solid var(--line);padding:40px 0 48px;background:var(--navy-deep)}
+  .foot{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+  .foot img{width:52px;height:54px;object-fit:contain}
+  .foot .who b{display:block;font-size:1.05rem}
+  .foot .who span{color:var(--muted);font-size:.92rem}
+  .foot .links{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
+  .foot .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
+  .foot .links a:hover{color:var(--accent-bright)}
+  .fineprint{margin-top:26px;color:var(--muted);font-size:.82rem;max-width:720px}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <img class="logo" src="assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+    <div class="brand">DAYLINK<small>BY DAYONEJOURNEYS</small></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">A Mac app for FPV practice</p>
+      <h1>Your Mac screen, inside your DJI Goggles 3.</h1>
+      <p class="lede">DayLink sends your Mac screen, or just one app window, straight to your DJI Goggles 3 over a USB cable. Open your simulator, put the goggles on, and practice in the same view you fly in.</p>
+      <div class="stats">
+        <div class="stat"><b>1920 × 1080</b><span>Picture size</span></div>
+        <div class="stat"><b>100 fps</b><span>Frames per second</span></div>
+        <div class="stat"><b>About 10 ms</b><span>Round trip time</span></div>
+        <div class="stat"><b>USB</b><span>One data cable</span></div>
+      </div>
+      <p class="req">Runs on Apple Silicon Macs with macOS 14 or later. Made for DJI Goggles 3. Tested and working on the setup shown here.</p>
+    </div>
+    <figure class="shot">
+      <img src="assets/DayLink-app-screenshot.jpg" alt="The DayLink app on Mac, showing source choices, Connect controls, live stats, and the session log">
+      <figcaption>The DayLink app. Pick what to send, tap Connect, and watch the live numbers while you fly.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section class="block" id="features">
+  <div class="wrap">
+    <h2>What it does</h2>
+    <p class="section-lede">DayLink keeps the job simple. It moves the picture from your Mac to your goggles with as little delay as possible, and it shows you plainly what the stream is doing while it runs.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag now">In the app now</span>
+        <h3>Connect, Stop, done</h3>
+        <p>One tap on Connect starts the stream. Stop ends the stream and leaves everything in place for the next session.</p>
+      </div>
+      <div class="card">
+        <span class="tag now">In the app now</span>
+        <h3>Disconnect &amp; Reboot</h3>
+        <p>When you are finished, Disconnect &amp; Reboot restarts the goggles and returns them to stock, the way they were before you connected.</p>
+      </div>
+      <div class="card">
+        <span class="tag now">In the app now</span>
+        <h3>Full Screen or App Window</h3>
+        <p>Send the whole display, or send a single app window such as the Liftoff simulator, so only your practice fills the goggles.</p>
+      </div>
+      <div class="card">
+        <span class="tag now">In the app now</span>
+        <h3>Live session stats</h3>
+        <p>Shown frames, round trip time, decode time, and queue depth update live, so you can see the health of the stream at a glance.</p>
+      </div>
+      <div class="card">
+        <span class="tag now">In the app now</span>
+        <h3>Session log</h3>
+        <p>A running log records each session in plain language. If something stops, the log shows where and when it happened.</p>
+      </div>
+      <div class="card">
+        <span class="tag now">In the app now</span>
+        <h3>Built for Mac</h3>
+        <p>A native Mac app for Apple Silicon, macOS 14 or later. No cloud account, no subscription, and nothing leaves your desk. The picture travels over the cable.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="section-lede">Three steps, start to finish.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Plug in the goggles</h3>
+        <p>Connect your DJI Goggles 3 to your Mac with a USB data cable and power the goggles on.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Pick what to send</h3>
+        <p>Choose Full Screen to mirror the whole display, or App Window to send just your simulator or one other app.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Tap Connect</h3>
+        <p>Tap Connect, put the goggles on, and fly. DayLink sends the picture at up to 100 frames per second with hardware decoding on the goggles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="roadmap">
+  <div class="wrap">
+    <h2>Roadmap</h2>
+    <p class="section-lede">These pieces are in the works. They are not in the current version, and they will be marked here when they ship.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag soon">In the works</span>
+        <h3>Record your sessions</h3>
+        <p>A Record button that saves a session to a folder on your Mac, so practice flights are there to review later.</p>
+      </div>
+      <div class="card">
+        <span class="tag soon">In the works</span>
+        <h3>Sync to Google Drive</h3>
+        <p>Recordings that sync to Google Drive on their own, ready to open on your phone or share with a link.</p>
+      </div>
+      <div class="card">
+        <span class="tag soon">In the works</span>
+        <h3>Share to social</h3>
+        <p>Share buttons that send a finished session out to the places DayOneJourneys already posts, without extra steps.</p>
+      </div>
+    </div>
+    <div class="note">Want a feature first? The fastest way to ask is a comment on the DayOneJourneys channel. Real requests from real sessions shape what gets built next.</div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <img src="assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+      <div class="who">
+        <b>DayLink by DayOneJourneys</b>
+        <span>Flight, film, and the tools built along the way.</span>
+      </div>
+      <div class="links">
+        <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
+        <a href="https://brockbrown.org">brockbrown.org</a>
+      </div>
+    </div>
+    <p class="fineprint">DayLink is a personal project from DayOneJourneys. It is not affiliated with DJI. DJI and Goggles 3 are trademarks of their respective owners. Performance figures come from testing on one Mac and one set of goggles on November 29, 2026; your results may vary.</p>
+  </div>
+</footer>
+
+</body>
+</html>
