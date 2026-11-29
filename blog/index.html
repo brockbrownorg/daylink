@@ -326,75 +326,8 @@
 }
 </script>
 <link rel="icon" type="image/png" href="../assets/DayLink-icon.png">
-<style>
-  :root{--paper:#FAFAF7;--white:#FFFFFF;--tint:#F2F6FA;--cool:#F5F8FA;--ink:#12141D;--muted:#51606F;--hairline:#E7E8E8;--navy:#00345C;--blue:#2C5FA3;--gold:#E8A33D;--gold-tint:#FBF0DC;--navy-soft:#DCE8F2}
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:16.5px;line-height:1.65}
-  img{max-width:100%} a{color:var(--blue)}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--hairline)}
-  .nav{display:flex;align-items:center;gap:12px;min-height:72px}
-  .nav img.logo{height:44px;width:auto;object-fit:contain}
-  .nav .brand{font-size:26px;font-weight:800;letter-spacing:-.01em;line-height:1;color:var(--ink)}
-  .nav .brand .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-left:3px}
-  .nav nav{margin-left:auto;display:flex;align-items:center;gap:26px}
-  .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;white-space:nowrap}
-  .nav nav a:hover{color:var(--blue)} .nav nav a.here{color:var(--blue)}
-  .nav nav a.shopbtn{background:var(--gold);color:var(--ink);font-weight:700;padding:10px 20px;border-radius:9px}
-  .nav nav a.shopbtn:hover{background:#d18f24;color:var(--ink)}
-  .menu-btn{display:none;margin-left:auto;background:none;border:0;padding:10px;cursor:pointer}
-  .menu-btn span{display:block;width:26px;height:3px;border-radius:2px;background:var(--ink)}
-  .menu-btn span + span{margin-top:5px}
-  .mobile-menu{display:none;border-top:1px solid var(--hairline);background:#fff;padding:6px 24px 14px}
-  .mobile-menu a{display:block;padding:13px 2px;font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hairline);font-size:1.02rem}
-  .mobile-menu a:last-child{border-bottom:0}
-  .mobile-menu a.mshop{color:var(--blue);font-weight:700}
-  .mobile-menu.open{display:block}
-  @media (max-width:900px){.nav nav{display:none}.menu-btn{display:block}}
-  @media (max-width:640px){.nav img.logo{height:36px}.nav .brand{font-size:22px}.nav .brand .dot{width:6px;height:6px}}
-  .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--gold-tint);color:var(--navy);padding:7px 14px;border-radius:999px}
-  .eyebrow.plain{background:none;padding:0;color:var(--blue)}
-  h1{font-size:44px;line-height:1.12;font-weight:800;letter-spacing:-.02em}
-  h2{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
-  @media (max-width:640px){h1{font-size:32px}h2{font-size:25px}body{font-size:16px}}
-  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:700;padding:15px 32px;border-radius:10px;font-size:1.05rem}
-  .btn:hover{background:#d18f24}
-  footer.site{background:var(--paper);border-top:1px solid var(--hairline);padding:44px 0 52px;margin-top:0}
-  .foot{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
-  .foot img{width:46px;height:48px;object-fit:contain}
-  .foot .who b{display:block;font-size:1.02rem}.foot .who span{color:var(--muted);font-size:.92rem}
-  .foot .links{margin-left:auto;display:flex;gap:22px;flex-wrap:wrap}
-  .foot .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
-  .foot .links a:hover{color:var(--blue)}
-  .fineprint{margin-top:26px;color:var(--muted);font-size:.82rem;max-width:720px}
-  .tagchip{display:inline-block;font-size:.78rem;font-weight:600;background:var(--tint);color:var(--navy);border:1px solid var(--hairline);padding:4px 11px;border-radius:999px;text-decoration:none}
-  a.tagchip:hover{background:var(--gold-tint)}
-  .topiclabel{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
-
-  .blog-hero{background:var(--cool);padding:72px 0 56px}
-  .blog-hero h1{margin:18px 0 14px}
-  .blog-hero .lede{font-size:19px;color:var(--muted);max-width:640px}
-  .filters{background:var(--white);border-bottom:1px solid var(--hairline);padding:22px 0;position:sticky;top:72px;z-index:10}
-  .filters .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-  .filters .row:last-child{margin-bottom:0}
-  .filters .flabel{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:6px}
-  .chip{font:inherit;font-size:.88rem;font-weight:600;background:var(--paper);color:var(--ink);border:1px solid var(--hairline);padding:7px 14px;border-radius:999px;cursor:pointer}
-  .chip:hover{border-color:var(--blue)}
-  .chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-  .grid-sec{background:var(--paper);padding:48px 0 80px}
-  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-  @media (max-width:960px){.cards{grid-template-columns:repeat(2,1fr)}}
-  @media (max-width:640px){.cards{grid-template-columns:1fr}.filters{top:64px}}
-  .card{background:#fff;border:1px solid var(--hairline);border-radius:16px;padding:22px;text-decoration:none;color:var(--ink);display:block}
-  .card:hover{border-color:var(--blue)}
-  .card.flag{border-color:var(--gold);border-width:2px}
-  .card h3{font-size:19px;line-height:1.3;margin:8px 0 8px}
-  .card p{color:var(--muted);font-size:.95rem;margin-bottom:14px}
-  .card .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .card .flagtag{font-size:.72rem;font-weight:700;letter-spacing:.1em;color:var(--navy);background:var(--gold-tint);padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:2px}
-  .empty{display:none;color:var(--muted);padding:32px 0}
-</style>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/blog.css">
 </head>
 <body>
 <header class="site">
@@ -418,10 +351,11 @@
     <a href="../#app">App</a>
     <a href="../#who">Pilots</a>
     <a href="../#roadmap">Next</a>
-    <a href="../blog/">Blog</a>
+      <a class="here" href="../blog/">Blog</a>
     <a class="mshop" href="../buy/">Buy DayLink</a>
   </div>
 </header>
+<main>
 <div class="blog-hero">
   <div class="wrap">
     <span class="eyebrow">The DayLink Blog</span>
@@ -433,14 +367,14 @@
   <div class="wrap">
     <div class="row"><span class="flabel">Topics</span><button class="chip on" data-kind="topic" data-value="all">All</button><button class="chip" data-kind="topic" data-value="practice-craft">Practice Craft</button><button class="chip" data-kind="topic" data-value="grounded-days">Grounded Days</button><button class="chip" data-kind="topic" data-value="gear-and-desk">Goggles, Gear and the Desk</button><button class="chip" data-kind="topic" data-value="racing-craft">Racing Craft</button><button class="chip" data-kind="topic" data-value="camera-and-hobby">The Camera and the Hobby</button></div>
     <div class="row"><span class="flabel">Tags</span><button class="chip on" data-kind="tag" data-value="all">All</button><button class="chip" data-kind="tag" data-value="batteries">Batteries</button><button class="chip" data-kind="tag" data-value="cold">Cold</button><button class="chip" data-kind="tag" data-value="desk-setup">Desk Setup</button><button class="chip" data-kind="tag" data-value="getting-started">Getting Started</button><button class="chip" data-kind="tag" data-value="goggles-3">Goggles 3</button><button class="chip" data-kind="tag" data-value="muscle-memory">Muscle Memory</button><button class="chip" data-kind="tag" data-value="night-flying">Night Flying</button><button class="chip" data-kind="tag" data-value="practice-plans">Practice Plans</button><button class="chip" data-kind="tag" data-value="race-day">Race Day</button><button class="chip" data-kind="tag" data-value="rain">Rain</button><button class="chip" data-kind="tag" data-value="saving-money">Saving Money</button><button class="chip" data-kind="tag" data-value="shot-planning">Shot Planning</button><button class="chip" data-kind="tag" data-value="smooth-flying">Smooth Flying</button><button class="chip" data-kind="tag" data-value="stick-skills">Stick Skills</button><button class="chip" data-kind="tag" data-value="track-learning">Track Learning</button><button class="chip" data-kind="tag" data-value="wind">Wind</button></div>
-    <div class="row" id="clearRow" style="display:none"><button class="chip" id="clearFilters" type="button">Clear filters</button></div>
+    <div class="row is-hidden" id="clearRow"><button class="chip" id="clearFilters" type="button">Clear filters</button></div>
   </div>
 </div>
 <div class="grid-sec">
   <div class="wrap">
     <div id="flagSection">
-      <h2 style="margin-bottom:22px">Start with these five</h2>
-      <div class="cards" style="margin-bottom:44px">
+      <h2 class="sech">Start with these five</h2>
+      <div class="cards flaggrid">
 <a class="card flag" href="practice-in-the-goggles-you-fly-with.html" data-topic="practice-craft" data-tags="goggles-3 muscle-memory stick-skills"><span class="topiclabel">Practice Craft</span><span class="flagtag">START HERE</span><h3>Practice in the Goggles You Actually Fly With</h3><p>A simulator on a desk monitor trains your eyes for a screen you will never fly. Here is why the reps count more inside the goggles you wear at the field.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Muscle Memory</span><span class="tagchip">Stick Skills</span></span></a>
 <a class="card flag" href="the-weather-does-not-ask-permission.html" data-topic="grounded-days" data-tags="wind rain muscle-memory"><span class="topiclabel">Grounded Days</span><span class="flagtag">START HERE</span><h3>The Weather Does Not Ask Permission</h3><p>Wind picks up, rain moves in, the light goes early. The elements decide when we fly outdoors. They do not get to decide whether we fly at all.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Rain</span><span class="tagchip">Muscle Memory</span></span></a>
 <a class="card flag" href="charge-only-cable-will-not-carry-the-picture.html" data-topic="gear-and-desk" data-tags="desk-setup goggles-3 getting-started"><span class="topiclabel">Goggles, Gear and the Desk</span><span class="flagtag">START HERE</span><h3>A Charge Only Cable Will Not Carry the Picture</h3><p>The most common DayLink problem is not the app. It is a cable that charges fine and carries no picture at all. How to tell the difference before you blame anything else.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span><span class="tagchip">Getting Started</span></span></a>
@@ -448,8 +382,8 @@
 <a class="card flag" href="rehearse-the-shot.html" data-topic="camera-and-hobby" data-tags="shot-planning smooth-flying"><span class="topiclabel">The Camera and the Hobby</span><span class="flagtag">START HERE</span><h3>Rehearse the Shot Before the Day It Has to Be Right</h3><p>Work out the line, the pace, and the reveal in the sim before the day it has to be right. Arrive already knowing how the shot flies.</p><span class="tags"><span class="tagchip">Shot Planning</span><span class="tagchip">Smooth Flying</span></span></a>
       </div>
     </div>
-    <h2 id="gridHeading" style="margin-bottom:6px">More from the blog</h2>
-    <p id="filterStatus" style="color:var(--muted);margin-bottom:18px">Showing all 50 articles. Pick a topic or a tag above to narrow the list.</p>
+    <h2 id="gridHeading" class="gridh">More from the blog</h2>
+    <p id="filterStatus" class="fstatus">Showing all 50 articles. Pick a topic or a tag above to narrow the list.</p>
     <div class="cards" id="allCards">
 <a class="card" href="fly-on-your-schedule.html" data-topic="camera-and-hobby" data-tags="night-flying wind"><span class="topiclabel">The Camera and the Hobby</span><h3>Fly on Your Schedule, Not the Sky&#x27;s</h3><p>Ten free minutes at the desk is a real session now. No packing the car, no drive to the field, no watching the sky and hoping.</p><span class="tags"><span class="tagchip">Night Flying</span><span class="tagchip">Wind</span></span></a>
 <a class="card" href="flying-with-friends.html" data-topic="camera-and-hobby" data-tags="muscle-memory race-day"><span class="topiclabel">The Camera and the Hobby</span><h3>Flying With Friends Who Fly at the Field</h3><p>Your flying friends put in their time outdoors. Keeping up from a desk is not cheating the hobby, it is how you stay in the group when life gets busy.</p><span class="tags"><span class="tagchip">Muscle Memory</span><span class="tagchip">Race Day</span></span></a>
@@ -505,93 +439,23 @@
     <p class="empty" id="emptyMsg">Nothing matches that pair. Try clearing one of the two filters.</p>
   </div>
 </div>
+</main>
 <footer class="site">
   <div class="wrap">
     <div class="foot">
       <img src="../assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
-      <div class="who"><b>DayLink by DayOneJourneys</b><span>Keep flying, whatever the weather.</span></div>
+      <div class="who">
+        <b>DayLink by DayOneJourneys</b>
+        <span>Keep flying, whatever the weather.</span>
+      </div>
       <div class="links">
         <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
       </div>
     </div>
-    <p class="fineprint">DayLink is a personal project from DayOneJourneys. It is not affiliated with DJI. DJI and Goggles 3 are trademarks of their respective owners.</p>
+    <p class="fineprint">DayLink is a personal project from DayOneJourneys. It is not affiliated with DJI. DJI and Goggles 3 are trademarks of their respective owners. The picture figures mentioned on this page come from my own setup. Your results may vary.</p>
   </div>
 </footer>
-<script>
-  (function(){
-    var b=document.getElementById('menuBtn'),m=document.getElementById('mobileMenu');
-    if(!b||!m)return;
-    b.addEventListener('click',function(){
-      var open=m.classList.toggle('open');
-      b.setAttribute('aria-expanded',open?'true':'false');
-      b.setAttribute('aria-label',open?'Close menu':'Open menu');
-    });
-    m.addEventListener('click',function(e){
-      if(e.target.tagName==='A'){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open menu');}
-    });
-  })();
-</script>
-<script>
-  (function(){
-    var topic='all', tag='all';
-    var TOPICS = {"practice-craft": "Practice Craft", "grounded-days": "Grounded Days", "gear-and-desk": "Goggles, Gear and the Desk", "racing-craft": "Racing Craft", "camera-and-hobby": "The Camera and the Hobby"};
-    var TAGS = {"batteries": "Batteries", "cold": "Cold", "desk-setup": "Desk Setup", "getting-started": "Getting Started", "goggles-3": "Goggles 3", "muscle-memory": "Muscle Memory", "night-flying": "Night Flying", "practice-plans": "Practice Plans", "race-day": "Race Day", "rain": "Rain", "saving-money": "Saving Money", "shot-planning": "Shot Planning", "smooth-flying": "Smooth Flying", "stick-skills": "Stick Skills", "track-learning": "Track Learning", "wind": "Wind"};
-    var cards=[].slice.call(document.querySelectorAll('#allCards .card'));
-    var flagSection=document.getElementById('flagSection');
-    var gridHeading=document.getElementById('gridHeading');
-    var filterStatus=document.getElementById('filterStatus');
-    var clearRow=document.getElementById('clearRow');
-    function apply(scroll){
-      var n=0;
-      cards.forEach(function(c){
-        var okT = topic==='all' || c.getAttribute('data-topic')===topic;
-        var okG = tag==='all' || (' '+c.getAttribute('data-tags')+' ').indexOf(' '+tag+' ')>=0;
-        var show = okT && okG;
-        c.style.display = show ? '' : 'none';
-        if(show)n++;
-      });
-      var filtered = topic!=='all' || tag!=='all';
-      flagSection.style.display = filtered ? 'none' : '';
-      clearRow.style.display = filtered ? '' : 'none';
-      if(filtered){
-        var parts=[];
-        if(topic!=='all') parts.push(TOPICS[topic]||topic);
-        if(tag!=='all') parts.push('tagged ' + (TAGS[tag]||tag));
-        gridHeading.textContent = parts.join(', ');
-        filterStatus.textContent = 'Showing ' + n + (n===1 ? ' article' : ' articles') + '. Clear the filters to see everything again.';
-      } else {
-        gridHeading.textContent = 'More from the blog';
-        filterStatus.textContent = 'Showing all 50 articles. Pick a topic or a tag above to narrow the list.';
-      }
-      document.getElementById('emptyMsg').style.display = n? 'none':'block';
-      if(scroll){
-        var y = gridHeading.getBoundingClientRect().top + window.pageYOffset - 150;
-        window.scrollTo({top: y, behavior: 'smooth'});
-      }
-    }
-    function setChip(kind, value){
-      document.querySelectorAll('.chip[data-kind="'+kind+'"]').forEach(function(x){
-        x.classList.toggle('on', x.getAttribute('data-value')===value);
-      });
-      if(kind==='topic') topic=value; else tag=value;
-    }
-    document.querySelectorAll('.chip[data-kind]').forEach(function(ch){
-      ch.addEventListener('click', function(){
-        var kind=ch.getAttribute('data-kind');
-        var value=ch.getAttribute('data-value');
-        var current = kind==='topic' ? topic : tag;
-        if(value===current && value!=='all'){ value='all'; }
-        setChip(kind, value);
-        apply(true);
-      });
-    });
-    document.getElementById('clearFilters').addEventListener('click', function(){
-      setChip('topic','all'); setChip('tag','all'); apply(true);
-    });
-    var q=new URLSearchParams(window.location.search).get('tag');
-    if(q && document.querySelector('.chip[data-kind="tag"][data-value="'+q+'"]')){ setChip('tag', q); }
-    apply(false);
-  })();
-</script>
+<script src="../assets/site.js" defer></script>
+<script src="../assets/blog.js" defer></script>
 </body>
 </html>
