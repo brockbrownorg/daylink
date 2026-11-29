@@ -30,69 +30,7 @@
 }
 </script>
 <link rel="icon" type="image/png" href="../assets/DayLink-icon.png">
-<style>
-  :root{
-    --ink:#12141D; --navy:#00345C; --blue:#2C5FA3; --gold:#E8A33D;
-    --paper:#FAFAF7; --card:#ffffff; --line:#E7E8E8; --muted:#51606F;
-    --good:#1e7d46; --bad:#b3382e;
-  }
-  *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
-       background:var(--paper);color:var(--ink);line-height:1.55}
-  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
-  header{display:flex;align-items:center;gap:12px}
-    .brandlink{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
-  header img{height:52px;width:auto}
-  .wordmark{font-size:26px;font-weight:700;letter-spacing:.2px;color:var(--navy)}
-  .wordmark .dot{color:var(--gold)}
-  .mocktag{margin-left:auto;font-size:11px;font-weight:700;letter-spacing:1.5px;
-           color:var(--muted);border:1px solid var(--line);border-radius:999px;
-           padding:4px 10px;background:var(--card)}
-  h1{font-size:34px;line-height:1.2;margin:34px 0 10px;color:var(--navy)}
-  .lede{font-size:17px;color:var(--ink);margin:0 0 6px}
-  .sub{color:var(--muted);margin:0 0 28px}
-  h2{font-size:14px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);
-     margin:30px 0 12px}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  @media (max-width:560px){.cards{grid-template-columns:1fr}}
-  .card{background:var(--card);border:2px solid var(--line);border-radius:14px;
-        padding:18px;cursor:pointer;text-align:left;width:100%;font:inherit;color:inherit}
-  .card:hover{border-color:var(--blue)}
-  .card.sel{border-color:var(--blue);box-shadow:0 0 0 3px rgba(44,95,163,.18)}
-  .card h3{margin:0 0 4px;font-size:19px;color:var(--navy)}
-  .card p{margin:0;color:var(--muted);font-size:14px}
-  .tag{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;
-       letter-spacing:1px;padding:3px 9px;border-radius:999px;
-       background:#eef4ea;color:var(--good)}
-  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;
-         padding:20px;margin-top:6px}
-  .priceline{display:flex;align-items:baseline;gap:12px;font-size:18px}
-  .was{color:var(--muted);text-decoration:line-through}
-  .now{font-size:26px;font-weight:700;color:var(--navy)}
-  .now.free{color:var(--good)}
-  .coderow{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-  .coderow input{flex:1;min-width:200px;font:inherit;padding:11px 13px;
-                 border:1px solid var(--line);border-radius:10px;background:#fff}
-  button.apply{font:inherit;font-weight:600;padding:11px 18px;border-radius:10px;
-               border:1px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
-  button.apply:hover{background:#eef3fa}
-  .msg{min-height:22px;margin-top:10px;font-size:14px}
-  .msg.ok{color:var(--good)} .msg.err{color:var(--bad)}
-  .result{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:18px}
-  .download{display:block;width:100%;font:inherit;font-size:17px;text-align:center;
-            font-weight:700;padding:15px;border:0;border-radius:12px;cursor:pointer;
-            background:var(--blue);color:#fff;text-decoration:none}
-  .download:hover{background:var(--navy)}
-  .steps{margin-top:20px}
-  .steps h3{font-size:14px;letter-spacing:1.6px;text-transform:uppercase;
-            color:var(--muted);margin:0 0 10px}
-  .steps ol{margin:0;padding-left:22px}
-  .steps li{margin-bottom:8px}
-  .steps .readme-note{color:var(--muted);font-size:14px;margin-top:12px}
-  .fineprint{color:var(--muted);font-size:13px;margin-top:16px}
-  .fineprint a{color:var(--blue)}
-  footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
-</style>
+<link rel="stylesheet" href="../assets/buy.css">
 </head>
 <body>
 <div class="wrap">
@@ -129,7 +67,7 @@
     <div class="priceline">
       <span class="was" id="wasPrice"></span>
       <span class="now" id="nowPrice">$29.00</span>
-      <span style="color:var(--muted)">one time · no subscription</span>
+      <span class="pricenote">one time · no subscription</span>
     </div>
     <div class="coderow">
       <input id="code" type="text" placeholder="Discount code" autocomplete="off"
@@ -153,84 +91,6 @@
   <footer>DayLink by DayOneJourneys · Keep flying, whatever the weather.</footer>
 </div>
 
-<script>
-// Code check: the page carries only a SHA-256 hash of the
-// code, never the code itself.
-const CODE_HASH = "fc26a87052c1a8fd6065459bfed895439c62159637c17bc9ea6ec6293913d647";
-const FILES = {
-  mac: { file: "DayLink-Mac-Installer.zip",    label: "Download DayLink for Mac" },
-  win: { file: "DayLink-Windows-Installer-Package.zip", label: "Download DayLink for Windows" }
-};
-const STEPS = {
-  mac: [
-    "Unzip the download and open the DayLink for Mac folder.",
-    "Double click Install-DayLink-Mac. If macOS stops it, right click it, choose Open, then Open again.",
-    "When the install finishes, DayLink opens on its own. Plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
-  ],
-  win: [
-    "Unzip the download and open the DayLink for Windows folder.",
-    "Double click install. If SmartScreen appears, choose More info, then Run anyway.",
-    "When the install finishes, plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, and click Connect."
-  ]
-};
-let version = null, codeOk = false;
-
-const $ = id => document.getElementById(id);
-function refresh(){
-  const panel = $("result");
-  if (version && codeOk){
-    const btn = $("downloadBtn");
-    btn.textContent = FILES[version].label;
-    btn.setAttribute("href", FILES[version].file);
-    $("stepsList").innerHTML = STEPS[version].map(s => "<li>" + s + "</li>").join("");
-    panel.style.display = "block";
-  } else {
-    panel.style.display = "none";
-  }
-}
-function pick(v){
-  version = v;
-  $("card-mac").classList.toggle("sel", v === "mac");
-  $("card-win").classList.toggle("sel", v === "win");
-  if (codeOk){
-    const msg = $("msg");
-    msg.className = "msg ok";
-    msg.textContent = "Code applied — this one is on us. Your download and the steps are below.";
-  }
-  refresh();
-}
-$("card-mac").addEventListener("click", () => pick("mac"));
-$("card-win").addEventListener("click", () => pick("win"));
-
-async function sha256(text){
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
-}
-async function apply(){
-  const val = $("code").value.trim().toLowerCase();
-  const msg = $("msg");
-  if (!val){ msg.className = "msg err"; msg.textContent = "Type your code first."; return; }
-  if (await sha256(val) === CODE_HASH){
-    codeOk = true;
-    $("wasPrice").textContent = "$29.00";
-    const now = $("nowPrice");
-    now.textContent = "$0.00"; now.classList.add("free");
-    msg.className = "msg ok";
-    msg.textContent = version
-      ? "Code applied — this one is on us. Your download and the steps are below."
-      : "Code applied — this one is on us. Pick your version above and your download will appear here.";
-  } else {
-    codeOk = false;
-    $("wasPrice").textContent = "";
-    const now = $("nowPrice");
-    now.textContent = "$29.00"; now.classList.remove("free");
-    msg.className = "msg err";
-    msg.textContent = "That code does not look right. Check it and try again.";
-  }
-  refresh();
-}
-$("applyBtn").addEventListener("click", apply);
-$("code").addEventListener("keydown", e => { if (e.key === "Enter") apply(); });
-</script>
+<script src="../assets/buy.js" defer></script>
 </body>
 </html>
