@@ -119,19 +119,23 @@
   <div class="wrap">
     <div class="row"><span class="flabel">Topics</span><button class="chip on" data-kind="topic" data-value="all">All</button><button class="chip" data-kind="topic" data-value="practice-craft">Practice Craft</button><button class="chip" data-kind="topic" data-value="grounded-days">Grounded Days</button><button class="chip" data-kind="topic" data-value="gear-and-desk">Goggles, Gear and the Desk</button><button class="chip" data-kind="topic" data-value="racing-craft">Racing Craft</button><button class="chip" data-kind="topic" data-value="camera-and-hobby">The Camera and the Hobby</button></div>
     <div class="row"><span class="flabel">Tags</span><button class="chip on" data-kind="tag" data-value="all">All</button><button class="chip" data-kind="tag" data-value="batteries">Batteries</button><button class="chip" data-kind="tag" data-value="cold">Cold</button><button class="chip" data-kind="tag" data-value="desk-setup">Desk Setup</button><button class="chip" data-kind="tag" data-value="getting-started">Getting Started</button><button class="chip" data-kind="tag" data-value="goggles-3">Goggles 3</button><button class="chip" data-kind="tag" data-value="muscle-memory">Muscle Memory</button><button class="chip" data-kind="tag" data-value="night-flying">Night Flying</button><button class="chip" data-kind="tag" data-value="practice-plans">Practice Plans</button><button class="chip" data-kind="tag" data-value="race-day">Race Day</button><button class="chip" data-kind="tag" data-value="rain">Rain</button><button class="chip" data-kind="tag" data-value="saving-money">Saving Money</button><button class="chip" data-kind="tag" data-value="shot-planning">Shot Planning</button><button class="chip" data-kind="tag" data-value="smooth-flying">Smooth Flying</button><button class="chip" data-kind="tag" data-value="stick-skills">Stick Skills</button><button class="chip" data-kind="tag" data-value="track-learning">Track Learning</button><button class="chip" data-kind="tag" data-value="wind">Wind</button></div>
+    <div class="row" id="clearRow" style="display:none"><button class="chip" id="clearFilters" type="button">Clear filters</button></div>
   </div>
 </div>
 <div class="grid-sec">
   <div class="wrap">
-    <h2 style="margin-bottom:22px">Start with these five</h2>
-    <div class="cards" style="margin-bottom:44px">
+    <div id="flagSection">
+      <h2 style="margin-bottom:22px">Start with these five</h2>
+      <div class="cards" style="margin-bottom:44px">
 <a class="card flag" href="practice-in-the-goggles-you-fly-with.html" data-topic="practice-craft" data-tags="goggles-3 muscle-memory stick-skills"><span class="topiclabel">Practice Craft</span><span class="flagtag">START HERE</span><h3>Practice in the Goggles You Actually Fly With</h3><p>A simulator on a desk monitor trains your eyes for a screen you will never fly. Here is why the reps count more inside the goggles you wear at the field.</p><span class="tags"><span class="tagchip">Goggles 3</span><span class="tagchip">Muscle Memory</span><span class="tagchip">Stick Skills</span></span></a>
 <a class="card flag" href="the-weather-does-not-ask-permission.html" data-topic="grounded-days" data-tags="wind rain muscle-memory"><span class="topiclabel">Grounded Days</span><span class="flagtag">START HERE</span><h3>The Weather Does Not Ask Permission</h3><p>Wind picks up, rain moves in, the light goes early. The elements decide when we fly outdoors. They do not get to decide whether we fly at all.</p><span class="tags"><span class="tagchip">Wind</span><span class="tagchip">Rain</span><span class="tagchip">Muscle Memory</span></span></a>
 <a class="card flag" href="charge-only-cable-will-not-carry-the-picture.html" data-topic="gear-and-desk" data-tags="desk-setup goggles-3 getting-started"><span class="topiclabel">Goggles, Gear and the Desk</span><span class="flagtag">START HERE</span><h3>A Charge Only Cable Will Not Carry the Picture</h3><p>The most common DayLink problem is not the app. It is a cable that charges fine and carries no picture at all. How to tell the difference before you blame anything else.</p><span class="tags"><span class="tagchip">Desk Setup</span><span class="tagchip">Goggles 3</span><span class="tagchip">Getting Started</span></span></a>
 <a class="card flag" href="learn-the-track-before-you-see-it.html" data-topic="racing-craft" data-tags="track-learning race-day"><span class="topiclabel">Racing Craft</span><span class="flagtag">START HERE</span><h3>Learn the Track Before You Ever See It</h3><p>Run a new track in the sim until the lines are memorized, gate by gate, and the first time you fly it in person is not really the first time.</p><span class="tags"><span class="tagchip">Track Learning</span><span class="tagchip">Race Day</span></span></a>
 <a class="card flag" href="rehearse-the-shot.html" data-topic="camera-and-hobby" data-tags="shot-planning smooth-flying"><span class="topiclabel">The Camera and the Hobby</span><span class="flagtag">START HERE</span><h3>Rehearse the Shot Before the Day It Has to Be Right</h3><p>Work out the line, the pace, and the reveal in the sim before the day it has to be right. Arrive already knowing how the shot flies.</p><span class="tags"><span class="tagchip">Shot Planning</span><span class="tagchip">Smooth Flying</span></span></a>
+      </div>
     </div>
-    <h2 style="margin-bottom:22px">More from the blog</h2>
+    <h2 id="gridHeading" style="margin-bottom:6px">More from the blog</h2>
+    <p id="filterStatus" style="color:var(--muted);margin-bottom:18px">Showing all 50 articles. Pick a topic or a tag above to narrow the list.</p>
     <div class="cards" id="allCards">
 <a class="card" href="fly-on-your-schedule.html" data-topic="camera-and-hobby" data-tags="night-flying wind"><span class="topiclabel">The Camera and the Hobby</span><h3>Fly on Your Schedule, Not the Sky&#x27;s</h3><p>Ten free minutes at the desk is a real session now. No packing the car, no drive to the field, no watching the sky and hoping.</p><span class="tags"><span class="tagchip">Night Flying</span><span class="tagchip">Wind</span></span></a>
 <a class="card" href="flying-with-friends.html" data-topic="camera-and-hobby" data-tags="muscle-memory race-day"><span class="topiclabel">The Camera and the Hobby</span><h3>Flying With Friends Who Fly at the Field</h3><p>Your flying friends put in their time outdoors. Keeping up from a desk is not cheating the hobby, it is how you stay in the group when life gets busy.</p><span class="tags"><span class="tagchip">Muscle Memory</span><span class="tagchip">Race Day</span></span></a>
@@ -216,8 +220,14 @@
 <script>
   (function(){
     var topic='all', tag='all';
+    var TOPICS = {"practice-craft": "Practice Craft", "grounded-days": "Grounded Days", "gear-and-desk": "Goggles, Gear and the Desk", "racing-craft": "Racing Craft", "camera-and-hobby": "The Camera and the Hobby"};
+    var TAGS = {"batteries": "Batteries", "cold": "Cold", "desk-setup": "Desk Setup", "getting-started": "Getting Started", "goggles-3": "Goggles 3", "muscle-memory": "Muscle Memory", "night-flying": "Night Flying", "practice-plans": "Practice Plans", "race-day": "Race Day", "rain": "Rain", "saving-money": "Saving Money", "shot-planning": "Shot Planning", "smooth-flying": "Smooth Flying", "stick-skills": "Stick Skills", "track-learning": "Track Learning", "wind": "Wind"};
     var cards=[].slice.call(document.querySelectorAll('#allCards .card'));
-    function apply(){
+    var flagSection=document.getElementById('flagSection');
+    var gridHeading=document.getElementById('gridHeading');
+    var filterStatus=document.getElementById('filterStatus');
+    var clearRow=document.getElementById('clearRow');
+    function apply(scroll){
       var n=0;
       cards.forEach(function(c){
         var okT = topic==='all' || c.getAttribute('data-topic')===topic;
@@ -226,23 +236,47 @@
         c.style.display = show ? '' : 'none';
         if(show)n++;
       });
+      var filtered = topic!=='all' || tag!=='all';
+      flagSection.style.display = filtered ? 'none' : '';
+      clearRow.style.display = filtered ? '' : 'none';
+      if(filtered){
+        var parts=[];
+        if(topic!=='all') parts.push(TOPICS[topic]||topic);
+        if(tag!=='all') parts.push('tagged ' + (TAGS[tag]||tag));
+        gridHeading.textContent = parts.join(', ');
+        filterStatus.textContent = 'Showing ' + n + (n===1 ? ' article' : ' articles') + '. Clear the filters to see everything again.';
+      } else {
+        gridHeading.textContent = 'More from the blog';
+        filterStatus.textContent = 'Showing all 50 articles. Pick a topic or a tag above to narrow the list.';
+      }
       document.getElementById('emptyMsg').style.display = n? 'none':'block';
+      if(scroll){
+        var y = gridHeading.getBoundingClientRect().top + window.pageYOffset - 150;
+        window.scrollTo({top: y, behavior: 'smooth'});
+      }
     }
-    document.querySelectorAll('.chip').forEach(function(ch){
+    function setChip(kind, value){
+      document.querySelectorAll('.chip[data-kind="'+kind+'"]').forEach(function(x){
+        x.classList.toggle('on', x.getAttribute('data-value')===value);
+      });
+      if(kind==='topic') topic=value; else tag=value;
+    }
+    document.querySelectorAll('.chip[data-kind]').forEach(function(ch){
       ch.addEventListener('click', function(){
         var kind=ch.getAttribute('data-kind');
-        document.querySelectorAll('.chip[data-kind="'+kind+'"]').forEach(function(x){x.classList.remove('on')});
-        ch.classList.add('on');
-        if(kind==='topic') topic=ch.getAttribute('data-value'); else tag=ch.getAttribute('data-value');
-        apply();
+        var value=ch.getAttribute('data-value');
+        var current = kind==='topic' ? topic : tag;
+        if(value===current && value!=='all'){ value='all'; }
+        setChip(kind, value);
+        apply(true);
       });
     });
+    document.getElementById('clearFilters').addEventListener('click', function(){
+      setChip('topic','all'); setChip('tag','all'); apply(true);
+    });
     var q=new URLSearchParams(window.location.search).get('tag');
-    if(q){
-      var btn=document.querySelector('.chip[data-kind="tag"][data-value="'+q+'"]');
-      if(btn) btn.click();
-    }
-    apply();
+    if(q && document.querySelector('.chip[data-kind="tag"][data-value="'+q+'"]')){ setChip('tag', q); }
+    apply(false);
   })();
 </script>
 </body>
