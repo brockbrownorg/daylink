@@ -2,6 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://daylink.brockbrown.org/</loc><priority>1.0</priority></url>
   <url><loc>https://daylink.brockbrown.org/buy/</loc><priority>0.9</priority></url>
+  <url><loc>https://daylink.brockbrown.org/development/</loc><priority>0.8</priority></url>
+  <url><loc>https://daylink.brockbrown.org/help/</loc><priority>0.8</priority></url>
   <url><loc>https://daylink.brockbrown.org/blog/</loc><priority>0.9</priority></url>
   <url><loc>https://daylink.brockbrown.org/blog/a-grounded-week-planned-well.html</loc><priority>0.7</priority></url>
   <url><loc>https://daylink.brockbrown.org/blog/a-small-desk-is-big-enough.html</loc><priority>0.7</priority></url>
