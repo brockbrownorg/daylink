@@ -32,8 +32,34 @@
 </script>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/splash.css">
 </head>
 <body>
+
+<div class="splash-overlay" id="splash" role="dialog" aria-modal="true" aria-labelledby="splashTitle">
+  <div class="splash-card">
+    <button class="splash-close" id="splashClose" aria-label="Close">&times;</button>
+    <div id="splashMain">
+      <img class="splash-logo" src="assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+      <div class="brandline">DayLink<span class="dot" aria-hidden="true"></span></div>
+      <span class="eyebrow">Coming soon</span>
+      <h2 id="splashTitle">DayLink is almost ready.</h2>
+      <p>The finishing touches are going on now. Leave your email and we will send one message the moment DayLink is released, so you can be first in the goggles when the weather turns.</p>
+      <form class="splash-form" id="splashForm" novalidate>
+        <input type="email" id="splashEmail" name="email" placeholder="you@example.com" autocomplete="email" aria-label="Email address" required>
+        <button type="submit" id="splashSubmit">Notify me</button>
+      </form>
+      <p class="splash-error" id="splashError" role="alert"></p>
+      <button class="splash-skip" id="splashSkip">No thanks, I will just look around</button>
+      <p class="splash-fine">One email at release. No spam, and your address is never shared.</p>
+    </div>
+    <div class="splash-thanks" id="splashThanks">
+      <img class="splash-logo" src="assets/DayOneJourneysLogo.png" alt="DayOneJourneys logo">
+      <p class="big">You are on the list.</p>
+      <p>Watch your inbox on release day. Taking you to the site now.</p>
+    </div>
+  </div>
+</div>
 
 <header class="site">
   <div class="wrap nav">
@@ -415,5 +441,6 @@
 
 
 <script src="assets/site.js" defer></script>
+<script src="assets/splash.js" defer></script>
 </body>
 </html>
