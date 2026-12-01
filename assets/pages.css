@@ -72,8 +72,12 @@ ul.plainlist small{display:block;color:var(--muted)}
 /* Help hub: the two platform cards */
 .hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .hub-card{background:var(--white);border:1px solid var(--hairline);border-radius:14px;overflow:hidden;box-shadow:0 10px 30px rgba(18,20,29,.07)}
-.hub-card img{width:100%;height:220px;object-fit:cover;object-position:top center;display:block;border-bottom:1px solid var(--hairline)}
 .hub-card .in{padding:22px 24px 26px}
 .hub-card h2{margin:0 0 8px}
 .hub-card p{color:var(--muted);line-height:1.55;margin:0 0 18px}
-@media (max-width:760px){.hub-grid{grid-template-columns:1fr}.hub-card img{height:auto}}
+@media (max-width:760px){.hub-grid{grid-template-columns:1fr}}
+
+/* Help hub hero: words left, screenshot right */
+.help-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.help-hero .shot{margin:0}
+@media (max-width:760px){.help-hero{grid-template-columns:1fr}}
