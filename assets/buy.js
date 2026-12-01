@@ -1,16 +1,22 @@
 // Code check: the page carries only a SHA-256 hash of the
 // code, never the code itself.
 const CODE_HASH = "fc26a87052c1a8fd6065459bfed895439c62159637c17bc9ea6ec6293913d647";
-// Only the Mac version is downloadable today. The Windows card on the
-// page is a coming soon notice, not a choice, so it has no entry here.
+// Both versions are downloadable. Picking a card chooses which
+// installer the download button points at.
 const FILES = {
-  mac: { file: "DayLink-Mac-Installer.zip",    label: "Download DayLink for Mac" }
+  mac: { file: "DayLink-Mac-Installer.zip",             label: "Download DayLink for Mac" },
+  win: { file: "DayLink-Windows-Installer-Package.zip", label: "Download DayLink for Windows" }
 };
 const STEPS = {
   mac: [
     "Unzip the download and open the DayLink for Mac folder.",
     "Double click Install-DayLink-Mac. If macOS stops it, right click it, choose Open, then Open again.",
     "When the install finishes, DayLink opens on its own. Plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
+  ],
+  win: [
+    "Unzip the download and open the DayLink for Windows folder.",
+    "Double click install.bat. If Windows SmartScreen stops it, choose More info, then Run anyway.",
+    "When the install finishes, plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, start DayLink, and tap Connect."
   ]
 };
 let version = null, codeOk = false;
@@ -31,6 +37,7 @@ function refresh(){
 function pick(v){
   version = v;
   $("card-mac").classList.toggle("sel", v === "mac");
+  $("card-win").classList.toggle("sel", v === "win");
   if (codeOk){
     const msg = $("msg");
     msg.className = "msg ok";
@@ -39,6 +46,7 @@ function pick(v){
   refresh();
 }
 $("card-mac").addEventListener("click", () => pick("mac"));
+$("card-win").addEventListener("click", () => pick("win"));
 
 async function sha256(text){
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
