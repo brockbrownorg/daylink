@@ -214,7 +214,7 @@
 
   /* Get DayLink (shop section) */
   .getshop{background:var(--white);padding:88px 0}
-  .getshop .lede{color:var(--muted);max-width:640px;margin-bottom:8px}
+  .getshop .lede{color:var(--muted);max-width:none;margin-bottom:8px}
   .price-row{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:26px 0 34px}
   .price-row .price{font-size:46px;font-weight:800;line-height:1}
   .price-row .price-note{color:var(--muted)}
