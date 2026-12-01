@@ -241,8 +241,10 @@
   .platform.mac p{color:var(--navy-soft)} .platform.mac p b{color:#fff}
   .platform.win{background:var(--navy);color:#fff}
   .platform.win p{color:var(--navy-soft)} .platform.win p b{color:#fff}
-  .refund-line{margin-top:28px;color:var(--muted);max-width:720px}
-  .refund-line b{color:var(--ink)}
+  .promise{margin-top:28px;display:flex;gap:16px;align-items:flex-start;background:var(--gold-tint);border:1px solid var(--gold);border-radius:14px;padding:22px 24px}
+  .promise .ck{flex:none;margin-top:3px}
+  .promise h3{margin:0 0 6px;font-size:20px}
+  .promise p{margin:0;color:var(--muted);line-height:1.55;max-width:720px}
 
   /* Roadmap */
   .roadmap{background:var(--white)}
