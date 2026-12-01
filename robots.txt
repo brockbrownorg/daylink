@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://daylink.brockbrown.org/sitemap.xml
+Sitemap: https://getdaylink.com/sitemap.xml
