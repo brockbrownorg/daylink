@@ -1,18 +1,26 @@
 /* Release splash logic.
-   Shows the splash once per visitor (localStorage flag). Exit paths and a
-   successful signup all set the flag, so the visitor lands back on the
-   homepage without the splash and is not asked again on later visits.
+   Shows the splash once a day per visitor: closing it hides it for
+   24 hours, then it can show again on a later visit. A successful
+   signup hides it for good, since that visitor is already on the list.
    Signups post to FormSubmit, which emails each address to the DayLink
    inbox under the subject "DayLink release list signup". */
 (function () {
-  var KEY = "daylink-splash-v1";
+  var KEY = "daylink-splash-v2";
+  var DAY = 24 * 60 * 60 * 1000;
   var ENDPOINT = "https://formsubmit.co/ajax/2a2a5c6183541303911af1c1d3eb4195";
   var overlay = document.getElementById("splash");
   if (!overlay) return;
 
-  var seen = false;
-  try { seen = !!window.localStorage.getItem(KEY); } catch (e) { seen = false; }
-  if (seen) return;
+  function readState() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      if (!raw) return null;
+      if (raw.indexOf("done:") === 0) return { done: true, t: parseInt(raw.slice(5), 10) || 0 };
+      return { done: false, t: parseInt(raw, 10) || 0 };
+    } catch (e) { return null; }
+  }
+  var state = readState();
+  if (state && (state.done || (Date.now() - state.t < DAY))) return;
 
   var form = document.getElementById("splashForm");
   var emailInput = document.getElementById("splashEmail");
@@ -21,11 +29,12 @@
   var main = document.getElementById("splashMain");
   var thanks = document.getElementById("splashThanks");
 
-  function remember() {
-    try { window.localStorage.setItem(KEY, "1"); } catch (e) { /* private mode: this visit only */ }
+  var signedUp = false;
+  function remember(done) {
+    try { window.localStorage.setItem(KEY, (done ? "done:" : "") + String(Date.now())); } catch (e) { /* private mode: this visit only */ }
   }
   function close() {
-    remember();
+    if (!signedUp) remember(false);
     overlay.classList.remove("show");
     document.body.classList.remove("splash-open");
   }
@@ -66,7 +75,8 @@
       if (!res.ok) throw new Error("send failed");
       main.style.display = "none";
       thanks.classList.add("show");
-      remember();
+      signedUp = true;
+      remember(true);
       window.setTimeout(close, 2400);
     }).catch(function () {
       submitBtn.disabled = false;
