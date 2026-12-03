@@ -13,6 +13,8 @@
 .psec p.intro{color:var(--muted);font-size:1.05rem;max-width:680px}
 
 figure.shot{margin:26px 0 8px}
+figure.shot.slim{max-width:350px;margin-left:auto;margin-right:auto}
+figure.shot.slim figcaption{text-align:center}
 figure.shot .frame{border:1px solid var(--hairline);border-radius:14px;overflow:hidden;background:var(--navy);box-shadow:0 14px 34px rgba(18,20,29,.14)}
 figure.shot img{display:block;width:100%;height:auto}
 figure.shot figcaption{margin-top:10px;font-size:.9rem;color:var(--muted)}
