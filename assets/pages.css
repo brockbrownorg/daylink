@@ -15,6 +15,11 @@
 figure.shot{margin:26px 0 8px;max-width:840px}
 figure.shot.slim{max-width:420px;margin:26px 0 8px}
 figure.shot.slim figcaption{text-align:left}
+figure.shot.mid{max-width:560px}
+.about-row{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start;max-width:840px;margin:22px 0 6px}
+.about-row .notebox{margin:0;max-width:none}
+.about-row figure.shot{margin:0}
+@media (max-width:760px){.about-row{grid-template-columns:1fr}.about-row figure.shot.slim{max-width:320px}}
 figure.shot .frame{border:1px solid var(--hairline);border-radius:14px;overflow:hidden;background:var(--navy);box-shadow:0 14px 34px rgba(18,20,29,.14)}
 figure.shot img{display:block;width:100%;height:auto}
 figure.shot figcaption{margin-top:10px;font-size:.9rem;color:var(--muted)}
