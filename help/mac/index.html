@@ -138,7 +138,7 @@
       <li><p><b>Pick a frame rate.</b> Start at the rate your display can feed. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
       <li><p><b>Tap Connect.</b> The goggles screen may blink, and the USB connection may drop for a moment while StreamCore starts. Both are normal. Then you are flying.</p></li>
     </ol>
-    <figure class="shot">
+    <figure class="shot mid">
       <div class="frame"><img src="../../assets/help-picker.jpg" width="912" height="648" alt="DayLink asking which app to send, with a list of the apps currently open"></div>
       <figcaption>Tapping App Window brings up the apps you have open. Pick one, and that is what the goggles show.</figcaption>
     </figure>
@@ -161,6 +161,7 @@
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Decode.</b> Time the goggles spend decoding the picture.<small>Part of the round trip, shown on its own so you can see where time goes.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Queue.</b> Frames waiting in line.<small>Near zero is healthy. A queue that grows is a cable or a computer asking for relief.</small></span></li>
     </ul>
+    <div class="about-row">
     <div class="notebox">
       <p><b>Stop</b> ends only the stream and leaves everything ready for next time. <b>Disconnect &amp; Reboot</b> lives in the About window, under Troubleshooting. It restarts the goggles and returns them to stock, just as they were before you connected. The next Connect sets everything up again.</p>
     </div>
@@ -168,6 +169,7 @@
       <div class="frame"><img src="../../assets/help-about.jpg" width="1040" height="1603" alt="The DayLink About window, showing the open source acknowledgments and the Disconnect and Reboot button under Troubleshooting"></div>
       <figcaption>The About window. It credits the open source projects DayLink is built on, and Disconnect &amp; Reboot sits under Troubleshooting at the bottom.</figcaption>
     </figure>
+    </div>
   </div>
 </section>
 
@@ -179,6 +181,10 @@
       <p>Every session saves its own log file on your Mac as it runs, in a folder named DayLink inside your Library Logs, and each file opens with a check that everything DayLink needs is in place. If a session ever crashes, the log still holds the whole story up to the last line.</p>
       <p>If something stops you, use <b>Copy diagnostics</b> in the app first. It puts a short summary on your clipboard: the app and macOS versions, your settings, and the last numbers from the session. Paste that summary with your question, and attach the session log file if you can. It is the fastest route to an answer, because it shows exactly where things stopped.</p>
     </div>
+    <figure class="shot">
+      <div class="frame"><img src="../../assets/help-log.jpg" width="1406" height="414" alt="The DayLink session log, with the Copy diagnostics and Open log folder buttons under it"></div>
+      <figcaption>The session log as it fills in, with Copy diagnostics and the log folder right under it.</figcaption>
+    </figure>
   </div>
 </section>
 
