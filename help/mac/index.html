@@ -26,7 +26,7 @@
     { "@type": "Question", "name": "macOS will not open DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is not yet notarized by Apple, so macOS warns once. Right click the DayLink app, choose Open, then choose Open again in the warning. After that first time it opens normally." } },
     { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Almost always the Screen Recording permission. Use the Before you connect checklist in the app, or open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. Quit DayLink and reopen it after granting, then connect again." } },
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
-    { "@type": "Question", "name": "The goggles disconnect partway through starting. Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "A brief USB drop while StreamCore starts is normal, and the connection comes back on its own within a few seconds. If it does not return, tap Disconnect and Reboot, wait for the goggles to restart, then tap Connect again." } },
+    { "@type": "Question", "name": "The goggles disconnect partway through starting. Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "A brief USB drop while StreamCore starts is normal, and the connection comes back on its own within a few seconds. If it does not return, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
     { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Click Allow. It is your Mac protecting itself, and it asks once per cable." } }
   ]
 }
@@ -115,8 +115,8 @@
     <h2>The checklist at the top of the app</h2>
     <p class="intro">DayLink opens with a short checklist, so the things macOS can stop are settled before you connect, not discovered mid stream.</p>
     <figure class="shot">
-      <div class="frame"><img src="../../assets/help-main.jpg" width="1280" height="1080" alt="The DayLink window on a Mac before connecting, showing the Before you connect checklist, the goggles panel, the source picker, and the frame rate choices"></div>
-      <figcaption>The DayLink window before you connect. The checklist sits at the top, above your goggles and what to send.</figcaption>
+      <div class="frame"><img src="../../assets/help-main.jpg" width="1600" height="1224" alt="The DayLink window on a Mac before connecting, showing the status line, the checklist, the source picker, the frame rate choices, and the session log"></div>
+      <figcaption>The DayLink window before you connect. The checklist sits at the top, with what to send and the session log below it.</figcaption>
     </figure>
     <ol class="steps">
       <li><p><b>Grant Screen Recording.</b> DayLink needs it to capture your screen, and macOS only grants it in Settings. Tap Ask macOS, or Open the exact Settings pane, turn DayLink on, come back, and tap Recheck. If you grant it after DayLink is open, quit the app and reopen it.</p></li>
@@ -134,10 +134,14 @@
     <ol class="steps">
       <li><p><b>Plug in a USB data cable</b> between the goggles and your Mac.</p></li>
       <li><p><b>Power the goggles on and wear them.</b> They sleep when they are off your head, so keep them worn while you connect, and charge them first.</p></li>
-      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. For App Window, pick your simulator from the dropdown. It lists the apps you have open, and the largest matching window is used.</p></li>
+      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. Tap App Window and DayLink asks which app, listing the ones you have open right then. Pick your simulator from that list.</p></li>
       <li><p><b>Pick a frame rate.</b> Start at the rate your display can feed. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
       <li><p><b>Tap Connect.</b> The goggles screen may blink, and the USB connection may drop for a moment while StreamCore starts. Both are normal. Then you are flying.</p></li>
     </ol>
+    <figure class="shot">
+      <div class="frame"><img src="../../assets/help-picker.jpg" width="944" height="660" alt="DayLink asking which app to send, with a list of the apps currently open"></div>
+      <figcaption>Tapping App Window brings up the apps you have open. Pick one, and that is what the goggles show.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -145,19 +149,20 @@
   <div class="wrap">
     <span class="eyebrow plain">While you fly</span>
     <h2>The numbers, and the session log</h2>
-    <p class="intro">Four live numbers sit under the controls while a session runs, with the session log beneath them.</p>
+    <p class="intro">Five live numbers sit under the controls while a session runs, with the session log beneath them.</p>
     <figure class="shot">
       <div class="frame"><img src="../../assets/help-stream.jpg" width="937" height="570" alt="DayLink while streaming: the live numbers row and the session log filling with the record of the connection"></div>
       <figcaption>A session under way. The numbers are live, and the log writes down every step of the connection as it happens.</figcaption>
     </figure>
     <ul class="plainlist">
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Shown.</b> Frames the goggles have shown you.<small>It climbs for as long as you fly.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Unique.</b> New frames among the ones shown.<small>When it matches Shown, every frame was fresh. A gap means frames repeated, which is what happens when the rate picked is above what your display can feed.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Round trip.</b> How long the picture takes to make the trip.<small>About ten milliseconds on a good setup.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Decode.</b> Time the goggles spend decoding the picture.<small>Part of the round trip, shown on its own so you can see where time goes.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Queue.</b> Frames waiting in line.<small>Near zero is healthy. A queue that grows is a cable or a computer asking for relief.</small></span></li>
     </ul>
     <div class="notebox">
-      <p><b>Stop</b> ends only the stream and leaves everything ready for next time. <b>Disconnect &amp; Reboot</b> also restarts the goggles and returns them to stock, just as they were before you connected. The next Connect sets everything up again.</p>
+      <p><b>Stop</b> ends only the stream and leaves everything ready for next time. <b>Disconnect &amp; Reboot</b> lives in the About window, under Troubleshooting. It restarts the goggles and returns them to stock, just as they were before you connected. The next Connect sets everything up again.</p>
     </div>
   </div>
 </section>
@@ -197,7 +202,7 @@
       </div>
       <div class="t-item">
         <h3>The goggles disconnect partway through starting</h3>
-        <p>A brief USB drop while StreamCore starts is <b>normal</b>, and the connection comes back on its own within a few seconds. If it does not return, tap Disconnect &amp; Reboot, wait for the goggles to restart, then tap Connect again.</p>
+        <p>A brief USB drop while StreamCore starts is <b>normal</b>, and the connection comes back on its own within a few seconds. If it does not return, open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, then tap Connect again.</p>
       </div>
       <div class="t-item">
         <h3>macOS asks to allow an accessory</h3>
