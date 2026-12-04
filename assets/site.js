@@ -22,6 +22,8 @@
     var url = window.location.origin + window.location.pathname;
     var title = document.title;
     var kind = a.getAttribute('data-share');
+    var label = kind === 'x' ? 'X' : kind.charAt(0).toUpperCase() + kind.slice(1);
+    if (window.gtag) window.gtag('event', 'share', { method: label, content_type: 'page', item_id: window.location.pathname });
     var target = null;
     if (kind === 'facebook') target = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
     else if (kind === 'x') target = 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(title);
@@ -38,6 +40,7 @@
     var btn = t && t.closest ? t.closest('.copybtn') : null;
     if (!btn) return;
     if (navigator.clipboard) navigator.clipboard.writeText(window.location.href);
+    if (btn.closest && btn.closest('.share') && window.gtag) window.gtag('event', 'share', { method: 'Copy link', content_type: 'page', item_id: window.location.pathname });
     btn.style.background = 'var(--gold-tint)';
     setTimeout(function () { btn.style.background = ''; }, 1600);
   });
