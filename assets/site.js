@@ -1,4 +1,8 @@
-// DayLink shared behavior: mobile menu + article copy-link button.
+// DayLink shared behavior: mobile menu, share tracking, copy-link buttons.
+// Every share control on the site reports a GA4 "share" event (the
+// recommended event name) with the network in the "method" parameter, so
+// the DayLink Interest & Stats space can chart share clicks by day and
+// by network from the same Analytics property (G-WCRHWPP6Y3).
 (function () {
   var b = document.getElementById('menuBtn'), m = document.getElementById('mobileMenu');
   if (b && m) {
@@ -35,12 +39,21 @@
     if (kind === 'email') { window.location.href = target; return; }
     window.open(target, '_blank', 'noopener,width=640,height=560');
   });
+  // Article "Share this read" row: plain links with no data-share hook.
+  // Track the click, then let the link behave exactly as it did before.
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+    var a = t && t.closest ? t.closest('.sharerow a.sharebtn') : null;
+    if (!a || a.hasAttribute('data-share')) return;
+    var label = (a.getAttribute('aria-label') || '').replace(/^Share (on |by )?/, '');
+    if (window.gtag) window.gtag('event', 'share', { method: label || 'Link', content_type: 'article', item_id: window.location.pathname });
+  });
   document.addEventListener('click', function (e) {
     var t = e.target;
     var btn = t && t.closest ? t.closest('.copybtn') : null;
     if (!btn) return;
     if (navigator.clipboard) navigator.clipboard.writeText(window.location.href);
-    if (btn.closest && btn.closest('.share') && window.gtag) window.gtag('event', 'share', { method: 'Copy link', content_type: 'page', item_id: window.location.pathname });
+    if (window.gtag) window.gtag('event', 'share', { method: 'Copy link', content_type: btn.closest && btn.closest('.sharerow') ? 'article' : 'page', item_id: window.location.pathname });
     btn.style.background = 'var(--gold-tint)';
     setTimeout(function () { btn.style.background = ''; }, 1600);
   });
