@@ -39,6 +39,15 @@
   .foot .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem}
   .foot .links a:hover{color:var(--blue)}
   .fineprint{margin-top:26px;color:var(--muted);font-size:.82rem;max-width:720px}
+  .share{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid var(--hairline)}
+  .share-label{font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+  .share-row{display:flex;gap:10px;flex-wrap:wrap}
+  .share-btn{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;border:0;padding:0;cursor:pointer;text-decoration:none}
+  .share-btn svg{width:19px;height:19px}
+  .share-btn svg.brand{fill:currentColor}
+  .share-btn svg.line{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .share-btn:hover{background:var(--gold);color:var(--navy)}
+  .share-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
   .tagchip{display:inline-block;font-size:.78rem;font-weight:600;background:var(--tint);color:var(--navy);border:1px solid var(--hairline);padding:4px 11px;border-radius:999px;text-decoration:none}
   a.tagchip:hover{background:var(--gold-tint)}
   .topiclabel{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}

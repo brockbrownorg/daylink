@@ -17,6 +17,24 @@
   }
   document.addEventListener('click', function (e) {
     var t = e.target;
+    var a = t && t.closest ? t.closest('[data-share]') : null;
+    if (!a) return;
+    var url = window.location.origin + window.location.pathname;
+    var title = document.title;
+    var kind = a.getAttribute('data-share');
+    var target = null;
+    if (kind === 'facebook') target = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url);
+    else if (kind === 'x') target = 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(url) + '&text=' + encodeURIComponent(title);
+    else if (kind === 'reddit') target = 'https://www.reddit.com/submit?url=' + encodeURIComponent(url) + '&title=' + encodeURIComponent(title);
+    else if (kind === 'whatsapp') target = 'https://wa.me/?text=' + encodeURIComponent(title + ' ' + url);
+    else if (kind === 'email') target = 'mailto:?subject=' + encodeURIComponent(title) + '&body=' + encodeURIComponent(url);
+    if (!target) return;
+    e.preventDefault();
+    if (kind === 'email') { window.location.href = target; return; }
+    window.open(target, '_blank', 'noopener,width=640,height=560');
+  });
+  document.addEventListener('click', function (e) {
+    var t = e.target;
     var btn = t && t.closest ? t.closest('.copybtn') : null;
     if (!btn) return;
     if (navigator.clipboard) navigator.clipboard.writeText(window.location.href);

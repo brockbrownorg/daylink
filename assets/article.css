@@ -7,7 +7,7 @@
   .article-body{background:var(--white);padding:52px 0 8px}
   .article-body .col{max-width:760px}
   .article-body p{margin-bottom:20px;font-size:17.5px}
-  .article-body h3{font-size:22px;margin:34px 0 12px}
+  .article-body h2{font-size:22px;margin:34px 0 12px}
   .article-body ul{margin:0 0 20px 22px}
   .article-body li{margin-bottom:8px;font-size:17.5px}
   .sharerow{display:flex;align-items:center;gap:10px;margin-top:26px}
