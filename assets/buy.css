@@ -65,3 +65,11 @@
   .fineprint a{color:var(--blue)}
   footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
 .pricenote{color:var(--muted)}
+
+/* Browser chrome in the site's colors: scrollbar, selection, form accents */
+:root{scrollbar-color:var(--navy) var(--tint);accent-color:var(--navy)}
+::-webkit-scrollbar{width:12px;height:12px}
+::-webkit-scrollbar-track{background:var(--tint)}
+::-webkit-scrollbar-thumb{background:var(--navy);border-radius:8px;border:3px solid var(--tint)}
+::-webkit-scrollbar-thumb:hover{background:var(--blue)}
+::selection{background:var(--gold);color:var(--navy)}
