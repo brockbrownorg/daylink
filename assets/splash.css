@@ -9,7 +9,7 @@ body.splash-open{overflow:hidden}
 .splash-card .brandline{font-size:24px;font-weight:800;letter-spacing:-.01em;line-height:1}
 .splash-card .brandline .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-left:3px}
 .splash-card .eyebrow{margin-top:16px}
-.splash-card .splash-title{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--ink);margin:18px 0 12px}
+.splash-card .splash-title{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--navy);margin:18px 0 12px}
 .splash-card p{color:var(--muted)}
 .splash-close{position:absolute;top:10px;right:12px;background:none;border:0;font-size:30px;line-height:1;color:var(--muted);cursor:pointer;padding:8px 10px;border-radius:8px}
 .splash-close:hover{color:var(--ink)}
@@ -26,5 +26,5 @@ body.splash-open{overflow:hidden}
 .splash-fine{margin-top:14px;font-size:.82rem;color:var(--muted)}
 .splash-thanks{display:none}
 .splash-thanks.show{display:block}
-.splash-thanks .big{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--ink);margin:18px 0 12px}
+.splash-thanks .big{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--navy);margin:18px 0 12px}
 @media (max-width:640px){.splash-card .splash-title{font-size:25px}.splash-card{padding:36px 24px 28px}.splash-form{flex-direction:column}.splash-form button{width:100%}}
