@@ -26,7 +26,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "DayLink says the goggles are not connected. What do I check?", "acceptedAnswer": { "@type": "Answer", "text": "Use a USB data cable, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. Then unplug the cable, plug it back in, and tap Connect. A different cable or a different port settles most cases." } },
-    { "@type": "Question", "name": "macOS will not open DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is not yet notarized by Apple, so macOS warns once. Right click the DayLink app, choose Open, then choose Open again in the warning. After that first time it opens normally." } },
+    { "@type": "Question", "name": "macOS will not open DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Current DayLink is signed and notarized by Apple, so it opens clean. If macOS still stops your copy, it is likely an older download from before signing. Download DayLink again from the buy page and open the fresh copy instead." } },
     { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Almost always the Screen Recording permission. DayLink asks for it the first time it opens. If it is missing, open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. DayLink restarts itself once so the grant takes hold. Then connect again." } },
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
     { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
@@ -116,8 +116,8 @@
     <h2>Install DayLink</h2>
     <ol class="steps">
       <li><p><b>Download the Mac installer</b> from the <a href="../../buy/">buy page</a> and open the zip.</p></li>
-      <li><p><b>Run Install DayLink Mac.</b> If macOS stops it, right click the file and choose Open.</p></li>
-      <li><p><b>The installer finishes by opening DayLink.</b> If macOS warns on that first open, right click the DayLink app in your Applications folder, choose Open, then choose Open again. DayLink is signed, but not yet notarized by Apple, so the warning comes once, and it opens normally from then on.</p></li>
+      <li><p><b>Run Install DayLink Mac.</b></p></li>
+      <li><p><b>The installer finishes by opening DayLink.</b> DayLink is signed and notarized by Apple, so it opens clean, with no warning to click through.</p></li>
       <li><p><b>Follow the short setup DayLink opens with.</b> It asks macOS for Screen Recording, the one permission it needs to capture your screen. Flip the DayLink toggle in the Settings pane it takes you to. DayLink notices on its own, restarts itself once, and lands on Ready. That grant is a one time thing.</p></li>
     </ol>
   </div>
@@ -214,7 +214,7 @@
       </div>
       <div class="t-item">
         <h3>macOS will not open DayLink</h3>
-        <p>DayLink is not yet notarized by Apple, so macOS warns once. <b>Right click the DayLink app, choose Open, then choose Open again</b> in the warning. After that first time it opens normally.</p>
+        <p>Current DayLink is <b>signed and notarized</b> by Apple, so it opens clean. If macOS still stops your copy, it is likely an older download from before signing. Download DayLink again from the buy page and open the fresh copy instead.</p>
       </div>
       <div class="t-item">
         <h3>The stream fails right at the start</h3>
