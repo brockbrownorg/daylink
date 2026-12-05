@@ -5,21 +5,23 @@ const CODE_HASHES = [
   "0b17adc3c579d233e588670a83940b653fdfcab7576ae3bd9fe7c28c7964d78a"
 ];
 // Both versions are downloadable. Picking a card chooses which
-// installer the download button points at.
+// installer the download button points at. Both files are the
+// 0.9 Preview release, hosted as GitHub Release assets (the repo
+// itself cannot hold files this size).
 const FILES = {
-  mac: { file: "DayLink-Mac-Installer.zip",             label: "Download DayLink for Mac" },
-  win: { file: "DayLink-Windows-Installer-Package.zip", label: "Download DayLink for Windows" }
+  mac: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Mac.zip",     label: "Download DayLink for Mac" },
+  win: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Windows.exe", label: "Download DayLink for Windows" }
 };
 const STEPS = {
   mac: [
-    "Unzip the download and open the DayLink for Mac folder.",
-    "Double click Install-DayLink-Mac. If macOS stops it, right click it, choose Open, then Open again.",
-    "When the install finishes, DayLink opens on its own. Plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
+    "Open the zip and drag DayLink.app into your Applications folder.",
+    "Open DayLink from Applications. It is signed and notarized, so it opens clean, with no warning to click through.",
+    "The first time it opens, DayLink asks for Screen Recording. Flip the DayLink toggle in the Settings pane it takes you to, and DayLink restarts itself onto Ready. Then plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
   ],
   win: [
-    "Unzip the download and open the DayLink for Windows folder.",
-    "Double click install.bat. If Windows SmartScreen stops it, choose More info, then Run anyway.",
-    "When the install finishes, plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, start DayLink, and tap Connect."
+    "Run DayLink-0.9-Windows.exe. If Windows SmartScreen stops it, choose More info, then Run anyway.",
+    "The installer puts DayLink in your own user folder, so there is no admin password to enter. Leave Launch DayLink ticked on the last page.",
+    "Plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, and tap Connect in DayLink."
   ]
 };
 let version = null, codeOk = false;
