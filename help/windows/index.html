@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#00345C">
 <title>DayLink Help for Windows — Setup, flying, troubleshooting</title>
-<meta name="description" content="How to install and use DayLink on Windows: the checklist in the app, connecting to your DJI Goggles 3, frame rates, session logs, and troubleshooting.">
+<meta name="description" content="How to install and use DayLink on Windows: the setup wizard, the browser and SmartScreen messages, connecting to your DJI Goggles 3, frame rates, session logs, and troubleshooting.">
 <link rel="canonical" href="https://getdaylink.com/help/windows/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DayLink by DayOneJourneys">
@@ -25,11 +25,12 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Windows SmartScreen stops the DayLink installer. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Choose More info, then Run anyway. DayLink is a small independent app that is not yet signed, so SmartScreen warns once. After that first run it opens normally." } },
+    { "@type": "Question", "name": "Windows SmartScreen stops DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Choose More info, then Run anyway. DayLink for Windows is not yet signed, so SmartScreen shows that message the first time. A signed build is on the way, and once it lands the message goes away." } },
+    { "@type": "Question", "name": "My browser would not keep the DayLink download. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Browsers give the same caution to small unsigned apps. In Microsoft Edge, choose Keep on the download message. In Chrome, open the downloads list and choose Keep anyway. Then run the setup file." } },
     { "@type": "Question", "name": "DayLink says the goggles are not connected. What do I check?", "acceptedAnswer": { "@type": "Answer", "text": "Use a USB data cable, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. Then unplug the cable, plug it back in, and tap Connect. A different cable or a different USB port settles most cases." } },
-    { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Give Windows a moment the first time the goggles are plugged in, and allow anything it asks about the device. Then tap Disconnect and Reboot in DayLink, wait for the goggles to restart, and tap Connect again. Work through the Before you connect checklist in the app as well." } },
+    { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Give Windows a moment the first time the goggles are plugged in, and allow anything it asks about the device. Then open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, and tap Connect again." } },
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
-    { "@type": "Question", "name": "The goggles disconnect partway through starting. Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "A brief USB drop while StreamCore starts is normal, and the connection comes back on its own within a few seconds. If it does not return, tap Disconnect and Reboot, wait for the goggles to restart, then tap Connect again." } }
+    { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } }
   ]
 }
 </script>
@@ -92,7 +93,7 @@
   <div class="wrap">
     <span class="eyebrow">Help · Windows</span>
     <h1>DayLink help for Windows</h1>
-    <p class="lede">Short steps, in the order you will meet them. The Windows app is the same DayLink, with the same checklist, the same numbers, and the same session log. On a Mac instead? The <a href="../mac/">Mac help page</a> covers that version.</p>
+    <p class="lede">Short steps, in the order you will meet them. The Windows app is the same DayLink, with the same readiness line, the same five numbers, and the same session log. On a Mac instead? The <a href="../mac/">Mac help page</a> covers that version.</p>
   </div>
 </div>
 
@@ -114,28 +115,28 @@
     <span class="eyebrow plain">Install</span>
     <h2>Install DayLink</h2>
     <ol class="steps">
-      <li><p><b>Download the Windows installer</b> from the <a href="../../buy/">buy page</a> and open the zip.</p></li>
-      <li><p><b>Run install.bat.</b> The folder also holds an install.ps1 and a README that covers the same ground.</p></li>
-      <li><p><b>Pass the one time SmartScreen warning.</b> DayLink is a small independent app that is not yet signed, so Windows may stop the installer once. Choose More info, then Run anyway.</p></li>
-      <li><p><b>Open DayLink</b> from the Start menu once the install finishes.</p></li>
+      <li><p><b>Download DayLink for Windows</b> from the <a href="../../buy/">buy page</a> and open the setup file.</p></li>
+      <li><p><b>Your browser may pause the download.</b> Because DayLink is not yet signed, Edge or Chrome may say the file is not commonly downloaded. Choose Keep (in Chrome, Keep anyway in the downloads list). It is the caution every small unsigned app gets.</p></li>
+      <li><p><b>Work through the setup wizard.</b> It installs DayLink for your user account only, so there is no admin password to enter, and everything DayLink needs is inside the install. The last page can open DayLink for you.</p></li>
+      <li><p><b>Pass the one SmartScreen message.</b> The first time DayLink runs, Windows may say it protected your PC from an unrecognized app. Choose More info, then Run anyway. That message appears because DayLink for Windows is not yet signed. A signed build is on the way, and once it lands this step goes away.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="psec" id="checklist">
   <div class="wrap">
-    <span class="eyebrow plain">Before you connect</span>
-    <h2>The checklist at the top of the app</h2>
-    <p class="intro">DayLink opens with a short checklist, so anything Windows can stop is settled before you connect, not discovered mid stream. The app is the same on both platforms, so the window below is the one you will see.</p>
+    <span class="eyebrow plain">The readiness line</span>
+    <h2>The readiness line at the top of the app</h2>
+    <p class="intro">Under the status line, DayLink keeps one readiness line, so anything Windows can stop is settled before you connect, not discovered mid stream.</p>
     <figure class="shot">
-      <div class="frame"><img src="../../assets/help-main-win.jpg" width="1712" height="1440" alt="The DayLink window before connecting, showing the Before you connect checklist, the goggles panel, the source picker, and the frame rate choices"></div>
-      <figcaption>The DayLink window before you connect. The checklist sits at the top, above your goggles and what to send.</figcaption>
+      <div class="frame"><img src="../../assets/help-main-win.jpg" width="1440" height="1664" alt="The DayLink window on Windows before connecting, showing the status line, the readiness line, what to send, the frame rate choices, the live numbers, and the session log"></div>
+      <figcaption>The DayLink window before you connect. The readiness line sits under the status, with what to send below it.</figcaption>
     </figure>
     <ol class="steps">
-      <li><p><b>Everything is built in.</b> The StreamCore engine ships inside the app itself. There is nothing extra to download or install, and if the checklist ever reports something missing, reinstalling DayLink is the fix.</p></li>
+      <li><p><b>Everything is built in.</b> When the line reads Ready, the streaming tools are installed and StreamCore is built into the app itself. There is nothing extra to download, and Recheck tests it again. If it ever reports something missing, reinstalling DayLink is the fix.</p></li>
       <li><p><b>No screen permission to grant.</b> Windows does not gate screen capture the way a Mac does, so the Screen Recording step from the Mac page does not apply here.</p></li>
       <li><p><b>Give the first plug in a moment.</b> The first time the goggles are plugged into a PC, Windows may take a few seconds with the new USB device, and may ask about it. Let it finish, and allow anything it asks, before you tap Connect.</p></li>
-      <li><p><b>Note your display rate.</b> The checklist reads your main display and starts the frame rate picker at a rate it can feed. More on that below.</p></li>
+      <li><p><b>Note your display rate.</b> The app reads your main display and starts the frame rate picker at a rate it can feed. More on that below.</p></li>
     </ol>
   </div>
 </section>
@@ -147,10 +148,14 @@
     <ol class="steps">
       <li><p><b>Plug in a USB data cable</b> between the goggles and your PC.</p></li>
       <li><p><b>Power the goggles on and wear them.</b> They sleep when they are off your head, so keep them worn while you connect, and charge them first.</p></li>
-      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. For App Window, pick your simulator from the dropdown. It lists the apps you have open, and the largest matching window is used.</p></li>
+      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. Pick your simulator from the dropdown under the two choices; it lists the apps you have open, and the round button beside it refreshes the list. If a line under the dropdown says your sim is not running, open the sim first, then pick it. And once you have connected, click into the sim: a sim only draws its picture while it has your attention, so give it the click and the goggles fill in.</p></li>
       <li><p><b>Pick a frame rate.</b> Start at the rate your display can feed. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
-      <li><p><b>Tap Connect.</b> The goggles screen may blink, and the USB connection may drop for a moment while StreamCore starts. Both are normal. Then you are flying.</p></li>
+      <li><p><b>Tap Connect.</b> DayLink runs its checks, then the goggles show the DayLink logo for about five seconds while the stream sets itself up. Then the picture cuts to your screen, live. Give it those five seconds. A still logo is the setup working, not a stall.</p></li>
     </ol>
+    <figure class="shot mid">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-picker-win.jpg" width="1300" height="483" alt="DayLink for Windows with the App Window dropdown open, listing the apps currently running"></div>
+      <figcaption>The App Window dropdown lists the apps you have open. Pick one, and that is what the goggles show.</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -158,19 +163,26 @@
   <div class="wrap">
     <span class="eyebrow plain">While you fly</span>
     <h2>The numbers, and the session log</h2>
-    <p class="intro">Four live numbers sit under the controls while a session runs, with the session log beneath them.</p>
+    <p class="intro">Five live numbers sit under the controls while a session runs, with the session log beneath them.</p>
     <figure class="shot">
-      <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-stream.jpg" width="937" height="570" alt="DayLink while streaming: the live numbers row and the session log filling with the record of the connection"></div>
-      <figcaption>A session under way. The numbers are live, and the log writes down every step of the connection as it happens.</figcaption>
+      <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-tiles-win.jpg" width="1440" height="203" alt="The five live numbers in DayLink for Windows: Shown, Unique, Round trip, Decode, and Queue"></div>
+      <figcaption>The five numbers, live while you fly.</figcaption>
     </figure>
     <ul class="plainlist">
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Shown.</b> Frames the goggles have shown you.<small>It climbs for as long as you fly.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Unique.</b> New frames among the ones shown.<small>When it matches Shown, every frame was fresh. A gap means frames repeated, which is what happens when the rate picked is above what your display can feed.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Round trip.</b> How long the picture takes to make the trip.<small>About ten milliseconds on a good setup.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Decode.</b> Time the goggles spend decoding the picture.<small>Part of the round trip, shown on its own so you can see where time goes.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Queue.</b> Frames waiting in line.<small>Near zero is healthy. A queue that grows is a cable or a computer asking for relief.</small></span></li>
     </ul>
+    <div class="about-row">
     <div class="notebox">
-      <p><b>Stop</b> ends only the stream and leaves everything ready for next time. <b>Disconnect &amp; Reboot</b> also restarts the goggles and returns them to stock, just as they were before you connected. The next Connect sets everything up again.</p>
+      <p><b>Stop</b> ends only the stream and leaves everything ready for next time. <b>Disconnect &amp; Reboot</b> lives in the About window, under Troubleshooting. It restarts the goggles and returns them to stock, just as they were before you connected. The next Connect sets everything up again.</p>
+    </div>
+    <figure class="shot slim">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-about-win.jpg" width="720" height="1051" alt="The DayLink About window on Windows, showing the open source acknowledgments and the Disconnect and Reboot button under Troubleshooting"></div>
+      <figcaption>The About window. It credits the open source projects DayLink is built on, and Disconnect &amp; Reboot sits under Troubleshooting at the bottom.</figcaption>
+    </figure>
     </div>
   </div>
 </section>
@@ -180,7 +192,7 @@
     <span class="eyebrow plain">Logs and support</span>
     <h2>Session logs, and getting help fast</h2>
     <div class="col">
-      <p>Every session saves its own log file on your PC as it runs, and each file opens with a check that everything DayLink needs is in place. The Open log folder button in the app takes you straight to them. If a session ever crashes, the log still holds the whole story up to the last line.</p>
+      <p>Every session saves its own log file on your PC as it runs, in the Logs folder inside DayLink's folder under your user AppData, and each file opens with a check that everything DayLink needs is in place. The current log's name and folder also show under the log in the app, and the Open log folder button takes you straight to them. If a session ever crashes, the log still holds the whole story up to the last line.</p>
       <p>If something stops you, use <b>Copy diagnostics</b> in the app first. It puts a short summary on your clipboard: the app and Windows versions, your settings, and the last numbers from the session. Paste that summary with your question, and attach the session log file if you can. It is the fastest route to an answer, because it shows exactly where things stopped.</p>
     </div>
   </div>
@@ -193,8 +205,12 @@
     <p class="intro">Find the problem the way it looks from your chair. One check at a time, in order.</p>
     <div class="trouble">
       <div class="t-item">
-        <h3>Windows SmartScreen stops the installer</h3>
-        <p>Choose <b>More info</b>, then <b>Run anyway</b>. DayLink is not yet signed, so SmartScreen warns once. After that first run it opens normally.</p>
+        <h3>Windows says it protected your PC</h3>
+        <p>That is SmartScreen meeting an app it does not know yet. Choose <b>More info</b>, then <b>Run anyway</b>. DayLink for Windows is not yet signed, so the message appears the first time. A signed build is on the way, and once it lands this step goes away.</p>
+      </div>
+      <div class="t-item">
+        <h3>My browser would not keep the download</h3>
+        <p>Browsers give the same caution to small unsigned apps. In Microsoft Edge, choose <b>Keep</b> on the download message. In Chrome, open the downloads list and choose <b>Keep anyway</b>. Then run the setup file.</p>
       </div>
       <div class="t-item">
         <h3>The app says the goggles are not connected</h3>
@@ -202,15 +218,15 @@
       </div>
       <div class="t-item">
         <h3>The stream fails right at the start</h3>
-        <p>Give Windows a moment the first time the goggles are plugged in, and allow anything it asks about the device. Then tap <b>Disconnect &amp; Reboot</b>, wait for the goggles to restart, and tap Connect again. Work through the Before you connect checklist in the app as well.</p>
+        <p>Give Windows a moment the first time the goggles are plugged in, and allow anything it asks about the device. Then open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, and tap Connect again.</p>
       </div>
       <div class="t-item">
         <h3>The picture repeats or feels choppy at 100 fps</h3>
         <p>Your display may refresh at <b>60 Hz</b>, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink.</p>
       </div>
       <div class="t-item">
-        <h3>The goggles disconnect partway through starting</h3>
-        <p>A brief USB drop while StreamCore starts is <b>normal</b>, and the connection comes back on its own within a few seconds. If it does not return, tap Disconnect &amp; Reboot, wait for the goggles to restart, then tap Connect again.</p>
+        <h3>The DayLink logo stays on screen</h3>
+        <p>That is the DayLink splash, and it holds for about <b>five seconds</b> while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, then tap Connect again.</p>
       </div>
       <div class="t-item">
         <h3>Windows asks about the goggles when I plug them in</h3>
