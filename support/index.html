@@ -110,7 +110,12 @@
   <div class="wrap">
     <span class="eyebrow plain">The form</span>
     <h2>Tell us what happened</h2>
-    <form class="sup-form" id="supForm" novalidate>
+    <form class="sup-form" id="supForm" action="https://formsubmit.co/2a2a5c6183541303911af1c1d3eb4195" method="POST" enctype="multipart/form-data" target="supSink">
+      <input type="hidden" name="_subject" id="fSubject" value="">
+      <input type="hidden" name="reference" id="fRef" value="">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://getdaylink.com/support/sent.html">
       <div class="sup-grid">
         <label class="fld">
           <span>Your name</span>
@@ -162,13 +167,7 @@
       </div>
       <p class="sup-status" id="supStatus" role="status"></p>
     </form>
-    <iframe name="supFileSink" id="supFileSink" title="" hidden></iframe>
-    <form id="supFileForm" action="https://formsubmit.co/2a2a5c6183541303911af1c1d3eb4195" method="POST" enctype="multipart/form-data" target="supFileSink" hidden>
-      <input type="hidden" name="_subject" id="ffSubject" value="">
-      <input type="hidden" name="_replyto" id="ffReplyto" value="">
-      <input type="hidden" name="_captcha" value="false">
-      <span id="ffSlot"></span>
-    </form>
+    <iframe name="supSink" id="supSink" title="" hidden></iframe>
     <div class="sup-done" id="supDone" hidden>
       <h3>Sent. Your reference is <span id="supRef"></span></h3>
       <p>Your message is on its way, and the answer will come to your email, within two business days. Keep the reference code above. If you write again about the same stop, put it in the message and everything stays in one thread.</p>
