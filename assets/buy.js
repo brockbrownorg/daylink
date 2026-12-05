@@ -1,6 +1,9 @@
-// Code check: the page carries only a SHA-256 hash of the
-// code, never the code itself.
-const CODE_HASH = "fc26a87052c1a8fd6065459bfed895439c62159637c17bc9ea6ec6293913d647";
+// Code check: the page carries only SHA-256 hashes of the
+// codes, never the codes themselves.
+const CODE_HASHES = [
+  "fc26a87052c1a8fd6065459bfed895439c62159637c17bc9ea6ec6293913d647",
+  "0b17adc3c579d233e588670a83940b653fdfcab7576ae3bd9fe7c28c7964d78a"
+];
 // Both versions are downloadable. Picking a card chooses which
 // installer the download button points at.
 const FILES = {
@@ -56,7 +59,7 @@ async function apply(){
   const val = $("code").value.trim().toLowerCase();
   const msg = $("msg");
   if (!val){ msg.className = "msg err"; msg.textContent = "Type your code first."; return; }
-  if (await sha256(val) === CODE_HASH){
+  if (CODE_HASHES.includes(await sha256(val))){
     codeOk = true;
     $("wasPrice").textContent = "$29.00";
     const now = $("nowPrice");
