@@ -7,7 +7,7 @@
   header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--hairline)}
   .nav{display:flex;align-items:center;gap:12px;min-height:72px}
   .nav img.logo{height:44px;width:auto;object-fit:contain}
-  .nav .brand{font-size:26px;font-weight:800;letter-spacing:-.01em;line-height:1;color:var(--ink)}
+  .nav .brand{font-size:26px;font-weight:800;letter-spacing:-.01em;line-height:1;color:var(--ink);position:relative;top:-1px}
   .nav .brand .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--gold);margin-left:3px}
   .nav nav{margin-left:auto;display:flex;align-items:center;gap:26px}
   .nav nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;white-space:nowrap}
@@ -53,5 +53,5 @@
   .topiclabel{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
 
 /* Brand home link: the logo and wordmark act as one image-like link, never underlined */
-.brandlink{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brandlink{display:flex;align-items:center;gap:6px;text-decoration:none;color:inherit}
 .brandlink:hover,.brandlink:focus,.brandlink:active{text-decoration:none;color:inherit}
