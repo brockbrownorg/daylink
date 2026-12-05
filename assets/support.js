@@ -1,18 +1,22 @@
-// DayLink support form. The ticket itself goes through the same
-// FormSubmit AJAX endpoint as the release list, as JSON, which
-// returns a real success signal. Log files cannot ride that
-// endpoint (it refuses attachments), so when files are picked they
-// go separately through FormSubmit's classic endpoint in a hidden
-// form, under the same reference code, and land as a second email
-// in the same inbox. The reference is the ticket: shown to the
-// sender, it ties the two emails and any follow up together.
+// DayLink support form. The whole ticket, fields and log files
+// together, posts through FormSubmit's classic endpoint into a
+// hidden iframe. That endpoint is the one FormSubmit activates
+// per page, and the one that accepts attachments. (The AJAX
+// endpoint kept answering "needs activation" even for mail it
+// delivered, so it is not used here.) Success signal: FormSubmit
+// redirects the iframe to our own sent.html on success, so an
+// iframe load whose address is back on getdaylink.com means the
+// ticket went through. The reference code is generated here, put
+// in the subject line, and shown to the sender: it is the ticket.
 (function(){
   var form = document.getElementById("supForm");
   if (!form) return;
   var status = document.getElementById("supStatus");
   var done = document.getElementById("supDone");
   var sendBtn = document.getElementById("supSend");
-  var ENDPOINT = "https://formsubmit.co/ajax/2a2a5c6183541303911af1c1d3eb4195";
+  var sink = document.getElementById("supSink");
+  var sending = false;
+  var timer = null;
 
   function makeRef(){
     var chars = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
@@ -21,98 +25,64 @@
     return "DL-" + out;
   }
 
-  function sendFiles(ref, email){
-    var src = document.getElementById("fLog");
-    if (!src || !src.files || src.files.length === 0) return;
-    var slot = document.getElementById("ffSlot");
-    var clone = null;
-    try {
-      clone = document.createElement("input");
-      clone.type = "file";
-      clone.name = "attachment";
-      clone.multiple = true;
-      var dt = new DataTransfer();
-      for (var i = 0; i < src.files.length; i++) dt.items.add(src.files[i]);
-      clone.files = dt.files;
-    } catch (e) {
-      clone = null;
-    }
-    if (!clone || !clone.files || clone.files.length === 0){
-      // Fallback for browsers without DataTransfer: lend the real
-      // picker to the hidden form for this one submit, then put it
-      // back where it was so a retry still has it.
-      var homeParent = src.parentNode;
-      var homeNext = src.nextSibling;
-      slot.appendChild(src);
-      document.getElementById("ffSubject").value = "DayLink support " + ref + ": log files";
-      document.getElementById("ffReplyto").value = email;
-      document.getElementById("supFileForm").submit();
-      if (homeNext) homeParent.insertBefore(src, homeNext);
-      else homeParent.appendChild(src);
-      return;
-    }
-    slot.appendChild(clone);
-    document.getElementById("ffSubject").value = "DayLink support " + ref + ": log files";
-    document.getElementById("ffReplyto").value = email;
-    document.getElementById("supFileForm").submit();
+  function fail(){
+    sending = false;
+    if (timer) { clearTimeout(timer); timer = null; }
+    sendBtn.disabled = false;
+    status.className = "sup-status err";
+    status.textContent = "The form could not send just now. Give it a moment and try again.";
   }
 
+  sink.addEventListener("load", function(){
+    if (!sending) return;
+    var href = "";
+    try { href = sink.contentWindow.location.href; } catch (e) { href = ""; }
+    if (href.indexOf("getdaylink.com") !== -1){
+      sending = false;
+      if (timer) { clearTimeout(timer); timer = null; }
+      document.getElementById("supRef").textContent = document.getElementById("fRef").value;
+      form.hidden = true;
+      done.hidden = false;
+      done.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (window.gtag) gtag("event", "support_submit", {
+        platform: document.getElementById("fPlatform").value,
+        category: document.getElementById("fCategory").value
+      });
+    } else if (href) {
+      fail();
+    }
+    // An unreadable address means the iframe is still on
+    // formsubmit.co (their own result page): not a success we can
+    // confirm, so the timeout below decides.
+  });
+
   form.addEventListener("submit", function(e){
-    e.preventDefault();
-    status.className = "sup-status";
-    status.textContent = "";
     var name = document.getElementById("fName").value.trim();
     var email = document.getElementById("fEmail").value.trim();
     var message = document.getElementById("fMessage").value.trim();
+    status.className = "sup-status";
+    status.textContent = "";
     if (!name || !email || !message){
+      e.preventDefault();
       status.className = "sup-status err";
       status.textContent = "Three things are needed: your name, your email, and what happened.";
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      e.preventDefault();
       status.className = "sup-status err";
       status.textContent = "That email does not look right. Check it and try again.";
       return;
     }
-    var platform = document.getElementById("fPlatform").value;
-    var category = document.getElementById("fCategory").value;
     var ref = makeRef();
+    document.getElementById("fRef").value = ref;
+    document.getElementById("fSubject").value = "DayLink support " + ref + ": " +
+      document.getElementById("fCategory").value + " (" +
+      document.getElementById("fPlatform").value + ")";
+    sending = true;
     sendBtn.disabled = true;
     status.textContent = "Sending\u2026";
-    sendFiles(ref, email);
-    fetch(ENDPOINT, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "Accept": "application/json" },
-      body: JSON.stringify({
-        name: name,
-        email: email,
-        platform: platform,
-        category: category,
-        firmware: document.getElementById("fFirmware").value.trim(),
-        message: message,
-        diagnostics: document.getElementById("fDiag").value,
-        reference: ref,
-        _subject: "DayLink support " + ref + ": " + category + " (" + platform + ")",
-        _replyto: email,
-        _template: "table",
-        _captcha: "false"
-      })
-    }).then(function(r){ return r.json(); }).then(function(data){
-      if (data && (data.success === "true" || data.success === true)){
-        document.getElementById("supRef").textContent = ref;
-        form.hidden = true;
-        done.hidden = false;
-        done.scrollIntoView({ behavior: "smooth", block: "center" });
-        if (window.gtag) gtag("event", "support_submit", { platform: platform, category: category });
-      } else {
-        sendBtn.disabled = false;
-        status.className = "sup-status err";
-        status.textContent = "The form could not send just now. Give it a moment and try again.";
-      }
-    }).catch(function(){
-      sendBtn.disabled = false;
-      status.className = "sup-status err";
-      status.textContent = "The form could not send just now. Give it a moment and try again.";
-    });
+    timer = setTimeout(fail, 25000);
+    // The submit proceeds on its own into the hidden iframe.
   });
 })();
