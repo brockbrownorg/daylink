@@ -27,9 +27,9 @@
   "mainEntity": [
     { "@type": "Question", "name": "DayLink says the goggles are not connected. What do I check?", "acceptedAnswer": { "@type": "Answer", "text": "Use a USB data cable, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. Then unplug the cable, plug it back in, and tap Connect. A different cable or a different port settles most cases." } },
     { "@type": "Question", "name": "macOS will not open DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is not yet notarized by Apple, so macOS warns once. Right click the DayLink app, choose Open, then choose Open again in the warning. After that first time it opens normally." } },
-    { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Almost always the Screen Recording permission. Use the Before you connect checklist in the app, or open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. Quit DayLink and reopen it after granting, then connect again." } },
+    { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Almost always the Screen Recording permission. DayLink asks for it the first time it opens. If it is missing, open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. DayLink restarts itself once so the grant takes hold. Then connect again." } },
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
-    { "@type": "Question", "name": "The goggles disconnect partway through starting. Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "A brief USB drop while StreamCore starts is normal, and the connection comes back on its own within a few seconds. If it does not return, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
+    { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
     { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Click Allow. It is your Mac protecting itself, and it asks once per cable." } }
   ]
 }
@@ -117,15 +117,15 @@
     <ol class="steps">
       <li><p><b>Download the Mac installer</b> from the <a href="../../buy/">buy page</a> and open the zip.</p></li>
       <li><p><b>Run Install DayLink Mac.</b> If macOS stops it, right click the file and choose Open.</p></li>
-      <li><p><b>Open DayLink</b> from your Applications folder.</p></li>
-      <li><p><b>Pass the one time warning.</b> DayLink is not yet notarized by Apple, so the first open may warn you. Right click the app, choose Open, then choose Open again. It opens normally from then on.</p></li>
+      <li><p><b>The installer finishes by opening DayLink.</b> If macOS warns on that first open, right click the DayLink app in your Applications folder, choose Open, then choose Open again. DayLink is signed, but not yet notarized by Apple, so the warning comes once, and it opens normally from then on.</p></li>
+      <li><p><b>Follow the short setup DayLink opens with.</b> It asks macOS for Screen Recording, the one permission it needs to capture your screen. Flip the DayLink toggle in the Settings pane it takes you to. DayLink notices on its own, restarts itself once, and lands on Ready. That grant is a one time thing.</p></li>
     </ol>
   </div>
 </section>
 
 <section class="psec" id="checklist">
   <div class="wrap">
-    <span class="eyebrow plain">Before you connect</span>
+    <span class="eyebrow plain">The checklist</span>
     <h2>The checklist at the top of the app</h2>
     <p class="intro">DayLink opens with a short checklist, so the things macOS can stop are settled before you connect, not discovered mid stream.</p>
     <figure class="shot">
@@ -133,7 +133,7 @@
       <figcaption>The DayLink window before you connect. The checklist sits at the top, with what to send below it.</figcaption>
     </figure>
     <ol class="steps">
-      <li><p><b>Grant Screen Recording.</b> DayLink needs it to capture your screen, and macOS only grants it in Settings. Tap Ask macOS, or Open the exact Settings pane, turn DayLink on, come back, and tap Recheck. If you grant it after DayLink is open, quit the app and reopen it.</p></li>
+      <li><p><b>Grant Screen Recording.</b> DayLink asks for this itself the first time it opens, as part of setup. If this line ever shows it missing, tap the button beside it to open the right Settings pane and turn DayLink on. DayLink restarts itself once so the grant takes hold. There is no need to quit and reopen it by hand.</p></li>
       <li><p><b>Allow the accessory.</b> When you plug the goggles in, macOS may ask to allow the accessory. Click Allow. It is your Mac protecting itself, and it asks once per cable.</p></li>
       <li><p><b>Nothing else to install.</b> Everything DayLink needs is built right in. If this line ever reports something missing, reinstalling DayLink is the fix.</p></li>
       <li><p><b>Note your display rate.</b> The checklist reads your main display and starts the frame rate picker at a rate it can feed. More on that below.</p></li>
@@ -148,9 +148,9 @@
     <ol class="steps">
       <li><p><b>Plug in a USB data cable</b> between the goggles and your Mac.</p></li>
       <li><p><b>Power the goggles on and wear them.</b> They sleep when they are off your head, so keep them worn while you connect, and charge them first.</p></li>
-      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. Tap App Window and DayLink asks which app, listing the ones you have open right then. Pick your simulator from that list.</p></li>
+      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. Tap App Window and DayLink asks which app, listing the ones you have open right then. Pick your simulator from that list. If you send a sim this way, click into the sim once you have connected: a sim only draws its picture while it has your attention, so give it the click and the goggles fill in.</p></li>
       <li><p><b>Pick a frame rate.</b> Start at the rate your display can feed. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
-      <li><p><b>Tap Connect.</b> The goggles screen may blink, and the USB connection may drop for a moment while StreamCore starts. Both are normal. Then you are flying.</p></li>
+      <li><p><b>Tap Connect.</b> DayLink runs its checks, then the goggles show the DayLink logo for about five seconds while the stream sets itself up. Then the picture cuts to your screen, live. Give it those five seconds. A still logo is the setup working, not a stall.</p></li>
     </ol>
     <figure class="shot mid">
       <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-picker.jpg" width="912" height="648" alt="DayLink asking which app to send, with a list of the apps currently open"></div>
@@ -218,15 +218,15 @@
       </div>
       <div class="t-item">
         <h3>The stream fails right at the start</h3>
-        <p>Almost always the <b>Screen Recording</b> permission. Use the checklist in the app, or open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. Quit DayLink and reopen it after granting, then connect again.</p>
+        <p>Almost always the <b>Screen Recording</b> permission. DayLink asks for it the first time it opens. If it is missing, open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. DayLink restarts itself once so the grant takes hold. Then connect again.</p>
       </div>
       <div class="t-item">
         <h3>The picture repeats or feels choppy at 100 fps</h3>
         <p>Your display may refresh at <b>60 Hz</b>, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink.</p>
       </div>
       <div class="t-item">
-        <h3>The goggles disconnect partway through starting</h3>
-        <p>A brief USB drop while StreamCore starts is <b>normal</b>, and the connection comes back on its own within a few seconds. If it does not return, open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, then tap Connect again.</p>
+        <h3>The DayLink logo stays on screen</h3>
+        <p>That is the DayLink splash, and it holds for about <b>five seconds</b> while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, then tap Connect again.</p>
       </div>
       <div class="t-item">
         <h3>macOS asks to allow an accessory</h3>
