@@ -30,7 +30,8 @@
     { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Almost always the Screen Recording permission. DayLink asks for it the first time it opens. If it is missing, open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. DayLink restarts itself once so the grant takes hold. Then connect again." } },
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
     { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
-    { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Click Allow. It is your Mac protecting itself, and it asks once per cable." } }
+    { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Click Allow. It is your Mac protecting itself, and it asks once per cable." } },
+    { "@type": "Question", "name": "My goggles are on a different firmware. What happens?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is tested with Goggles 3 firmware 01.00.1600. On another version it will still try, and the app tells you plainly that the combination is untested. DayLink reads the firmware when you connect and shows it in the app. In the goggles, the version sits under Settings, then About." } }
   ]
 }
 </script>
@@ -103,7 +104,7 @@
     <h2>What you need</h2>
     <ul class="plainlist">
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>A Mac with Apple Silicon<small>Running macOS 14 or later.</small></span></li>
-      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>DJI Goggles 3<small>Charged before you start.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>DJI Goggles 3<small>On firmware 01.00.1600, the version DayLink is tested with. Charged before you start.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>A USB data cable<small>A charge only cable will not carry the picture.</small></span></li>
       <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>A simulator, or any app<small>Whatever you want to see inside the goggles.</small></span></li>
     </ul>
@@ -231,6 +232,10 @@
       <div class="t-item">
         <h3>macOS asks to allow an accessory</h3>
         <p>Click <b>Allow</b>. It is your Mac protecting itself, and it asks once per cable.</p>
+      </div>
+      <div class="t-item">
+        <h3>Your goggles are on a different firmware</h3>
+        <p>DayLink is tested with Goggles 3 firmware <b>01.00.1600</b>. On another version it will still try, and the app tells you plainly that the combination is untested. DayLink reads the firmware when you connect and shows it in the app. In the goggles, the version sits under Settings, then About.</p>
       </div>
     </div>
   </div>
