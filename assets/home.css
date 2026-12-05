@@ -3,7 +3,7 @@
     --white:#FFFFFF;
     --tint:#F2F6FA;
     --cool:#F5F8FA;
-    --ink:#12141D;
+    --ink:#3F4A5A;
     --muted:#51606F;
     --hairline:#E7E8E8;
     --navy:#00345C;
@@ -16,7 +16,7 @@
   body{
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
     background:var(--paper);
-    color:var(--ink);
+    color:var(--muted);
     font-size:16.5px;
     line-height:1.65;
   }
