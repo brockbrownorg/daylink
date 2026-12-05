@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@700;800&display=swap');
-:root{--paper:#FAFAF7;--white:#FFFFFF;--tint:#F2F6FA;--cool:#F5F8FA;--ink:#12141D;--muted:#51606F;--hairline:#E7E8E8;--navy:#00345C;--blue:#2C5FA3;--gold:#E8A33D;--gold-tint:#FBF0DC;--navy-soft:#DCE8F2}
+:root{--paper:#FAFAF7;--white:#FFFFFF;--tint:#F2F6FA;--cool:#F5F8FA;--ink:#3F4A5A;--muted:#51606F;--hairline:#E7E8E8;--navy:#00345C;--blue:#2C5FA3;--gold:#E8A33D;--gold-tint:#FBF0DC;--navy-soft:#DCE8F2}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);font-size:16.5px;line-height:1.65}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--muted);font-size:16.5px;line-height:1.65}
   img{max-width:100%} a{color:var(--blue)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
   header.site{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--hairline)}
@@ -27,9 +27,9 @@
   @media (max-width:640px){.nav img.logo{height:36px}.nav .brand{font-size:22px;top:3px}.nav .brand .dot{width:6px;height:6px}}
   .eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--gold-tint);color:var(--navy);padding:7px 14px;border-radius:999px}
   .eyebrow.plain{background:none;padding:0;color:var(--blue)}
-  h1{font-size:44px;line-height:1.12;font-weight:800;letter-spacing:-.02em}
-  h2{font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
-  @media (max-width:640px){h1{font-size:32px}h2{font-size:25px}body{font-size:16px}}
+  h1{font-size:38px;line-height:1.12;font-weight:800;letter-spacing:-.02em}
+  h2{font-size:26px;line-height:1.2;font-weight:800;letter-spacing:-.015em}
+  @media (max-width:640px){h1{font-size:29px}h2{font-size:23px}body{font-size:16px}}
   .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;background:var(--gold);color:var(--ink);text-decoration:none;font-weight:700;padding:15px 32px;border-radius:10px;font-size:1.05rem}
   .btn:hover{background:#d18f24}
   footer.site{background:var(--paper);border-top:1px solid var(--hairline);padding:44px 0 52px;margin-top:0}
