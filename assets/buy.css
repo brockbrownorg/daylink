@@ -28,6 +28,8 @@
   .card.sel{border-color:var(--blue);box-shadow:0 0 0 3px rgba(44,95,163,.18)}
   .card.soon{border-style:dashed;cursor:default;opacity:.72}
   .card.soon:hover{border-color:var(--line)}
+  .card.locked{border-style:dashed;opacity:.72}
+  .card.locked:hover{border-color:var(--line)}
   .card h3{margin:0 0 4px;font-size:19px;color:var(--navy)}
   .card p{margin:0;color:var(--muted);font-size:14px}
   .tag{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;
