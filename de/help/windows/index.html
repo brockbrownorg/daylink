@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#00345C">
+<title>DayLink Hilfe für Windows — Einrichtung, Fliegen, Fehlerbehebung</title>
+<meta name="description" content="So installierst und nutzt du DayLink unter Windows: der Installationsassistent, die Meldungen von Browser und SmartScreen, die Verbindung zu deinen DJI Goggles 3, Bildraten, Sitzungsprotokolle und Fehlerbehebung.">
+<link rel="canonical" href="https://getdaylink.com/de/help/windows/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DayLink by DayOneJourneys">
+<meta property="og:title" content="DayLink Hilfe für Windows — Einrichtung, Fliegen, Fehlerbehebung">
+<meta property="og:description" content="Kurze Schritte in der Reihenfolge, in der du ihnen begegnest: die Installation, die Checkliste in der App, dein erster Flug und was zu tun ist, wenn dich etwas aufhält.">
+<meta property="og:url" content="https://getdaylink.com/de/help/windows/">
+<meta property="og:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta name="twitter:title" content="DayLink Hilfe für Windows — Einrichtung, Fliegen, Fehlerbehebung">
+<meta name="twitter:description" content="Kurze Schritte in der Reihenfolge, in der du ihnen begegnest: die Installation, die Checkliste in der App, dein erster Flug und was zu tun ist, wenn dich etwas aufhält.">
+<link rel="icon" type="image/png" href="../../..//assets/DayLink-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Windows SmartScreen stoppt DayLink. Was tue ich?", "acceptedAnswer": { "@type": "Answer", "text": "Das ist SmartScreen, das eine App trifft, die es noch nicht kennt. Wähle More info, dann Run anyway. DayLink für Windows ist noch nicht signiert, deshalb erscheint die Meldung beim ersten Mal. Eine signierte Version ist unterwegs, und sobald sie da ist, entfällt dieser Schritt." } },
+    { "@type": "Question", "name": "Mein Browser wollte den DayLink Download nicht behalten. Was tue ich?", "acceptedAnswer": { "@type": "Answer", "text": "Browser zeigen dieselbe Vorsicht bei kleinen, nicht signierten Apps. Wähle in Microsoft Edge bei der Download-Meldung Keep. Öffne in Chrome die Download-Liste und wähle Keep anyway. Führe dann die Installationsdatei aus." } },
+    { "@type": "Question", "name": "DayLink sagt, die Goggles seien nicht verbunden. Was prüfe ich?", "acceptedAnswer": { "@type": "Answer", "text": "Nutze ein USB-Datenkabel, kein reines Ladekabel. Schalte die Goggles ein und trage sie, denn sie schlafen ein, wenn sie nicht auf deinem Kopf sitzen. Ziehe dann das Kabel ab, stecke es wieder ein und tippe auf Connect. Ein anderes Kabel oder ein anderer USB-Anschluss löst die meisten Fälle." } },
+    { "@type": "Question", "name": "Der Stream schlägt gleich am Anfang fehl. Was ist los?", "acceptedAnswer": { "@type": "Answer", "text": "Gib Windows einen Moment, wenn die Goggles zum ersten Mal eingesteckt werden, und erlaube alles, was es zum Gerät fragt. Öffne dann das About-Fenster und nutze Disconnect & Reboot unter Troubleshooting, warte, bis die Goggles neu gestartet sind, und tippe dann wieder auf Connect." } },
+    { "@type": "Question", "name": "Das Bild wiederholt sich oder wirkt bei 100 fps ruckelig. Warum?", "acceptedAnswer": { "@type": "Answer", "text": "Dein Display läuft vielleicht mit 60 Hz, dann hat es oberhalb von 60 keine neuen Bilder für DayLink. Wähle die Rate, die dein Display liefern kann, oder nutze ein schnelleres Display. Schalte in deinem Simulator VSync aus und stelle sein Frame-Limit auf oder über die Rate, die du in DayLink wählst." } },
+    { "@type": "Question", "name": "Die Goggles zeigen das DayLink Logo und sonst nichts. Was passiert da?", "acceptedAnswer": { "@type": "Answer", "text": "Das ist der DayLink Startbildschirm. Er bleibt etwa fünf Sekunden, während der Stream startet, dann wechselt das Bild zu deinem Bildschirm. Bleibt das Logo deutlich länger, beende die Sitzung, ziehe das Kabel ab, stecke es wieder ein und tippe erneut auf Connect. Bleibt es trotzdem hängen, öffne das About-Fenster und nutze Disconnect & Reboot unter Troubleshooting, warte, bis die Goggles neu gestartet sind, und tippe dann wieder auf Connect." } },
+    { "@type": "Question", "name": "Meine Goggles haben eine andere Firmware. Was passiert?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink ist mit der Goggles 3 Firmware 01.00.1600 getestet. Mit einer anderen Version versucht es die App trotzdem, und sie sagt dir klar, dass diese Kombination nicht getestet ist. DayLink liest die Firmware beim Verbinden aus und zeigt sie in der App. In den Goggles findest du die Version unter Settings, dann About." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://getdaylink.com/" },
+    { "@type": "ListItem", "position": 2, "name": "DayLink Hilfe", "item": "https://getdaylink.com/de/help/" },
+    { "@type": "ListItem", "position": 3, "name": "DayLink Hilfe für Windows", "item": "https://getdaylink.com/de/help/windows/" }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../../..//assets/site.css">
+<link rel="stylesheet" href="../../..//assets/pages.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WCRHWPP6Y3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WCRHWPP6Y3');
+</script>
+<link rel="alternate" hreflang="en" href="https://getdaylink.com/help/windows/">
+<link rel="alternate" hreflang="es" href="https://getdaylink.com/es/help/windows/">
+<link rel="alternate" hreflang="fr" href="https://getdaylink.com/fr/help/windows/">
+<link rel="alternate" hreflang="de" href="https://getdaylink.com/de/help/windows/">
+<link rel="alternate" hreflang="pt" href="https://getdaylink.com/pt/help/windows/">
+<link rel="alternate" hreflang="it" href="https://getdaylink.com/it/help/windows/">
+<link rel="alternate" hreflang="x-default" href="https://getdaylink.com/help/windows/">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brandlink" href="../../../" aria-label="DayLink Startseite">
+      <img class="logo" src="../../../assets/DayOneJourneysLogo.png" width="220" height="170" alt="DayOneJourneys Logo">
+      <span class="brand">DayLink<span class="dot" aria-hidden="true"></span></span>
+    </a>
+    <nav>
+      <a href="../../../#how">Start</a>
+      <a href="../../../#app">App</a>
+      <a href="../../../#who">Piloten</a>
+      <a href="../../../#roadmap">Ausblick</a>
+      <a href="../../../development/">Entwicklung</a>
+      <a class="here" href="../../../help/">Hilfe</a>
+      <a href="../../../blog/">Blog</a>
+      <a class="shopbtn" href="../../../buy/">Kaufen</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../../../#how">Start</a>
+    <a href="../../../#app">App</a>
+    <a href="../../../#who">Piloten</a>
+    <a href="../../../#roadmap">Ausblick</a>
+    <a href="../../../development/">Entwicklung</a>
+    <a href="../../../help/">Hilfe</a>
+      <a href="../../../blog/">Blog</a>
+    <a class="mshop" href="../../../buy/">DayLink kaufen</a>
+  </div>
+</header>
+<main>
+
+<div class="pagehero">
+  <div class="wrap">
+    <span class="eyebrow">Hilfe · Windows</span>
+    <h1>DayLink Hilfe für Windows</h1>
+    <p class="lede">Kurze Schritte, in der Reihenfolge, in der du ihnen begegnest. Die Windows-App ist dasselbe DayLink, mit derselben Bereitschaftszeile, denselben fünf Werten und demselben Sitzungsprotokoll. Du bist stattdessen an einem Mac? Die <a href="../../mac/">Mac-Hilfeseite</a> behandelt diese Version.</p>
+  </div>
+</div>
+
+<section class="psec" id="need">
+  <div class="wrap">
+    <span class="eyebrow plain">Hier starten</span>
+    <p class="langnote">Diese Seite ist übersetzt, damit mehr Piloten sie lesen können. DayLink selbst, einschließlich der Wörter auf seinen Schaltflächen und in seinen Menüs, ist vorerst auf Englisch.</p>
+    <h2>Was du brauchst</h2>
+    <ul class="plainlist">
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Ein PC mit Windows 10 oder 11<small>Der Rechner, auf dem dein Simulator schon lebt, ist perfekt.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>DJI Goggles 3<small>Mit Firmware 01.00.1600, der Version, mit der DayLink getestet ist. Vor dem Start laden.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Ein USB-Datenkabel<small>Ein reines Ladekabel überträgt das Bild nicht.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Ein Simulator, oder irgendeine App<small>Was immer du in den Goggles sehen möchtest.</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="psec" id="install">
+  <div class="wrap">
+    <span class="eyebrow plain">Installation</span>
+    <h2>DayLink installieren</h2>
+    <ol class="steps">
+      <li><p><b>Lade DayLink für Windows</b> von der <a href="../../..//buy/">Kaufseite</a> herunter und öffne die Installationsdatei.</p></li>
+      <li><p><b>Dein Browser kann den Download anhalten.</b> Weil DayLink noch nicht signiert ist, sagen Edge oder Chrome vielleicht, die Datei werde nicht häufig heruntergeladen. Wähle Keep (in Chrome: Keep anyway in der Download-Liste). Es ist die Vorsicht, die jede kleine, nicht signierte App bekommt.</p></li>
+      <li><p><b>Arbeite dich durch den Installationsassistenten.</b> Er installiert DayLink nur für dein Benutzerkonto, es ist also kein Admin-Passwort einzugeben, und alles, was DayLink braucht, ist in der Installation enthalten. Die letzte Seite kann DayLink für dich öffnen.</p></li>
+      <li><p><b>Die eine SmartScreen-Meldung bestätigen.</b> Beim ersten Start von DayLink sagt Windows vielleicht, es habe deinen PC vor einer nicht erkannten App geschützt. Wähle More info, dann Run anyway. Diese Meldung erscheint, weil DayLink für Windows noch nicht signiert ist. Eine signierte Version ist unterwegs, und sobald sie da ist, entfällt dieser Schritt.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="psec" id="checklist">
+  <div class="wrap">
+    <span class="eyebrow plain">Die Bereitschaftszeile</span>
+    <h2>Die Bereitschaftszeile oben in der App</h2>
+    <p class="intro">Unter der Statuszeile führt DayLink eine Bereitschaftszeile, damit alles, was Windows stoppen kann, geklärt ist, bevor du dich verbindest, und nicht erst mitten im Stream auffällt.</p>
+    <figure class="shot">
+      <div class="frame"><img src="../../..//assets/help-main-win.jpg" width="1440" height="1252" alt="Das DayLink Fenster unter Windows vor dem Verbinden, mit der Statuszeile und einer Warnung, dass die Goggles nicht gefunden wurden, der Bereitschaftszeile, der Auswahl, was gesendet wird, den Bildraten, den Live-Werten und dem Sitzungsprotokoll"></div>
+      <figcaption>Das DayLink Fenster, bevor du dich verbindest. Die Bereitschaftszeile sitzt unter dem Status, darunter die Auswahl, was gesendet wird.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li><p><b>Alles ist eingebaut.</b> Wenn die Zeile Ready zeigt, sind die Streaming-Werkzeuge installiert, und StreamCore ist in die App selbst eingebaut. Es gibt nichts extra herunterzuladen, und Recheck prüft es erneut. Meldet sie je etwas Fehlendes, ist die Lösung, DayLink neu zu installieren.</p></li>
+      <li><p><b>Keine Bildschirm-Berechtigung zu erteilen.</b> Windows sperrt die Bildschirmaufnahme nicht so wie ein Mac, deshalb gilt der Screen Recording-Schritt von der Mac-Seite hier nicht.</p></li>
+      <li><p><b>Gib dem ersten Einstecken einen Moment.</b> Wenn die Goggles zum ersten Mal an einem PC eingesteckt werden, braucht Windows vielleicht ein paar Sekunden mit dem neuen USB-Gerät und fragt vielleicht dazu. Lass es fertig werden und erlaube alles, was es fragt, bevor du auf Connect tippst.</p></li>
+      <li><p><b>Merke dir die Rate deines Displays.</b> Die App liest dein Haupt-Display aus und startet die Frame rate-Auswahl bei einer Rate, die es liefern kann. Mehr dazu weiter unten.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="psec" id="connect">
+  <div class="wrap">
+    <span class="eyebrow plain">Connect</span>
+    <h2>Verbinden und fliegen</h2>
+    <ol class="steps">
+      <li><p><b>Stecke ein USB-Datenkabel ein</b> zwischen den Goggles und deinem PC.</p></li>
+      <li><p><b>Schalte die Goggles ein und setze sie auf.</b> Sie schlafen ein, wenn sie nicht auf deinem Kopf sitzen. Trage sie also, während du dich verbindest, und lade sie vorher.</p></li>
+      <li><p><b>Wähle, was gesendet wird.</b> Full Screen spiegelt das ganze Display. App Window sendet eine einzelne App, etwa einen Simulator. Wähle deinen Simulator aus der Dropdown-Liste unter den beiden Auswahlmöglichkeiten. Sie listet die Apps, die du offen hast, und die runde Schaltfläche daneben aktualisiert die Liste. Sagt eine Zeile unter der Liste, dein Simulator laufe nicht, öffne zuerst den Simulator und wähle ihn dann. Und klicke nach dem Verbinden in den Simulator hinein: Ein Simulator zeichnet sein Bild nur, solange er deine Aufmerksamkeit hat. Gib ihm den Klick, und die Goggles füllen sich.</p></li>
+      <li><p><b>Wähle eine Bildrate.</b> Beginne mit der Rate, die dein Display liefern kann. Auf einem schnellen Display ist 100 fps die bewährte Einstellung. 120 fps ist experimentell. Für das ruhigste Bild schalte VSync in deinem Simulator aus und stelle sein Frame-Limit auf oder über die Rate, die du hier wählst.</p></li>
+      <li><p><b>Tippe auf Connect.</b> DayLink führt seine Prüfungen aus, dann zeigen die Goggles etwa fünf Sekunden das DayLink Logo, während sich der Stream einrichtet. Danach wechselt das Bild live zu deinem Bildschirm. Gib ihm diese fünf Sekunden. Ein stilles Logo heißt, die Einrichtung arbeitet, es ist kein Stillstand.</p></li>
+    </ol>
+    <figure class="shot mid">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-picker-win.jpg" width="1300" height="483" alt="DayLink für Windows mit geöffneter App Window-Dropdown-Liste, die die gerade laufenden Apps zeigt"></div>
+      <figcaption>Die App Window-Dropdown-Liste zeigt die Apps, die du offen hast. Wähle eine, und genau das zeigen die Goggles.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="psec" id="numbers">
+  <div class="wrap">
+    <span class="eyebrow plain">Während du fliegst</span>
+    <h2>Die Werte und das Sitzungsprotokoll</h2>
+    <p class="intro">Fünf Live-Werte sitzen während einer Sitzung unter den Bedienelementen, darunter das Sitzungsprotokoll.</p>
+    <figure class="shot">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-tiles-win.jpg" width="1440" height="203" alt="Die fünf Live-Werte in DayLink für Windows: Shown, Unique, Round trip, Decode und Queue"></div>
+      <figcaption>Die fünf Werte, live, während du fliegst.</figcaption>
+    </figure>
+    <ul class="plainlist">
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Shown.</b> Bilder, die dir die Goggles gezeigt haben.<small>Sie steigt, solange du fliegst.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Unique.</b> Neue Bilder unter den gezeigten.<small>Stimmt sie mit Shown überein, war jedes Bild frisch. Eine Lücke heißt, Bilder haben sich wiederholt. Das passiert, wenn die gewählte Rate über dem liegt, was dein Display liefern kann.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Round trip.</b> Wie lange das Bild für den Weg braucht.<small>Etwa zehn Millisekunden bei einem guten Setup.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Decode.</b> Die Zeit, die die Goggles zum Dekodieren des Bildes brauchen.<small>Ein Teil des Round trip, einzeln gezeigt, damit du siehst, wo die Zeit hingeht.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Queue.</b> Bilder, die in der Reihe warten.<small>Nahe null ist gesund. Eine wachsende Queue heißt, ein Kabel oder ein Computer braucht Entlastung.</small></span></li>
+    </ul>
+    <div class="about-row">
+    <div class="notebox">
+      <p><b>Stop</b> beendet nur den Stream und lässt alles für das nächste Mal bereit. <b>Disconnect &amp; Reboot</b> sitzt im About-Fenster, unter Troubleshooting. Es startet die Goggles neu und versetzt sie in den Auslieferungszustand, genau wie vor deiner Verbindung. Das nächste Connect richtet alles wieder ein.</p>
+    </div>
+    <figure class="shot slim">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-about-win.jpg" width="720" height="1051" alt="Das DayLink About-Fenster unter Windows, mit den Open-Source-Danksagungen und der Schaltfläche Disconnect & Reboot unter Troubleshooting"></div>
+      <figcaption>Das About-Fenster. Es würdigt die Open-Source-Projekte, auf denen DayLink aufbaut, und Disconnect &amp; Reboot sitzt unten unter Troubleshooting.</figcaption>
+    </figure>
+    </div>
+  </div>
+</section>
+
+<section class="psec" id="logs">
+  <div class="wrap">
+    <span class="eyebrow plain">Protokolle und Support</span>
+    <h2>Sitzungsprotokolle und schnelle Hilfe</h2>
+    <div class="col">
+      <p>Jede Sitzung speichert während des Laufs ihre eigene Protokolldatei auf deinem PC, im Ordner Logs innerhalb des DayLink-Ordners unter deinem Benutzer-AppData, und jede Datei beginnt mit einer Prüfung, ob alles, was DayLink braucht, vorhanden ist. Name und Ordner des aktuellen Protokolls stehen auch in der App unter dem Protokoll, und die Schaltfläche Open log folder bringt dich direkt dorthin. Stürzt eine Sitzung je ab, hält das Protokoll trotzdem die ganze Geschichte bis zur letzten Zeile.</p>
+      <p>Wenn dich etwas aufhält, nutze zuerst <b>Copy diagnostics</b> in der App. Es legt eine kurze Zusammenfassung in deine Zwischenablage: die App- und Windows-Versionen, deine Einstellungen und die letzten Werte der Sitzung. Füge diese Zusammenfassung in das <a href="../../..//support/">Support-Formular</a> ein und hänge wenn möglich die Protokolldatei der Sitzung an. Das ist der schnellste Weg zu einer Antwort, denn es zeigt genau, wo es gestoppt hat.</p>
+    </div>
+  </div>
+</section>
+
+<section class="psec" id="troubleshooting">
+  <div class="wrap">
+    <span class="eyebrow plain">Troubleshooting</span>
+    <h2>Wenn dich etwas aufhält</h2>
+    <p class="intro">Finde das Problem so, wie es von deinem Stuhl aussieht. Eine Prüfung nach der anderen, der Reihe nach.</p>
+    <div class="trouble">
+      <div class="t-item">
+        <h3>Windows sagt, es habe deinen PC geschützt</h3>
+        <p>Das ist SmartScreen, das eine App trifft, die es noch nicht kennt. Wähle <b>More info</b>, dann <b>Run anyway</b>. DayLink für Windows ist noch nicht signiert, deshalb erscheint die Meldung beim ersten Mal. Eine signierte Version ist unterwegs, und sobald sie da ist, entfällt dieser Schritt.</p>
+      </div>
+      <div class="t-item">
+        <h3>Mein Browser wollte den Download nicht behalten</h3>
+        <p>Browser zeigen dieselbe Vorsicht bei kleinen, nicht signierten Apps. Wähle in Microsoft Edge bei der Download-Meldung <b>Keep</b>. Öffne in Chrome die Download-Liste und wähle <b>Keep anyway</b>. Führe dann die Installationsdatei aus.</p>
+      </div>
+      <div class="t-item">
+        <h3>Die App sagt, die Goggles seien nicht verbunden</h3>
+        <p>Nutze ein <b>USB-Datenkabel</b>, kein reines Ladekabel. Schalte die Goggles ein und trage sie, denn sie schlafen ein, wenn sie nicht auf deinem Kopf sitzen. Ziehe dann das Kabel ab, stecke es wieder ein und tippe auf Connect. Ein anderes Kabel oder ein anderer USB-Anschluss löst die meisten Fälle.</p>
+      </div>
+      <div class="t-item">
+        <h3>Der Stream schlägt gleich am Anfang fehl</h3>
+        <p>Gib Windows einen Moment, wenn die Goggles zum ersten Mal eingesteckt werden, und erlaube alles, was es zum Gerät fragt. Öffne dann das About-Fenster und nutze <b>Disconnect &amp; Reboot</b> unter Troubleshooting, warte, bis die Goggles neu gestartet sind, und tippe dann wieder auf Connect.</p>
+      </div>
+      <div class="t-item">
+        <h3>Das Bild wiederholt sich oder wirkt bei 100 fps ruckelig</h3>
+        <p>Dein Display läuft vielleicht mit <b>60 Hz</b>, dann hat es oberhalb von 60 keine neuen Bilder für DayLink. Wähle die Rate, die dein Display liefern kann, oder nutze ein schnelleres Display. Schalte in deinem Simulator VSync aus und stelle sein Frame-Limit auf oder über die Rate, die du in DayLink wählst.</p>
+      </div>
+      <div class="t-item">
+        <h3>Das DayLink Logo bleibt auf dem Bildschirm</h3>
+        <p>Das ist der DayLink Startbildschirm. Er bleibt etwa <b>fünf Sekunden</b>, während der Stream startet, dann wechselt das Bild zu deinem Bildschirm. Bleibt das Logo deutlich länger, beende die Sitzung, ziehe das Kabel ab, stecke es wieder ein und tippe erneut auf Connect. Bleibt es trotzdem hängen, öffne das About-Fenster und nutze <b>Disconnect &amp; Reboot</b> unter Troubleshooting, warte, bis die Goggles neu gestartet sind, und tippe dann wieder auf Connect.</p>
+      </div>
+      <div class="t-item">
+        <h3>Windows fragt beim Einstecken nach den Goggles</h3>
+        <p>Lass es fertig werden und <b>erlaube</b>, was es fragt. Das erste Einstecken an einem neuen PC ist das einzige Mal, dass das passiert.</p>
+      </div>
+      <div class="t-item">
+        <h3>Deine Goggles haben eine andere Firmware</h3>
+        <p>DayLink ist mit der Goggles 3 Firmware <b>01.00.1600</b> getestet. Mit einer anderen Version versucht es die App trotzdem, und sie sagt dir klar, dass diese Kombination nicht getestet ist. DayLink liest die Firmware beim Verbinden aus und zeigt sie in der App. In den Goggles findest du die Version unter Settings, dann About.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta-band">
+    <h2>Kommst du nicht weiter?</h2>
+    <p>Schick es ein. Das Support-Formular nimmt deine Copy diagnostics-Zusammenfassung und dein Sitzungsprotokoll, und du bekommst eine Antwort per E-Mail mit einem Referenzcode für den Verlauf. Fragen, die dort ankommen, formen die nächste Runde an Korrekturen, und die Entwicklungsseite zeigt, was aus diesen Korrekturen wird.</p>
+    <div class="row">
+      <a class="btn" href="../../..//support/">Support kontaktieren</a>
+      <a class="alt" href="../../..//development/">Zur Entwicklungsseite</a>
+    </div>
+  </div>
+</div>
+
+</main>
+<div class="wrap">
+  <nav class="langrow" aria-label="Language">
+    <span class="langrow-label">Lesen in:</span>
+    <a class="langpill" href="../../../help/windows/" hreflang="en" lang="en">English</a>
+    <a class="langpill" href="../../../es/help/windows/" hreflang="es" lang="es">Español</a>
+    <a class="langpill" href="../../../fr/help/windows/" hreflang="fr" lang="fr">Français</a>
+    <a class="langpill on" href="./" hreflang="de" lang="de" aria-current="true">Deutsch</a>
+    <a class="langpill" href="../../../pt/help/windows/" hreflang="pt" lang="pt">Português</a>
+    <a class="langpill" href="../../../it/help/windows/" hreflang="it" lang="it">Italiano</a>
+  </nav>
+</div>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <img src="../../../assets/DayOneJourneysLogo.png" width="220" height="170" loading="lazy" alt="DayOneJourneys Logo">
+      <div class="who">
+        <b>DayLink von DayOneJourneys</b>
+        <span>Flieg weiter, bei jedem Wetter.</span>
+      </div>
+      <div class="links">
+        <a href="../../../development/">Entwicklung</a>
+        <a href="../../../help/">Hilfe</a>
+        <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
+      </div>
+    </div>
+    <div class="share">
+      <span class="share-label">DayLink teilen</span>
+      <div class="share-row">
+        <a class="share-btn" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Auf Facebook teilen" title="Auf Facebook teilen"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+        <a class="share-btn" data-share="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgetdaylink.com%2F&amp;text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%2C%20for%20Mac%20and%20Windows" target="_blank" rel="noopener" aria-label="Auf X teilen" title="Auf X teilen"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+        <a class="share-btn" data-share="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fgetdaylink.com%2F&amp;title=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203" target="_blank" rel="noopener" aria-label="Auf Reddit teilen" title="Auf Reddit teilen"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a>
+        <a class="share-btn" data-share="whatsapp" href="https://wa.me/?text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%20https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Auf WhatsApp teilen" title="Auf WhatsApp teilen"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        <a class="share-btn" data-share="email" href="mailto:?subject=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203&amp;body=https%3A%2F%2Fgetdaylink.com%2F" aria-label="Per E-Mail teilen" title="Per E-Mail teilen"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        <button class="share-btn copybtn" type="button" aria-label="Link zu dieser Seite kopieren" title="Link zu dieser Seite kopieren"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+      </div>
+    </div>
+    <p class="fineprint">DayLink ist ein persönliches Projekt von DayOneJourneys. Es steht in keiner Verbindung zu DJI. DJI und Goggles 3 sind Marken der jeweiligen Inhaber. Die auf dieser Seite genannten Bildwerte stammen von meinem eigenen Setup. Deine Ergebnisse können abweichen.</p>
+  </div>
+</footer>
+
+<script src="../../..//assets/site.js" defer></script>
+</body>
+</html>
