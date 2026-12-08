@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#00345C">
+<title>Ajuda do DayLink para Mac — Configuração, voo e solução de problemas</title>
+<meta name="description" content="Como instalar e usar o DayLink em um Mac: a lista de verificação no app, como conectar aos seus DJI Goggles 3, taxas de quadros, logs da sessão e solução de problemas.">
+<link rel="canonical" href="https://getdaylink.com/pt/help/mac/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DayLink by DayOneJourneys">
+<meta property="og:title" content="Ajuda do DayLink para Mac — Configuração, voo e solução de problemas">
+<meta property="og:description" content="Passos curtos, na ordem em que você vai encontrá-los: instalação, a lista de verificação no app, o seu primeiro voo e o que fazer quando algo trava.">
+<meta property="og:url" content="https://getdaylink.com/pt/help/mac/">
+<meta property="og:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta name="twitter:title" content="Ajuda do DayLink para Mac — Configuração, voo e solução de problemas">
+<meta name="twitter:description" content="Passos curtos, na ordem em que você vai encontrá-los: instalação, a lista de verificação no app, o seu primeiro voo e o que fazer quando algo trava.">
+<link rel="icon" type="image/png" href="../../..//assets/DayLink-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "O DayLink diz que os goggles não estão conectados. O que eu verifico?", "acceptedAnswer": { "@type": "Answer", "text": "Use um cabo de dados USB, não um cabo só de carga. Ligue os goggles e coloque-os na cabeça, pois eles dormem fora dela. Depois desconecte o cabo, conecte de novo e toque em Connect. Um cabo diferente ou uma porta diferente resolve a maioria dos casos." } },
+    { "@type": "Question", "name": "O macOS não abre o DayLink. O que eu faço?", "acceptedAnswer": { "@type": "Answer", "text": "O DayLink atual é assinado e notarizado pela Apple, então ele abre sem problemas. Se o macOS ainda assim bloquear a sua cópia, provavelmente é um download antigo, de antes da assinatura. Baixe o DayLink de novo na página de compra e abra a cópia nova." } },
+    { "@type": "Question", "name": "A transmissão falha logo no início. O que está errado?", "acceptedAnswer": { "@type": "Answer", "text": "Quase sempre é a permissão de Gravação de Tela. O DayLink pede essa permissão na primeira vez que abre. Se ela estiver faltando, abra os Ajustes do Sistema, depois Privacidade e Segurança, depois Gravação de Tela, e ative o DayLink. O DayLink reinicia sozinho uma vez para a permissão valer. Depois conecte de novo." } },
+    { "@type": "Question", "name": "A imagem repete ou parece travada a 100 fps. Por quê?", "acceptedAnswer": { "@type": "Answer", "text": "Sua tela pode atualizar a 60 Hz, então ela não tem quadros novos para dar ao DayLink acima de 60. Escolha a taxa que a sua tela consegue alimentar, ou use uma tela mais rápida. No seu simulador, desligue o VSync e ajuste o limite de quadros para a taxa que você escolheu no DayLink ou acima dela." } },
+    { "@type": "Question", "name": "Os goggles mostram o logotipo do DayLink e nada mais. O que está acontecendo?", "acceptedAnswer": { "@type": "Answer", "text": "Essa é a tela de abertura do DayLink, e ela fica por cerca de cinco segundos enquanto a transmissão começa, depois a imagem corta para a sua tela. Se o logotipo ficar bem além disso, pare a sessão, desconecte o cabo, conecte de novo e toque em Connect outra vez. Se ainda assim travar, abra a janela About e use Disconnect & Reboot em Troubleshooting, espere os goggles reiniciarem e toque em Connect outra vez." } },
+    { "@type": "Question", "name": "O macOS pede para permitir um acessório quando conecto os goggles. Devo permitir?", "acceptedAnswer": { "@type": "Answer", "text": "Clique em Permitir. É o seu Mac se protegendo, e ele pergunta uma vez por cabo." } },
+    { "@type": "Question", "name": "Meus goggles estão em um firmware diferente. O que acontece?", "acceptedAnswer": { "@type": "Answer", "text": "O DayLink é testado com o firmware 01.00.1600 dos Goggles 3. Em outra versão, ele ainda tenta, e o app avisa claramente que a combinação não foi testada. O DayLink lê o firmware quando você conecta e mostra no app. Nos goggles, a versão fica em Settings, depois About." } }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://getdaylink.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Ajuda do DayLink", "item": "https://getdaylink.com/pt/help/" },
+    { "@type": "ListItem", "position": 3, "name": "Ajuda do DayLink para Mac", "item": "https://getdaylink.com/pt/help/mac/" }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../../..//assets/site.css">
+<link rel="stylesheet" href="../../..//assets/pages.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WCRHWPP6Y3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WCRHWPP6Y3');
+</script>
+<link rel="alternate" hreflang="en" href="https://getdaylink.com/help/mac/">
+<link rel="alternate" hreflang="es" href="https://getdaylink.com/es/help/mac/">
+<link rel="alternate" hreflang="fr" href="https://getdaylink.com/fr/help/mac/">
+<link rel="alternate" hreflang="de" href="https://getdaylink.com/de/help/mac/">
+<link rel="alternate" hreflang="pt" href="https://getdaylink.com/pt/help/mac/">
+<link rel="alternate" hreflang="it" href="https://getdaylink.com/it/help/mac/">
+<link rel="alternate" hreflang="x-default" href="https://getdaylink.com/help/mac/">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brandlink" href="../../../" aria-label="DayLink home">
+      <img class="logo" src="../../../assets/DayOneJourneysLogo.png" width="220" height="170" alt="Logotipo da DayOneJourneys">
+      <span class="brand">DayLink<span class="dot" aria-hidden="true"></span></span>
+    </a>
+    <nav>
+      <a href="../../../#how">Começar</a>
+      <a href="../../../#app">App</a>
+      <a href="../../../#who">Pilotos</a>
+      <a href="../../../#roadmap">Novidades</a>
+      <a href="../../../development/">Dev</a>
+      <a class="here" href="../../../help/">Ajuda</a>
+      <a href="../../../blog/">Blog</a>
+      <a class="shopbtn" href="../../../buy/">Comprar</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../../../#how">Começar</a>
+    <a href="../../../#app">App</a>
+    <a href="../../../#who">Pilotos</a>
+    <a href="../../../#roadmap">Novidades</a>
+    <a href="../../../development/">Dev</a>
+    <a href="../../../help/">Ajuda</a>
+      <a href="../../../blog/">Blog</a>
+    <a class="mshop" href="../../../buy/">Comprar o DayLink</a>
+  </div>
+</header>
+<main>
+
+<div class="pagehero">
+  <div class="wrap">
+    <span class="eyebrow">Ajuda · Mac</span>
+    <h1>Ajuda do DayLink para Mac</h1>
+    <p class="lede">Passos curtos, na ordem em que você vai encontrá-los, com as telas que você realmente vai ver. Esta página cobre a versão para Mac. Está em um PC? A <a href="../../windows/">página de ajuda do Windows</a> cobre o mesmo conteúdo para Windows.</p>
+  </div>
+</div>
+
+<section class="psec" id="need">
+  <div class="wrap">
+    <span class="eyebrow plain">Comece aqui</span>
+    <p class="langnote">Esta página foi traduzida para que mais pilotos possam lê-la. O DayLink em si, incluindo as palavras em seus botões e menus, está em inglês por enquanto.</p>
+    <h2>O que você precisa</h2>
+    <ul class="plainlist">
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Um Mac com Apple Silicon<small>Rodando macOS 14 ou posterior.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>DJI Goggles 3<small>Com o firmware 01.00.1600, a versão com a qual o DayLink é testado. Carregado antes de começar.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Um cabo de dados USB<small>Um cabo só de carga não transmite a imagem.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Um simulador, ou qualquer app<small>O que você quiser ver dentro dos goggles.</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="psec" id="install">
+  <div class="wrap">
+    <span class="eyebrow plain">Instalação</span>
+    <h2>Instale o DayLink</h2>
+    <ol class="steps">
+      <li><p><b>Baixe o instalador para Mac</b> na <a href="../../..//buy/">página de compra</a> e abra o zip.</p></li>
+      <li><p><b>Execute o Install DayLink Mac.</b></p></li>
+      <li><p><b>O instalador termina abrindo o DayLink.</b> O DayLink é assinado e notarizado pela Apple, então ele abre sem problemas, sem nenhum aviso para você clicar.</p></li>
+      <li><p><b>Siga a configuração curta com que o DayLink abre.</b> Ele pede ao macOS a Gravação de Tela, a única permissão de que precisa para capturar a sua tela. Ative a chave do DayLink no painel de Ajustes para o qual ele leva você. O DayLink percebe sozinho, reinicia uma vez e chega ao Ready. Essa permissão é concedida uma única vez.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="psec" id="checklist">
+  <div class="wrap">
+    <span class="eyebrow plain">A lista de verificação</span>
+    <h2>A lista de verificação no topo do app</h2>
+    <p class="intro">O DayLink abre com uma lista de verificação curta, para que as coisas que o macOS pode bloquear sejam resolvidas antes de você conectar, e não descobertas no meio da transmissão.</p>
+    <figure class="shot">
+      <div class="frame"><img src="../../..//assets/help-main.jpg" width="1440" height="1333" alt="A janela do DayLink em um Mac antes de conectar, mostrando a linha de status, a linha de prontidão, o que enviar, as opções de taxa de quadros, os números ao vivo e o log da sessão"></div>
+      <figcaption>A janela do DayLink antes de você conectar. A linha de prontidão fica abaixo do status, com o que enviar logo abaixo dela.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li><p><b>Conceda a Gravação de Tela.</b> O próprio DayLink pede isso na primeira vez que abre, como parte da configuração. Se essa linha algum dia mostrar que está faltando, toque no botão ao lado dela para abrir o painel certo dos Ajustes e ative o DayLink. O DayLink reinicia sozinho uma vez para a permissão valer. Não é preciso fechar e reabrir o app manualmente.</p></li>
+      <li><p><b>Permita o acessório.</b> Quando você conecta os goggles, o macOS pode pedir para permitir o acessório. Clique em Permitir. É o seu Mac se protegendo, e ele pergunta uma vez por cabo.</p></li>
+      <li><p><b>Nada mais para instalar.</b> Tudo de que o DayLink precisa já vem embutido. Se essa linha algum dia indicar que algo está faltando, reinstalar o DayLink resolve.</p></li>
+      <li><p><b>Observe a taxa da sua tela.</b> A lista lê a sua tela principal e inicia o seletor de taxa de quadros em uma taxa que ela consegue alimentar. Mais sobre isso abaixo.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="psec" id="connect">
+  <div class="wrap">
+    <span class="eyebrow plain">Connect</span>
+    <h2>Conecte e voe</h2>
+    <ol class="steps">
+      <li><p><b>Conecte um cabo de dados USB</b> entre os goggles e o seu Mac.</p></li>
+      <li><p><b>Ligue os goggles e coloque-os na cabeça.</b> Eles dormem quando estão fora da sua cabeça, então mantenha-os colocados enquanto conecta, e carregue-os antes.</p></li>
+      <li><p><b>Escolha o que enviar.</b> O Full Screen espelha a tela inteira. O App Window envia um único app, como um simulador. Toque em App Window e o DayLink pergunta qual app, listando os que estão abertos naquele momento. Escolha o seu simulador nessa lista. Se enviar um simulador dessa forma, clique dentro dele depois de conectar: um simulador só desenha a imagem enquanto tem a sua atenção, então dê esse clique e os goggles preenchem a imagem.</p></li>
+      <li><p><b>Escolha uma taxa de quadros.</b> Comece pela taxa que a sua tela consegue alimentar. Em uma tela rápida, 100 fps é a configuração comprovada. 120 fps é experimental. Para a imagem mais suave, desligue o VSync no seu simulador e ajuste o limite de quadros dele para a taxa que você escolher aqui ou acima dela.</p></li>
+      <li><p><b>Toque em Connect.</b> O DayLink faz as verificações dele, e então os goggles mostram o logotipo do DayLink por cerca de cinco segundos enquanto a transmissão se prepara. Depois a imagem corta para a sua tela, ao vivo. Dê esses cinco segundos a ele. Um logotipo parado é a configuração trabalhando, não um travamento.</p></li>
+    </ol>
+    <figure class="shot mid">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-picker.jpg" width="912" height="648" alt="O DayLink perguntando qual app enviar, com uma lista dos apps abertos no momento"></div>
+      <figcaption>Tocar em App Window mostra os apps que você tem abertos. Escolha um, e é isso que os goggles mostram.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="psec" id="numbers">
+  <div class="wrap">
+    <span class="eyebrow plain">Enquanto você voa</span>
+    <h2>Os números e o log da sessão</h2>
+    <p class="intro">Cinco números ao vivo ficam abaixo dos controles enquanto uma sessão roda, com o log da sessão abaixo deles.</p>
+    <figure class="shot">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-stream.jpg" width="937" height="570" alt="O DayLink durante a transmissão: a fileira de números ao vivo e o log da sessão se enchendo com o registro da conexão"></div>
+      <figcaption>Uma sessão em andamento. Os números são ao vivo, e o log registra cada passo da conexão conforme ela acontece.</figcaption>
+    </figure>
+    <ul class="plainlist">
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Shown.</b> Quadros que os goggles mostraram a você.<small>Ele sobe enquanto você voar.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Unique.</b> Quadros novos entre os exibidos.<small>Quando ele iguala o Shown, cada quadro era novo. Uma diferença significa quadros repetidos, que é o que acontece quando a taxa escolhida está acima do que a sua tela consegue alimentar.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Round trip.</b> Quanto tempo a imagem leva para ir e voltar.<small>Cerca de dez milissegundos em uma boa configuração.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Decode.</b> Tempo que os goggles gastam decodificando a imagem.<small>Parte do Round trip, mostrado separadamente para você ver para onde vai o tempo.</small></span></li>
+      <li><span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><b>Queue.</b> Quadros esperando na fila.<small>Perto de zero é saudável. Uma fila que cresce é um cabo ou um computador pedindo alívio.</small></span></li>
+    </ul>
+    <div class="about-row">
+    <div class="notebox">
+      <p><b>Stop</b> encerra apenas a transmissão e deixa tudo pronto para a próxima vez. O <b>Disconnect &amp; Reboot</b> fica na janela About, em Troubleshooting. Ele reinicia os goggles e os devolve ao estado original, exatamente como estavam antes de você conectar. O próximo Connect configura tudo de novo.</p>
+    </div>
+    <figure class="shot slim">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-about.jpg" width="1040" height="1603" alt="A janela About do DayLink, mostrando os agradecimentos aos projetos de código aberto e o botão Disconnect and Reboot em Troubleshooting"></div>
+      <figcaption>A janela About. Ela credita os projetos de código aberto sobre os quais o DayLink foi construído, e o Disconnect &amp; Reboot fica em Troubleshooting, na parte inferior.</figcaption>
+    </figure>
+    </div>
+  </div>
+</section>
+
+<section class="psec" id="logs">
+  <div class="wrap">
+    <span class="eyebrow plain">Logs e suporte</span>
+    <h2>Logs da sessão, e como conseguir ajuda rápido</h2>
+    <div class="col">
+      <p>Cada sessão salva o seu próprio arquivo de log no seu Mac enquanto roda, em uma pasta chamada DayLink dentro de Logs da Biblioteca, e cada arquivo começa com uma verificação de que tudo de que o DayLink precisa está no lugar. Se uma sessão algum dia travar, o log ainda guarda a história inteira até a última linha.</p>
+      <p>Se algo travar você, use primeiro o <b>Copy diagnostics</b> no app. Ele coloca um resumo curto na sua área de transferência: as versões do app e do macOS, as suas configurações e os últimos números da sessão. Cole esse resumo no <a href="../../..//support/">formulário de suporte</a> e anexe o arquivo de log da sessão, se puder. É o caminho mais rápido para uma resposta, porque ele mostra exatamente onde as coisas pararam.</p>
+    </div>
+    <figure class="shot">
+      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-log.jpg" width="1406" height="414" alt="O log da sessão do DayLink, com os botões Copy diagnostics e Open log folder abaixo dele"></div>
+      <figcaption>O log da sessão enquanto se preenche, com o Copy diagnostics e a pasta de logs logo abaixo dele.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="psec" id="troubleshooting">
+  <div class="wrap">
+    <span class="eyebrow plain">Solução de problemas</span>
+    <h2>Quando algo trava você</h2>
+    <p class="intro">Encontre o problema do jeito que ele aparece da sua cadeira. Uma verificação de cada vez, em ordem.</p>
+    <div class="trouble">
+      <div class="t-item">
+        <h3>O app diz que os goggles não estão conectados</h3>
+        <p>Use um <b>cabo de dados USB</b>, não um cabo só de carga. Ligue os goggles e coloque-os na cabeça, pois eles dormem fora dela. Depois desconecte o cabo, conecte de novo e toque em Connect. Um cabo diferente ou uma porta diferente resolve a maioria dos casos.</p>
+      </div>
+      <div class="t-item">
+        <h3>O macOS não abre o DayLink</h3>
+        <p>O DayLink atual é <b>assinado e notarizado</b> pela Apple, então ele abre sem problemas. Se o macOS ainda assim bloquear a sua cópia, provavelmente é um download antigo, de antes da assinatura. Baixe o DayLink de novo na página de compra e abra a cópia nova.</p>
+      </div>
+      <div class="t-item">
+        <h3>A transmissão falha logo no início</h3>
+        <p>Quase sempre é a permissão de <b>Gravação de Tela</b>. O DayLink pede essa permissão na primeira vez que abre. Se ela estiver faltando, abra os Ajustes do Sistema, depois Privacidade e Segurança, depois Gravação de Tela, e ative o DayLink. O DayLink reinicia sozinho uma vez para a permissão valer. Depois conecte de novo.</p>
+      </div>
+      <div class="t-item">
+        <h3>A imagem repete ou parece travada a 100 fps</h3>
+        <p>Sua tela pode atualizar a <b>60 Hz</b>, então ela não tem quadros novos para dar ao DayLink acima de 60. Escolha a taxa que a sua tela consegue alimentar, ou use uma tela mais rápida. No seu simulador, desligue o VSync e ajuste o limite de quadros para a taxa que você escolheu no DayLink ou acima dela.</p>
+      </div>
+      <div class="t-item">
+        <h3>O logotipo do DayLink fica na tela</h3>
+        <p>Essa é a tela de abertura do DayLink, e ela fica por cerca de <b>cinco segundos</b> enquanto a transmissão começa, depois a imagem corta para a sua tela. Se o logotipo ficar bem além disso, pare a sessão, desconecte o cabo, conecte de novo e toque em Connect outra vez. Se ainda assim travar, abra a janela About e use <b>Disconnect &amp; Reboot</b> em Troubleshooting, espere os goggles reiniciarem e toque em Connect outra vez.</p>
+      </div>
+      <div class="t-item">
+        <h3>O macOS pede para permitir um acessório</h3>
+        <p>Clique em <b>Permitir</b>. É o seu Mac se protegendo, e ele pergunta uma vez por cabo.</p>
+      </div>
+      <div class="t-item">
+        <h3>Seus goggles estão em um firmware diferente</h3>
+        <p>O DayLink é testado com o firmware <b>01.00.1600</b> dos Goggles 3. Em outra versão, ele ainda tenta, e o app avisa claramente que a combinação não foi testada. O DayLink lê o firmware quando você conecta e mostra no app. Nos goggles, a versão fica em Settings, depois About.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta-band">
+    <h2>Ainda travado?</h2>
+    <p>Envie para nós. O formulário de suporte aceita o seu resumo do Copy diagnostics e o seu log da sessão, e você recebe uma resposta por e-mail com um código de referência para a conversa. As perguntas enviadas para lá moldam a próxima rodada de correções, e a página de desenvolvimento mostra no que essas correções se transformam.</p>
+    <div class="row">
+      <a class="btn" href="../../..//support/">Falar com o suporte</a>
+      <a class="alt" href="../../..//development/">Ver a página de desenvolvimento</a>
+    </div>
+  </div>
+</div>
+
+</main>
+<div class="wrap">
+  <nav class="langrow" aria-label="Language">
+    <span class="langrow-label">Ler em:</span>
+    <a class="langpill" href="../../../help/mac/" hreflang="en" lang="en">English</a>
+    <a class="langpill" href="../../../es/help/mac/" hreflang="es" lang="es">Español</a>
+    <a class="langpill" href="../../../fr/help/mac/" hreflang="fr" lang="fr">Français</a>
+    <a class="langpill" href="../../../de/help/mac/" hreflang="de" lang="de">Deutsch</a>
+    <a class="langpill on" href="./" hreflang="pt" lang="pt" aria-current="true">Português</a>
+    <a class="langpill" href="../../../it/help/mac/" hreflang="it" lang="it">Italiano</a>
+  </nav>
+</div>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <img src="../../../assets/DayOneJourneysLogo.png" width="220" height="170" loading="lazy" alt="Logotipo da DayOneJourneys">
+      <div class="who">
+        <b>DayLink por DayOneJourneys</b>
+        <span>Continue voando, faça o tempo que fizer.</span>
+      </div>
+      <div class="links">
+        <a href="../../../development/">Desenvolvimento</a>
+        <a href="../../../help/">Ajuda</a>
+        <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
+      </div>
+    </div>
+    <div class="share">
+      <span class="share-label">Compartilhar o DayLink</span>
+      <div class="share-row">
+        <a class="share-btn" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Share on Facebook"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+        <a class="share-btn" data-share="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgetdaylink.com%2F&amp;text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%2C%20for%20Mac%20and%20Windows" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+        <a class="share-btn" data-share="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fgetdaylink.com%2F&amp;title=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203" target="_blank" rel="noopener" aria-label="Share on Reddit" title="Share on Reddit"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a>
+        <a class="share-btn" data-share="whatsapp" href="https://wa.me/?text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%20https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        <a class="share-btn" data-share="email" href="mailto:?subject=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203&amp;body=https%3A%2F%2Fgetdaylink.com%2F" aria-label="Share by email" title="Share by email"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        <button class="share-btn copybtn" type="button" aria-label="Copy the link to this page" title="Copy the link to this page"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+      </div>
+    </div>
+    <p class="fineprint">O DayLink é um projeto pessoal da DayOneJourneys. Ele não tem vínculo com a DJI. DJI e Goggles 3 são marcas de seus respectivos donos. Os números de imagem mencionados nesta página vêm da minha própria configuração. Seus resultados podem variar.</p>
+  </div>
+</footer>
+
+<script src="../../..//assets/site.js" defer></script>
+</body>
+</html>
