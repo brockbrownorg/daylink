@@ -89,3 +89,9 @@ input:-webkit-autofill,textarea:-webkit-autofill{-webkit-box-shadow:0 0 0 60px #
 .langpill.on:hover{background:var(--navy);color:#fff}
 .langswitch-buy{padding:14px 0 2px}
 @media (max-width:640px){.langswitch{justify-content:center;padding:8px 0}.langswitch-label{display:none}.langpill{padding:6px 12px}}
+
+/* Why DayLink block on the buy page */
+.why ul{margin:0;padding:0;list-style:none}
+.why li{margin:0 0 12px;line-height:1.55}
+.why li:last-child{margin-bottom:0}
+.why .betanote{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);line-height:1.55}
