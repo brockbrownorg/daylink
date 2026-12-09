@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#00345C">
+<title>Sviluppo DayLink — Roadmap e ciò che è già uscito</title>
+<meta name="description" content="Dove sta andando DayLink e ciò che è già uscito: la roadmap pubblica di DayLink, in ordine in costruzione ora, prossimi e più avanti, più il registro delle versioni.">
+<link rel="canonical" href="https://getdaylink.com/it/development/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DayLink by DayOneJourneys">
+<meta property="og:title" content="Sviluppo DayLink — Roadmap e ciò che è già uscito">
+<meta property="og:description" content="Ciò che è uscito, ciò che si sta costruendo ora e ciò che viene dopo per DayLink, l'app di simulazione FPV per DJI Goggles 3.">
+<meta property="og:url" content="https://getdaylink.com/it/development/">
+<meta property="og:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta name="twitter:title" content="Sviluppo DayLink — Roadmap e ciò che è già uscito">
+<meta name="twitter:description" content="Ciò che è uscito, ciò che si sta costruendo ora e ciò che viene dopo per DayLink, l'app di simulazione FPV per DJI Goggles 3.">
+<link rel="icon" type="image/png" href="../../assets/DayLink-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Sviluppo DayLink — Roadmap e ciò che è già uscito",
+  "url": "https://getdaylink.com/it/development/",
+  "description": "La roadmap pubblica e il registro delle versioni di DayLink, da DayOneJourneys.",
+  "isPartOf": { "@type": "WebSite", "name": "DayLink by DayOneJourneys", "url": "https://getdaylink.com/" }
+}
+</script>
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/pages.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WCRHWPP6Y3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WCRHWPP6Y3');
+</script>
+<link rel="alternate" hreflang="en" href="https://getdaylink.com/development/">
+<link rel="alternate" hreflang="es" href="https://getdaylink.com/es/development/">
+<link rel="alternate" hreflang="fr" href="https://getdaylink.com/fr/development/">
+<link rel="alternate" hreflang="de" href="https://getdaylink.com/de/development/">
+<link rel="alternate" hreflang="pt" href="https://getdaylink.com/pt/development/">
+<link rel="alternate" hreflang="it" href="https://getdaylink.com/it/development/">
+<link rel="alternate" hreflang="x-default" href="https://getdaylink.com/development/">
+</head>
+<body>
+
+<div class="langbar">
+  <div class="wrap">
+    <nav class="langswitch" aria-label="Language">
+        <span class="langswitch-label">Leggi in:</span>
+        <a class="langpill" href="../../development/" hreflang="en" lang="en">English</a>
+        <a class="langpill" href="../../es/development/" hreflang="es" lang="es">Español</a>
+        <a class="langpill" href="../../fr/development/" hreflang="fr" lang="fr">Français</a>
+        <a class="langpill" href="../../de/development/" hreflang="de" lang="de">Deutsch</a>
+        <a class="langpill" href="../../pt/development/" hreflang="pt" lang="pt">Português</a>
+        <a class="langpill on" href="./" hreflang="it" lang="it" aria-current="true">Italiano</a>
+      </nav>
+  </div>
+</div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brandlink" href="../../" aria-label="DayLink home">
+      <img class="logo" src="../../assets/DayOneJourneysLogo.png" width="220" height="170" alt="Logo DayOneJourneys">
+      <span class="brand">DayLink<span class="dot" aria-hidden="true"></span></span>
+    </a>
+    <nav>
+      <a href="../../#how">Inizia</a>
+      <a href="../../#app">App</a>
+      <a href="../../#who">Piloti</a>
+      <a href="../../#roadmap">Novità</a>
+      <a class="here" href="../../development/">Sviluppo</a>
+      <a href="../../help/">Aiuto</a>
+      <a href="../../blog/">Blog</a>
+      <a class="shopbtn" href="../../buy/">Acquista</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../../#how">Inizia</a>
+    <a href="../../#app">App</a>
+    <a href="../../#who">Piloti</a>
+    <a href="../../#roadmap">Novità</a>
+    <a href="../../development/">Sviluppo</a>
+    <a href="../../help/">Aiuto</a>
+      <a href="../../blog/">Blog</a>
+    <a class="mshop" href="../../buy/">Acquista DayLink</a>
+  </div>
+</header>
+<main>
+
+<div class="pagehero">
+  <div class="wrap">
+    <span class="eyebrow">Sviluppo</span>
+    <h1>Dove sta andando DayLink, e ciò che è già uscito</h1>
+    <p class="lede">DayLink è costruito alla luce del sole, un passo onesto alla volta. Questa pagina è il suo diario di bordo. La roadmap in cima è il piano di volo: ciò che si sta costruendo ora, ciò che viene dopo e ciò che si sta esplorando, in quest'ordine e senza date promesse. Il registro sotto è il resoconto: tutto ciò che è già uscito, dal più recente, pronto da verificare nell'app oggi. I piloti scrivono con le loro idee, e quelle buone spostano il piano.</p>
+    <p class="updated">Ultimo aggiornamento 5 dicembre 2026</p>
+  </div>
+</div>
+
+<section class="psec" id="status">
+  <div class="wrap">
+    <span class="eyebrow plain">In questo momento</span>
+    <p class="langnote">Questa pagina è tradotta per aiutare più piloti a leggerla. DayLink stesso, comprese le parole sui suoi pulsanti e nei suoi menu, è in inglese per ora.</p>
+    <h2>Entrambe le versioni, a che punto sono</h2>
+    <p class="intro">Un'app, due versioni, tenute allo stesso passo. A che punto è ciascuna oggi:</p>
+    <div class="status-grid">
+      <article class="status-card">
+        <figure class="shot">
+          <div class="frame"><img src="../../assets/help-main.jpg" width="1440" height="1333" alt="La finestra di DayLink su un Mac, pronta a connettersi"></div>
+        </figure>
+        <div class="status-body">
+          <div class="status-head">
+            <h3>DayLink per Mac</h3>
+            <span class="tagchip gold">Firmato e autenticato</span>
+          </div>
+          <p>La versione Mac è firmata e autenticata da Apple. Si apre come qualsiasi altra app, senza avvisi da superare.</p>
+        </div>
+      </article>
+      <article class="status-card">
+        <figure class="shot">
+          <div class="frame"><img src="../../assets/help-main-win.jpg" width="1440" height="1252" alt="La finestra di DayLink su Windows, pronta a connettersi"></div>
+        </figure>
+        <div class="status-body">
+          <div class="status-head">
+            <h3>DayLink per Windows</h3>
+            <span class="tagchip">Versione firmata in arrivo</span>
+          </div>
+          <p>La versione Windows è finita e vola oggi. Non è ancora firmata, così l'installazione mostra i normali messaggi per le app senza firma. Una versione firmata è in arrivo e arriverà come aggiornamento.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="psec" id="roadmap-ahead">
+  <div class="wrap">
+    <span class="eyebrow plain">La roadmap</span>
+    <h2>In costruzione ora, prossimi e più avanti</h2>
+    <p class="intro">Tre brevi elenchi. In costruzione ora è in corso. Prossimi è pianificato e compreso. Più avanti si sta esplorando, senza promesse allegate. Quando una riga qui esce, si sposta giù nel registro sotto.</p>
+    <div class="road-cols">
+      <div class="road-col now">
+        <h3>In costruzione ora</h3>
+        <div class="road-steps" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="road-entry">
+          <b>Registra una sessione</b>
+          <p>Un pulsante Record che salva una sessione in una cartella sul tuo computer, così una sessione di allenamento può essere rivista, studiata e conservata.</p>
+        </div>
+      </div>
+      <div class="road-col next">
+        <h3>Prossimi</h3>
+        <div class="road-steps" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="road-entry">
+          <b>Sincronizzazione Google Drive</b>
+          <p>Registrazioni che si inviano da sole al tuo Google Drive una volta finita una sessione, pronte ovunque tu le voglia.</p>
+        </div>
+        <div class="road-entry">
+          <b>Pulsanti di condivisione</b>
+          <p>Pubblica una sessione finita direttamente sui tuoi account social, quelli su cui condividi già i tuoi voli.</p>
+        </div>
+      </div>
+      <div class="road-col later">
+        <h3>Più avanti</h3>
+        <div class="road-steps" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="road-entry">
+          <b>Goggles più vecchi</b>
+          <p>Supporto per DJI Goggles 2 e Integra come modalità separata. Ciò che serve si sta esplorando ora. Nessuna promessa per ora.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="psec" id="shipped">
+  <div class="wrap">
+    <span class="eyebrow plain">Uscito</span>
+    <h2>Il registro delle versioni</h2>
+    <p class="intro">Tutto quello che segue è nell'app oggi, dal più recente. Se possiedi DayLink, gli aggiornamenti a questa versione sono già tuoi.</p>
+    <div class="latest">
+      <span class="tagchip gold">Ultima versione</span>
+      <h3>4 e 5 dicembre: firmato su Mac, ricostruito su Windows</h3>
+      <p>Due giorni che hanno spostato entrambe le versioni. L'app Mac è firmata e autenticata da Apple, un bug del fotogramma bloccato è stato trovato nei registri e corretto, e la prima esecuzione ora si configura da sola. La versione Windows è stata ricostruita come una vera procedura guidata di installazione e allineata al Mac, finestra per finestra.</p>
+      <div class="chiprow">
+        <span class="tagchip">Firmato e autenticato</span>
+        <span class="tagchip">Fotogramma bloccato corretto</span>
+        <span class="tagchip">Prima esecuzione ricostruita</span>
+        <span class="tagchip">Procedura guidata di installazione Windows</span>
+        <span class="tagchip">Entrambe le finestre allo stesso passo</span>
+      </div>
+    </div>
+    <div class="ship">
+      <div class="ship-item">
+        <span class="ship-date">5 dic 2026</span>
+        <div>
+          <h3>Una finestra, entrambe le piattaforme</h3>
+          <p>La versione Windows ora corrisponde alla finestra Mac, controllo per controllo. Cinque numeri in tempo reale mentre voli, la riga di verifica in cima, e un registro della sessione con i pulsanti Copy diagnostics e Open log folder, così una sessione Windows può essere controllata e condivisa allo stesso modo di una Mac.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">5 dic 2026</span>
+        <div>
+          <h3>Una vera installazione Windows</h3>
+          <p>La versione Windows è stata ricostruita come una tradizionale procedura guidata di installazione. Tutto ciò che serve a DayLink è incluso nell'unico download, si installa senza password di amministratore, e l'ultima pagina può aprire DayLink per te. Una nota mentre installi: Windows potrebbe ancora mostrare un messaggio per app senza firma, perché una versione Windows firmata è in arrivo.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">4 dic 2026</span>
+        <div>
+          <h3>Prima esecuzione, ricostruita</h3>
+          <p>Aprire DayLink per la prima volta su un Mac è più semplice ora. L'app chiede Screen Recording a macOS da sola e ti porta all'impostazione giusta. Attiva l'unico interruttore, e DayLink si riavvia da solo e arriva su Ready. Niente ricerche nelle impostazioni per conto tuo, e nessuno streaming iniziale fallito perché mancava un permesso.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">4 dic 2026</span>
+        <div>
+          <h3>Cinque secondi di logo, poi un taglio netto</h3>
+          <p>Il logo DayLink che vedi dentro i goggles all'inizio di una sessione ora resta per cinque secondi interi mentre lo streaming si avvia, poi taglia al video in tempo reale su un fotogramma pulito. Il passaggio sembra voluto, perché ora lo è.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">4 dic 2026</span>
+        <div>
+          <h3>Il fotogramma bloccato, trovato e corretto</h3>
+          <p>Alcune sessioni si bloccavano su un singolo fotogramma subito dopo la connessione. I registri della sessione hanno mostrato dove il passaggio andava storto, la causa è stata corretta, e la correzione è stata verificata da allora in voli veri. Se una sessione dovesse mai comportarsi male con te, quello stesso registro è ciò che il supporto ti chiederà, ed è già sul tuo computer.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">4 dic 2026</span>
+        <div>
+          <h3>Firmato e autenticato su Mac</h3>
+          <p>L'app Mac ora è firmata e autenticata da Apple. Si apre come qualsiasi altra app, senza avvisi da superare e niente di extra da autorizzare. Se hai scaricato DayLink prima di questo, prendi la copia nuova dalla pagina di acquisto e sei sulla versione firmata.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Aggiornamenti dentro l'app</h3>
+          <p>DayLink ora controlla in silenzio i propri aggiornamenti ogni volta che si apre. Quando una versione più nuova è pronta, una breve nota appare sotto l'intestazione con un collegamento per ottenerla. Niente interrompe una sessione, e niente si installa da solo.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Una finestra About, con i crediti dove sono dovuti</h3>
+          <p>Un piccolo pulsante info in alto a destra apre una finestra About che riporta i riconoscimenti open source: i progetti della comunità su cui si basa DayLink StreamCore, citati per nome, con le loro licenze.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Tutto integrato</h3>
+          <p>Il motore StreamCore ora è incluso dentro l'app DayLink stessa. Non c'è niente di extra da scaricare, installare o tenere aggiornato. Un'app, tutto dentro.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Una riga di verifica, subito</h3>
+          <p>Un breve controllo di prontezza ora apre l'app, così puoi vedere a che punto sei prima di connetterti: permessi, i tuoi goggles e la frequenza del tuo schermo, letti e mostrati con parole semplici. Niente è lasciato fallire a sorpresa a metà streaming.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Frequenze dei fotogrammi che rispettano il tuo schermo</h3>
+          <p>Il selettore della frequenza dei fotogrammi ora parte da una frequenza che il tuo monitor può davvero alimentare, e scegliere una frequenza superiore porta un avviso semplice che i fotogrammi si ripeteranno in gran parte. Cento fotogrammi al secondo resta l'impostazione provata. Centoventi è etichettato sperimentale, perché lo è.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Registri della sessione, salvati come si deve</h3>
+          <p>Ogni sessione ora scrive il proprio file di registro sul tuo computer mentre è in corso, a partire da un controllo completo che tutto ciò che serve a DayLink sia al suo posto. Un pulsante Copy diagnostics mette un breve riepilogo nei tuoi appunti, pronto da incollare in una domanda al supporto.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>DayLink ricorda</h3>
+          <p>La tua sorgente, la tua scelta dell'app e la tua frequenza dei fotogrammi vengono ripristinate quando riapri DayLink. Il tuo simulatore resta nell'elenco delle app anche quando è chiuso, e il selettore delle app mostra le app che hai aperte, con una nota semplice quando il tuo simulatore non è in esecuzione.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">30 nov 2026</span>
+        <div>
+          <h3>Resta sveglio mentre fai streaming</h3>
+          <p>DayLink tiene sveglio il tuo Mac mentre una sessione è in corso, così uno schermo che si addormenta non può terminare un volo, e lascia andare nell'istante in cui ti fermi.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">29 nov 2026</span>
+        <div>
+          <h3>DayLink 1.0 per Mac</h3>
+          <p>La prima versione. Il tuo schermo intero o la finestra di una singola app dentro i tuoi DJI Goggles 3 con un solo cavo dati USB, fino a cento fotogrammi al secondo con un'andata e ritorno di circa dieci millisecondi, numeri della sessione in tempo reale sullo schermo, e un registro della sessione che mostra il suo lavoro.</p>
+        </div>
+      </div>
+      <div class="ship-item">
+        <span class="ship-date">29 nov 2026</span>
+        <div>
+          <h3>DayLink per Windows</h3>
+          <p>La versione Windows, finita e inclusa nello stesso prodotto. Una licenza da $29 copre fino a 3 dei tuoi computer su entrambe le piattaforme, così il Mac sulla tua scrivania e la macchina Windows accanto funzionano con lo stesso acquisto.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="cta-band">
+    <h2>Il tempo mette a terra il volo. Non deve mettere a terra te.</h2>
+    <p>Nuovo su DayLink? Le pagine di aiuto percorrono entrambe le versioni da cima a fondo, dalla prima installazione al primo volo. Qualcosa non funziona, o un'idea per la roadmap? Scrivi al supporto. Ogni messaggio viene letto, il registro della sessione sul tuo computer risponde in fretta alla maggior parte delle domande, e le idee dei piloti sono ciò che sposta la roadmap qui sopra.</p>
+    <div class="row">
+      <a class="btn" href="../help/">Leggi la pagina di aiuto</a>
+      <a class="alt" href="../support/">Contatta il supporto</a>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <img src="../../assets/DayOneJourneysLogo.png" width="220" height="170" loading="lazy" alt="Logo DayOneJourneys">
+      <div class="who">
+        <b>DayLink di DayOneJourneys</b>
+        <span>Continua a volare, con qualsiasi tempo.</span>
+      </div>
+      <div class="links">
+        <a href="../../development/">Sviluppo</a>
+        <a href="../../help/">Aiuto</a>
+        <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
+      </div>
+    </div>
+    <div class="share">
+      <span class="share-label">Condividi DayLink</span>
+      <div class="share-row">
+        <a class="share-btn" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Share on Facebook"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+        <a class="share-btn" data-share="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgetdaylink.com%2F&amp;text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%2C%20for%20Mac%20and%20Windows" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+        <a class="share-btn" data-share="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fgetdaylink.com%2F&amp;title=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203" target="_blank" rel="noopener" aria-label="Share on Reddit" title="Share on Reddit"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a>
+        <a class="share-btn" data-share="whatsapp" href="https://wa.me/?text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%20https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        <a class="share-btn" data-share="email" href="mailto:?subject=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203&amp;body=https%3A%2F%2Fgetdaylink.com%2F" aria-label="Share by email" title="Share by email"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        <button class="share-btn copybtn" type="button" aria-label="Copy the link to this page" title="Copy the link to this page"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+      </div>
+    </div>
+    <p class="fineprint">DayLink è un progetto personale di DayOneJourneys. Non è affiliato a DJI. DJI e Goggles 3 sono marchi dei rispettivi proprietari. Le cifre citate in questa pagina provengono dalla mia configurazione personale. I tuoi risultati possono variare.</p>
+  </div>
+</footer>
+
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
