@@ -33,6 +33,7 @@
     { "@type": "Question", "name": "La imagen nunca llega después de elegir una app. ¿Qué reviso?", "acceptedAnswer": { "@type": "Answer", "text": "Revisa la ventana de la app por si hay un aviso ámbar: si la app que elegiste está minimizada, DayLink espera y muestra la tarjeta de cambio en los goggles. Trae la ventana al frente, o haz clic en su icono del Dock, y la imagen empieza por sí sola." } },
     {"@type": "Question", "name": "Los goggles se desconectan durante la configuración. ¿Qué pasa?", "acceptedAnswer": {"@type": "Answer", "text": "DayLink detiene la configuración limpiamente y la app muestra un aviso ámbar. Vuelve a conectar los goggles y enciéndelos; cuando el aviso cambie a decir que tus goggles están de vuelta, toca Connect y la configuración termina desde donde se quedó. No se daña nada, y DayLink espera tu toque en lugar de empezar de nuevo por su cuenta."}},
     { "@type": "Question", "name": "macOS me pide permitir un accesorio cuando conecto los goggles. ¿Debo permitirlo?", "acceptedAnswer": { "@type": "Answer", "text": "Haz clic en Allow. Es tu Mac protegiéndose, y lo pide una vez por cable." } },
+    { "@type": "Question", "name": "¿Cambia DayLink mis goggles?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink comprueba el firmware antes de que se ejecute nada y nunca escribe en la partición del sistema de los goggles. Un reinicio los devuelve a su estado de fábrica, y los archivos de DayLink se pueden eliminar por completo de los goggles con su desinstalador. Nada permanente, nada oculto. Cierra la app a mitad de sesión y el siguiente inicio comprueba los goggles y continúa o limpia por sí solo." } },
     { "@type": "Question", "name": "Mis goggles tienen un firmware distinto. ¿Qué pasa?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink está probado con el firmware 01.00.1600 de los Goggles 3. Con otra versión lo intentará igualmente, y la app te dirá con claridad que la combinación no está probada. DayLink lee el firmware cuando conectas y lo muestra en la app. En los goggles, la versión está en Settings y luego en About." } }
   ]
 }
@@ -263,6 +264,10 @@
       <div class="t-item">
         <h3>macOS pide permitir un accesorio</h3>
         <p>Haz clic en <b>Allow</b>. Es tu Mac protegiéndose, y lo pide una vez por cable.</p>
+      </div>
+      <div class="t-item">
+        <h3>Qué hace DayLink con tus goggles</h3>
+        <p>DayLink comprueba el firmware antes de que se ejecute nada y nunca escribe en la partición del sistema de los goggles. Un reinicio los devuelve a su estado de fábrica, y los archivos de DayLink se pueden eliminar por completo de los goggles con su desinstalador. Nada permanente, nada oculto. Cierra la app a mitad de sesión y el siguiente inicio comprueba los goggles y continúa o limpia por sí solo.</p>
       </div>
       <div class="t-item">
         <h3>Tus goggles tienen un firmware distinto</h3>
