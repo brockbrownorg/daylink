@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#00345C">
+<title>DayLink — Simulateur FPV pour DJI Goggles 3, Mac et Windows</title>
+<meta name="description" content="DayLink envoie votre simulateur FPV dans vos DJI Goggles 3 par un seul câble USB, pour que le mauvais temps ne mette pas fin à vos vols. Pour Mac et Windows, 29 $ en une fois.">
+<link rel="canonical" href="https://getdaylink.com/fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DayLink by DayOneJourneys">
+<meta property="og:title" content="DayLink — Simulateur FPV pour DJI Goggles 3, Mac et Windows">
+<meta property="og:description" content="Votre simulateur dans les DJI Goggles 3 avec lesquels vous volez déjà, par un seul câble USB. Pour Mac et Windows. 29 $ en une fois.">
+<meta property="og:url" content="https://getdaylink.com/fr/">
+<meta property="og:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getdaylink.com/assets/og-image.jpg">
+<meta name="twitter:title" content="DayLink — Simulateur FPV pour DJI Goggles 3, Mac et Windows">
+<meta name="twitter:description" content="Votre simulateur dans les DJI Goggles 3 avec lesquels vous volez déjà, par un seul câble USB. Pour Mac et Windows. 29 $ en une fois.">
+<link rel="icon" type="image/png" href="../assets/DayLink-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DayLink",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 14 ou plus récent (Apple Silicon), Windows 10 ou 11",
+  "description": "DayLink envoie l'écran d'un ordinateur ou une seule fenêtre d'application, comme un simulateur FPV, vers les DJI Goggles 3 par un câble de données USB.",
+  "url": "https://getdaylink.com/fr/",
+  "author": { "@type": "Organization", "name": "DayOneJourneys" },
+  "offers": { "@type": "Offer", "price": "29", "priceCurrency": "USD", "url": "https://getdaylink.com/fr/buy/" }
+}
+</script>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/home.css">
+<link rel="stylesheet" href="../assets/splash.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WCRHWPP6Y3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-WCRHWPP6Y3');
+</script>
+<link rel="alternate" hreflang="en" href="https://getdaylink.com/">
+<link rel="alternate" hreflang="es" href="https://getdaylink.com/es/">
+<link rel="alternate" hreflang="fr" href="https://getdaylink.com/fr/">
+<link rel="alternate" hreflang="de" href="https://getdaylink.com/de/">
+<link rel="alternate" hreflang="pt" href="https://getdaylink.com/pt/">
+<link rel="alternate" hreflang="it" href="https://getdaylink.com/it/">
+<link rel="alternate" hreflang="x-default" href="https://getdaylink.com/">
+</head>
+<body>
+
+<div class="splash-overlay" id="splash" role="dialog" aria-modal="true" aria-labelledby="splashTitle">
+  <div class="splash-card">
+    <button class="splash-close" id="splashClose" aria-label="Close">&times;</button>
+    <div id="splashMain">
+      <img class="splash-logo" src="../assets/DayOneJourneysLogo.png" width="220" height="170" alt="Logo DayOneJourneys">
+      <div class="brandline">DayLink<span class="dot" aria-hidden="true"></span></div>
+      <span class="eyebrow">Bientôt disponible</span>
+      <p class="splash-title" id="splashTitle">DayLink est presque prêt.</p>
+      <p>Les dernières touches sont en cours. Laissez votre email et nous vous enverrons un seul message dès la sortie de DayLink, pour que vous soyez le premier dans les goggles quand le temps tournera.</p>
+      <form class="splash-form" id="splashForm" novalidate>
+        <input type="email" id="splashEmail" name="email" placeholder="you@example.com" autocomplete="email" aria-label="Email address" required>
+        <button type="submit" id="splashSubmit">Me prévenir</button>
+      </form>
+      <p class="splash-error" id="splashError" role="alert"></p>
+      <button class="splash-skip" id="splashSkip">Non merci, je vais juste regarder</button>
+      <p class="splash-fine">Un seul email à la sortie. Aucun spam, et votre adresse n'est jamais partagée.</p>
+    </div>
+    <div class="splash-thanks" id="splashThanks">
+      <img class="splash-logo" src="../assets/DayOneJourneysLogo.png" width="220" height="170" alt="Logo DayOneJourneys">
+      <p class="big">Vous êtes sur la liste.</p>
+      <p>Surveillez votre boîte de réception le jour de la sortie. Nous vous emmenons sur le site.</p>
+    </div>
+  </div>
+</div>
+
+<div class="langbar">
+  <div class="wrap">
+    <nav class="langswitch" aria-label="Language">
+        <span class="langswitch-label">Lire en :</span>
+        <a class="langpill" href="../" hreflang="en" lang="en">English</a>
+        <a class="langpill" href="../es/" hreflang="es" lang="es">Español</a>
+        <a class="langpill on" href="./" hreflang="fr" lang="fr" aria-current="true">Français</a>
+        <a class="langpill" href="../de/" hreflang="de" lang="de">Deutsch</a>
+        <a class="langpill" href="../pt/" hreflang="pt" lang="pt">Português</a>
+        <a class="langpill" href="../it/" hreflang="it" lang="it">Italiano</a>
+      </nav>
+  </div>
+</div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brandlink" href="../" aria-label="DayLink home">
+      <img class="logo" src="../assets/DayOneJourneysLogo.png" width="220" height="170" alt="Logo DayOneJourneys">
+      <span class="brand">DayLink<span class="dot" aria-hidden="true"></span></span>
+    </a>
+    <nav>
+      <a href="../#how">Départ</a>
+      <a href="../#app">App</a>
+      <a href="../#who">Pilotes</a>
+      <a href="../#roadmap">À venir</a>
+      <a href="../development/">Dév</a>
+      <a href="../help/">Aide</a>
+      <a href="../blog/">Blog</a>
+      <a class="shopbtn" href="../buy/">Acheter</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="../#how">Départ</a>
+    <a href="../#app">App</a>
+    <a href="../#who">Pilotes</a>
+    <a href="../#roadmap">À venir</a>
+    <a href="../development/">Dév</a>
+    <a href="../help/">Aide</a>
+      <a href="../blog/">Blog</a>
+    <a class="mshop" href="../buy/">Acheter DayLink</a>
+  </div>
+</header>
+<main>
+
+<div class="hero clip">
+  <div class="wrap">
+    <div class="inner">
+      <span class="eyebrow">Un projet DayOneJourneys</span>
+      <h1>La météo cloue le vol au sol. Elle n'a pas à vous clouer au sol.</h1>
+      <p class="lede">La météo ne demande pas la permission. Le vent se lève, la pluie arrive, la lumière tombe tôt, et les batteries restent dans leur étui à perdre courage dans le froid. DayLink, c'est ma façon de continuer à voler quand même. C'est une petite app pour Mac et Windows qui envoie Uncrashed dans mes DJI Goggles 3 par un seul câble USB, pour que l'entraînement se déplace à l'intérieur, à votre bureau, et que le vol continue. Vous vous entraînez dans les mêmes goggles que celles que vous utilisez au terrain, donc la vue, la sensation et la mémoire musculaire restent réelles. Quand le ciel se dégage, vous ressortirez déjà affûté.</p>
+      <div class="cta-row">
+        <a class="btn" href="#how">Voyez comme ça démarre vite</a>
+        <a class="textlink" href="https://www.youtube.com/@DayOneJourneys">Suivez-nous sur YouTube</a>
+      </div>
+      <p class="smallprint">DayLink fonctionne sur les Mac Apple Silicon avec macOS 14 ou plus récent, et sur les PC avec Windows 10 ou 11. Il fonctionne avec les DJI Goggles 3. Aucun compte, aucun abonnement, rien à souscrire.</p>
+    </div>
+    <div class="hero-visual">
+      <div class="sun-low" aria-hidden="true"></div>
+      <div class="ring-blue" aria-hidden="true"></div>
+      <div class="hero-frame">
+        <img src="../assets/hero-shot.jpg" width="1200" height="916" alt="L'app DayLink, montrant la liste de vérification, ce qu'il faut envoyer, et les commandes Connect">
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="weather" id="weather">
+  <div class="wrap">
+    <div class="col">
+      <span class="eyebrow plain">Le problème de la météo</span>
+      <p class="langnote">Cette page est traduite pour aider davantage de pilotes à la lire. DayLink lui-même, y compris les mots sur ses boutons et dans ses menus, est en anglais pour le moment.</p>
+      <h2>Le mauvais temps vous prend vos vols un jour à la fois</h2>
+      <p>Le vent transforme un terrain calme en un combat auquel vous ne vous étiez pas inscrit. La pluie arrive et s'installe. Le temps que le travail soit fini, la lumière a presque disparu, et le peu de vol que vous arrivez à caser se fait dans une grisaille plate. Des doigts froids ne sentent pas les manches.</p>
+      <p>Les batteries détestent aussi le froid. Les lipos s'affaissent, les vols raccourcissent, et des packs qui volaient très bien la semaine dernière semblent fatigués. Alors le matériel part sur l'étagère, et les jours cloués au sol s'accumulent.</p>
+      <p>C'est de là que vient la rouille. Voler, c'est de la mémoire musculaire, et la mémoire musculaire s'estompe. Quand le ciel se dégage enfin, les premiers packs servent à réapprendre ce que vos mains savaient déjà. Cela n'a pas à se passer ainsi.</p>
+      <div class="conditions" aria-label="Weather that grounds flying">
+        <span>Vent <i class="sep">·</i></span><span>Pluie <i class="sep">·</i></span><span>Nuit précoce <i class="sep">·</i></span><span>Lipos fatiguées <i class="sep">·</i></span><span>Rouille</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feel">
+  <div class="wrap feel-grid">
+    <div>
+      <span class="eyebrow plain">Mêmes goggles, même sensation</span>
+      <h2>Entraînez-vous dans les goggles avec lesquelles vous volez vraiment</h2>
+      <p>Un simulateur sur un moniteur de bureau entraîne vos yeux pour un écran avec lequel vous ne volerez jamais. La vue est fausse, la sensation est fausse, et une partie de ce que vous entraînez devra être désapprise au terrain.</p>
+      <p>DayLink met plutôt le simulateur à l'intérieur de vos Goggles 3. La même vue que celle dans laquelle vous courez et croisez. La même sensation sur votre visage. Vos mains apprennent sur la vraie chose, donc les répétitions faites à votre bureau vous accompagnent en extérieur.</p>
+      <p>Sur mon installation, l'image tient un rythme régulier de <b>cent images par seconde</b> avec un aller-retour d'environ <b>dix millisecondes</b>. Cela compte pour une raison. Au bout d'une minute, vous cessez de penser au câble et vous volez, tout simplement.</p>
+      <div class="pull">C'est l'entraînement le plus réaliste qui soit, juste après se tenir sur le terrain.</div>
+    </div>
+    <div class="source-strip">
+      <div class="offset" aria-hidden="true"></div>
+      <img src="../assets/crop-source.jpg" width="1120" height="176" loading="lazy" decoding="async" alt="Le sélecteur de source DayLink : Full Screen et App Window">
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <span class="eyebrow plain">De retour dans les airs, vite</span>
+    <h2>Un câble. Un appui. Vous volez.</h2>
+    <p class="intro">Aucun montage à construire, aucune routine à apprendre. Quand le temps ferme le terrain, tout le processus tient en ceci.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Branchez</h3>
+        <p>Branchez vos Goggles 3 à votre ordinateur avec un câble USB et allumez-les.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Ouvrez Uncrashed</h3>
+        <p>Ouvrez Uncrashed, ou envoyez tout l'écran si vous préférez travailler ainsi.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Appuyez sur Connect</h3>
+        <p>Appuyez sur Connect dans DayLink. Vous volez.</p>
+      </div>
+    </div>
+    <div class="controls-strip">
+      <img src="../assets/crop-controls.jpg" width="1120" height="43" loading="lazy" decoding="async" alt="Les commandes de DayLink : Connect, Stop et les choix de cadence d'images">
+    </div>
+  </div>
+</section>
+
+<section class="aud light" id="who">
+  <div class="wrap">
+    <div class="rule" aria-hidden="true"></div>
+    <span class="eyebrow">Pour les pilotes cinéma</span>
+    <h2>Pour les pilotes cinéma, c'est par mauvais temps que le plan se construit</h2>
+    <p class="intro">Les jours de tournage et la belle lumière ne demandent jamais votre emploi du temps. Les pilotes qui livrent des images fluides le jour venu sont ceux qui ont gardé la main honnête pendant que le temps faisait ce qu'il voulait.</p>
+    <div class="aud-row">
+      <span class="lead">Répétez le plan</span>
+      <p>Parcourez d'abord la trajectoire dans le simulateur : l'approche, le rythme, la révélation, la sortie. Réglez le timing au bureau, pour que le vol réel soit une exécution et non une première tentative.</p>
+    </div>
+    <div class="aud-row">
+      <span class="lead">Gardez la main douce</span>
+      <p>La douceur est une compétence périssable. De courtes sessions dans les goggles gardent votre main des gaz délicate et vos virages propres entre les vrais tournages, pour que les images restent calmes même quand la journée ne l'est pas.</p>
+    </div>
+    <div class="aud-row">
+      <span class="lead">Essayez la trajectoire audacieuse en sécurité</span>
+      <p>Le plongeon à travers l'ouverture, le passage rapproché, la trajectoire que vous ne risqueriez jamais un jour payé. Dans le simulateur, cela ne coûte rien, et certaines de ces trajectoires s'avèrent être les bonnes.</p>
+    </div>
+  </div>
+</section>
+
+<section class="aud tint">
+  <div class="wrap">
+    <div class="rule" aria-hidden="true"></div>
+    <span class="eyebrow">Pour les amateurs</span>
+    <h2>Pour les amateurs, c'est par mauvais temps que le loisir survit</h2>
+    <p class="intro">La plupart des pilotes perdent le fil de la même façon : quelques semaines cloués au sol, une couche de rouille, et un quad qui reste dans le sac un peu plus longtemps à chaque fois. Rester pilote ne demande pas grand-chose. Quelques minutes au bureau suffisent.</p>
+    <div class="aud-row">
+      <span class="lead">Volez selon votre horaire</span>
+      <p>Dix minutes après le dîner, ça compte. Pas de trajet jusqu'au terrain, pas de pile de lipos à charger, pas de ciel à surveiller en espérant. Les goggles sont sur le bureau et le simulateur tourne déjà.</p>
+    </div>
+    <div class="aud-row">
+      <span class="lead">Crashez gratuitement</span>
+      <p>Essayez la chose qui vous faisait peur. Chaque crash dans le simulateur est une leçon sans facture attachée, et le quad est de nouveau entier dès que vous réinitialisez.</p>
+    </div>
+    <div class="aud-row">
+      <span class="lead">Restez affûté entre les vols</span>
+      <p>Arrivez au prochain beau jour déjà en forme. Le premier pack ressemble à une continuation, pas à un retour, et le plaisir est là dès la première minute.</p>
+    </div>
+  </div>
+</section>
+
+<section class="racers" id="racers">
+  <div class="wrap">
+    <div class="rule" aria-hidden="true"></div>
+    <span class="eyebrow gold">Pour les pilotes de course</span>
+    <h2>Pour les pilotes de course, c'est par mauvais temps que se font les répétitions</h2>
+    <p class="intro">Le jour de course récompense les pilotes qui ont gardé la main pendant que tous les autres attendaient le temps. Une série de jours cloués au sol n'est du temps perdu que si vous le laissez faire.</p>
+    <div class="racer-row">
+      <span class="lead">Apprenez-la d'abord</span>
+      <p>Parcourez un nouveau circuit dans le simulateur jusqu'à mémoriser les trajectoires, porte par porte, avant même de le voir en personne.</p>
+    </div>
+    <div class="racer-row">
+      <span class="lead">Crashez sans frais</span>
+      <p>Faites aussi les répétitions ratées. Crashez cent fois dans le simulateur et repartez avec chaque quad entier et chaque lipo intacte.</p>
+    </div>
+    <div class="racer-row">
+      <span class="lead">Arrivez prêt</span>
+      <p>Il faudra encore le prouver en extérieur. Mais vous arriverez avec le circuit déjà dans les mains, et c'est un vrai avantage quand le jour de course arrive.</p>
+    </div>
+  </div>
+</section>
+
+<section class="appdoes" id="app">
+  <div class="wrap">
+    <div class="col">
+      <span class="eyebrow plain">L'app</span>
+      <h2>Ce que fait l'app</h2>
+      <p class="intro">Elle se fait discrète. DayLink a une courte liste de tâches, et chacune existe pour vous mettre en l'air et vous en ramener proprement.</p>
+      <ul class="checks">
+        <li>
+          <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <p><b>Connect.</b> Un appui, et l'image est dans les goggles.</p>
+        </li>
+        <li>
+          <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <p><b>Stop.</b> Termine la session et laisse tout prêt pour la prochaine fois.</p>
+        </li>
+        <li>
+          <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <p><b>Disconnect &amp; Reboot.</b> Quand vous avez terminé, il redémarre les goggles et les remet à leur état d'origine, exactement comme avant la connexion.</p>
+        </li>
+        <li>
+          <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <p><b>Full Screen ou App Window.</b> Envoyez tout le bureau, ou seulement la fenêtre Uncrashed quand l'entraînement est tout ce que vous voulez devant vous.</p>
+        </li>
+        <li>
+          <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+          <p><b>Les chiffres en direct et le journal.</b> Images affichées, aller-retour, décodage et file d'attente restent à l'écran pendant que vous volez, et chaque session écrit un journal simple, pour que si quelque chose vous arrête, vous puissiez voir où cela s'est produit.</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="block roadmap" id="roadmap">
+  <div class="wrap">
+    <span class="eyebrow plain">Feuille de route</span>
+    <h2>Ce qui vient ensuite</h2>
+    <p class="lede">Rien de tout cela n'est encore dans l'app. C'est la liste sur laquelle je travaille, et chaque élément sera marqué ici quand il deviendra réel.</p>
+    <div class="road-grid">
+      <div class="road-item">
+        <span class="tag">En cours</span>
+        <h3>Enregistrement</h3>
+        <p>Un bouton qui enregistre une session dans un dossier de votre ordinateur, pour que vous puissiez revoir un entraînement plus tard.</p>
+      </div>
+      <div class="road-item">
+        <span class="tag">En cours</span>
+        <h3>Synchronisation Google Drive</h3>
+        <p>Des enregistrements qui s'envoient eux-mêmes vers Google Drive, prêts quand vous en avez besoin.</p>
+      </div>
+      <div class="road-item">
+        <span class="tag">En cours</span>
+        <h3>Boutons de partage</h3>
+        <p>Publiez une session terminée directement sur vos propres comptes sociaux, ceux sur lesquels vous partagez déjà vos vols.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="need">
+  <div class="wrap need-grid">
+    <div>
+      <h3>Ce qu'il vous faut</h3>
+      <p class="sub">La même courte liste que celle que j'utilise à mon propre bureau.</p>
+    </div>
+    <ul class="need-list">
+      <li>
+        <span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <span>Un Mac ou un PC<small>Apple Silicon avec macOS 14 ou plus récent, ou Windows 10 ou 11.</small></span>
+      </li>
+      <li>
+        <span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <span>DJI Goggles 3<small>Avec le firmware 01.00.1600, la version avec laquelle DayLink est testé.</small></span>
+      </li>
+      <li>
+        <span class="ck"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <span>Un câble de données USB<small>Un câble de charge seul ne transmettra pas l'image.</small></span>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<section class="fromblog">
+  <div class="wrap">
+    <span class="eyebrow plain">Le blog</span>
+    <h2>Des lectures pour les jours cloués au sol</h2>
+    <p class="intro">Des lectures courtes et pratiques pour les pilotes FPV : technique d'entraînement, plans météo, équipement de bureau, course, et vol pour la caméra. Commencez par ces trois-là.</p>
+    <div class="blog-grid">
+      <a class="blog-card" href="../blog/practice-in-the-goggles-you-fly-with.html">
+        <span class="topiclabel">Technique d'entraînement</span>
+        <h3>Entraînez-vous dans les goggles avec lesquelles vous volez vraiment</h3>
+        <p>Un simulateur sur un moniteur de bureau entraîne vos yeux pour un écran avec lequel vous ne volerez jamais. Voici pourquoi les répétitions comptent davantage dans les goggles que vous portez au terrain.</p>
+      </a>
+      <a class="blog-card" href="../blog/the-weather-does-not-ask-permission.html">
+        <span class="topiclabel">Jours cloués au sol</span>
+        <h3>La météo ne demande pas la permission</h3>
+        <p>Le vent se lève, la pluie arrive, la lumière tombe tôt. Les éléments décident quand nous volons en extérieur. Ils ne décident pas si nous volons tout court.</p>
+      </a>
+      <a class="blog-card" href="../blog/learn-the-track-before-you-see-it.html">
+        <span class="topiclabel">Technique de course</span>
+        <h3>Apprenez le circuit avant même de le voir</h3>
+        <p>Parcourez un nouveau circuit dans le simulateur jusqu'à mémoriser les trajectoires, porte par porte, et la première fois que vous le volerez en personne ne sera pas vraiment la première fois.</p>
+      </a>
+    </div>
+    <a class="textlink morelink" href="../blog/">Parcourir tout le blog</a>
+  </div>
+</section>
+
+<section class="getshop" id="shop">
+  <div class="wrap">
+    <span class="eyebrow plain">Obtenir DayLink</span>
+    <h2>Un seul prix. Les deux plateformes.</h2>
+    <p class="lede">Tout ce qui précède, c'est l'argumentaire. Voici l'offre complète, au même endroit, sans rien garder en réserve pour un niveau supérieur, parce qu'il n'y a pas de niveau supérieur.</p>
+    <div class="price-row">
+      <span class="price">$29</span>
+      <span class="price-note">Paiement unique. Aucun abonnement, aucun compte à entretenir.</span>
+    </div>
+    <ul class="deal-checks">
+      <li>
+        <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <p><b>L'app DayLink pour Mac.</b> L'installateur pour les Mac Apple Silicon sous macOS 14 ou plus récent.</p>
+      </li>
+      <li>
+        <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <p><b>Une licence, jusqu'à 3 de vos propres ordinateurs.</b> Chaque machine depuis laquelle vous volez fonctionne avec le même achat.</p>
+      </li>
+      <li>
+        <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <p><b>L'app DayLink pour Windows.</b> L'installateur pour les PC sous Windows 10 ou 11. Les deux versions sont couvertes par la même licence, donc on ne vous demandera jamais d'acheter DayLink deux fois.</p>
+      </li>
+      <li>
+        <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <p><b>Mises à jour de cette version incluses.</b> Les correctifs et améliorations de cette version de DayLink sont compris dans votre achat.</p>
+      </li>
+      <li>
+        <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <p><b>Un guide d'installation simple.</b> Des étapes courtes, écrites comme je les voudrais, y compris la seule demande de sécurité que macOS affiche la première fois. Plus de détails ci-dessous.</p>
+      </li>
+      <li>
+        <span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+        <p><b>Une assistance assurée par la personne qui l'a construit.</b> Assistance par email, avec une réponse de ma part sous deux jours ouvrés. Aucun système de tickets, aucun script.</p>
+      </li>
+    </ul>
+    <div class="platforms">
+      <div class="platform mac">
+        <span class="eyebrow gold">Disponible maintenant</span>
+        <h3>DayLink pour Mac est là</h3>
+        <p>La version Mac, terminée et prête aujourd'hui, fonctionnant avec le moteur StreamCore. Un seul achat la couvre : 29 $, paiement unique, aucun abonnement, aucun compte à entretenir.</p>
+        <p>Pour les Mac Apple Silicon sous macOS 14 ou plus récent. La même licence couvre jusqu'à <b>3 de vos propres ordinateurs</b>, quelle que soit la version que chacun utilise.</p>
+        <a class="btn gold" href="../buy/">Acheter pour Mac</a>
+      </div>
+      <div class="platform win">
+        <span class="eyebrow gold">Disponible maintenant</span>
+        <h3>DayLink pour Windows est là</h3>
+        <p>La version Windows, terminée et prête aujourd'hui, fonctionnant avec le moteur StreamCore. Un seul achat la couvre : 29 $, paiement unique, aucun abonnement, aucun compte à entretenir.</p>
+        <p>Pour les PC sous Windows 10 ou 11. La même licence couvre jusqu'à <b>3 de vos propres ordinateurs</b>, quelle que soit la version que chacun utilise.</p>
+        <a class="btn gold" href="../buy/">Acheter pour Windows</a>
+      </div>
+    </div>
+    <div class="promise">
+      <span class="ck"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8A33D" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
+      <div>
+        <h3>La promesse 30 jours</h3>
+        <p>Volez avec DayLink pendant un mois complet. Si ce n'est pas pour vous, un seul email et je vous rembourse vos 29 $. Aucune question, aucun formulaire, aucune rancune.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="closing">
+  <div class="wrap">
+    <div class="cta-band">
+      <div class="blob" aria-hidden="true"></div>
+      <h2>Comment continuez-vous à voler quand le temps tourne ?</h2>
+      <p>Tout pilote qui vit là où vit le froid a une réponse à cela, et j'aimerais entendre la vôtre. Peut-être un simulateur comme celui-ci. Peut-être un garage, un entrepôt, ou une détermination qui vole par un temps que le reste d'entre nous évite.</p>
+      <p>Dites-le-moi dans les commentaires de la chaîne YouTube DayOneJourneys. Nos façons de garder la main pendant les mois sombres méritent d'être partagées, et les bonnes idées que les gens y laissent sont celles qui ont le plus de chances d'orienter la suite de DayLink.</p>
+      <a class="btn white" href="https://www.youtube.com/@DayOneJourneys">Commenter sur YouTube</a>
+    </div>
+  </div>
+</div>
+
+<div class="honest-wrap">
+  <div class="wrap">
+    <div class="honest-box">
+      <h3>Une remarque honnête avant d'acheter</h3>
+      <p><b>Mac :</b> DayLink est signé et notarié par Apple, donc il s'ouvre comme n'importe quelle autre app. Aucun avertissement à franchir, aucune danse du clic droit.</p>
+      <p>DayLink est vendu ici, pas dans l'App Store, par une seule personne. Si ce n'est pas pour vous, le remboursement sous 30 jours vous couvre.</p>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <img src="../assets/DayOneJourneysLogo.png" width="220" height="170" loading="lazy" alt="Logo DayOneJourneys">
+      <div class="who">
+        <b>DayLink par DayOneJourneys</b>
+        <span>Continuez à voler, quel que soit le temps.</span>
+      </div>
+      <div class="links">
+        <a href="../development/">Développement</a>
+        <a href="../help/">Aide</a>
+        <a href="https://www.youtube.com/@DayOneJourneys">YouTube @DayOneJourneys</a>
+      </div>
+    </div>
+    <div class="share">
+      <span class="share-label">Partager DayLink</span>
+      <div class="share-row">
+        <a class="share-btn" data-share="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Share on Facebook" title="Share on Facebook"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+        <a class="share-btn" data-share="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fgetdaylink.com%2F&amp;text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%2C%20for%20Mac%20and%20Windows" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+        <a class="share-btn" data-share="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Fgetdaylink.com%2F&amp;title=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203" target="_blank" rel="noopener" aria-label="Share on Reddit" title="Share on Reddit"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg></a>
+        <a class="share-btn" data-share="whatsapp" href="https://wa.me/?text=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203%20https%3A%2F%2Fgetdaylink.com%2F" target="_blank" rel="noopener" aria-label="Share on WhatsApp" title="Share on WhatsApp"><svg class="brand" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+        <a class="share-btn" data-share="email" href="mailto:?subject=DayLink%3A%20FPV%20simulator%20for%20DJI%20Goggles%203&amp;body=https%3A%2F%2Fgetdaylink.com%2F" aria-label="Share by email" title="Share by email"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
+        <button class="share-btn copybtn" type="button" aria-label="Copy the link to this page" title="Copy the link to this page"><svg class="line" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></button>
+      </div>
+    </div>
+    <p class="fineprint">DayLink est un projet personnel de DayOneJourneys. Il n'est pas affilié à DJI. DJI et Goggles 3 sont des marques de leurs propriétaires respectifs. Les chiffres d'image mentionnés sur cette page proviennent de mon propre équipement. Vos résultats peuvent varier.</p>
+  </div>
+</footer>
+
+
+<script src="../assets/site.js" defer></script>
+<script src="../assets/splash.js" defer></script>
+</body>
+</html>
