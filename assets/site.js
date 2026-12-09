@@ -58,3 +58,22 @@
     setTimeout(function () { btn.style.background = ''; }, 1600);
   });
 })();
+
+/* Through the goggles video: try to autoplay with the sound low, like the beta page */
+(function () {
+  var vid = document.getElementById("gogglesvid");
+  if (!vid) return;
+  vid.volume = 0.15;
+  var p = vid.play();
+  if (p && p.catch) {
+    p.catch(function () {
+      vid.muted = true;
+      vid.play().catch(function () {});
+      document.addEventListener("pointerdown", function up() {
+        vid.muted = false;
+        vid.volume = 0.15;
+        document.removeEventListener("pointerdown", up);
+      });
+    });
+  }
+})();
