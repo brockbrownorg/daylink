@@ -29,8 +29,9 @@
     { "@type": "Question", "name": "macOS will not open DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Current DayLink is signed and notarized by Apple, so it opens clean. If macOS still stops your copy, it is likely an older download from before signing. Download DayLink again from the buy page and open the fresh copy instead." } },
     { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Almost always the Screen Recording permission. DayLink asks for it the first time it opens. If it is missing, open System Settings, then Privacy and Security, then Screen Recording, and turn DayLink on. DayLink restarts itself once so the grant takes hold. Then connect again." } },
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
-    { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
-    { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Click Allow. It is your Mac protecting itself, and it asks once per cable." } },
+    { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is DayLink between pictures. When a stream starts, and when you switch what you are sending, the logo covers the changeover; a wait past a second brings up the switching card. If it sits there, look at the app window: it names the holdup, and the usual one is the app you picked being minimized or not open yet. Bring that window forward and the picture follows on its own. If the logo stays for minutes with no message in the app, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
+    { "@type": "Question", "name": "The picture never arrives after I pick an app. What do I check?", "acceptedAnswer": { "@type": "Answer", "text": "Check the app window for an amber notice: if the app you picked is minimized, DayLink waits and shows the switching card in the goggles. Bring the window forward, or click its Dock icon, and the picture starts on its own." } },
+    { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Click Allow. It is your Mac protecting itself, and it asks once per cable." } },
     { "@type": "Question", "name": "My goggles are on a different firmware. What happens?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is tested with Goggles 3 firmware 01.00.1600. On another version it will still try, and the app tells you plainly that the combination is untested. DayLink reads the firmware when you connect and shows it in the app. In the goggles, the version sits under Settings, then About." } }
   ]
 }
@@ -136,9 +137,9 @@
     <span class="eyebrow plain">Install</span>
     <h2>Install DayLink</h2>
     <ol class="steps">
-      <li><p><b>Download the Mac installer</b> from the <a href="../../buy/">buy page</a> and open the zip.</p></li>
-      <li><p><b>Run Install DayLink Mac.</b></p></li>
-      <li><p><b>The installer finishes by opening DayLink.</b> DayLink is signed and notarized by Apple, so it opens clean, with no warning to click through.</p></li>
+      <li><p><b>Download DayLink</b> from the <a href="../../buy/">buy page</a> and open the file it saves, DayLink-0.9-Mac.pkg.</p></li>
+      <li><p><b>Step through the installer.</b> It puts DayLink in your Applications folder and leaves a DayLink shortcut on your Desktop. The package is signed and notarized by Apple, so it runs clean, with no warning to click through.</p></li>
+      <li><p><b>Open DayLink</b> from Applications, or from the shortcut on your Desktop.</p></li>
       <li><p><b>Follow the short setup DayLink opens with.</b> It asks macOS for Screen Recording, the one permission it needs to capture your screen. Flip the DayLink toggle in the Settings pane it takes you to. DayLink notices on its own, restarts itself once, and lands on Ready. That grant is a one time thing.</p></li>
     </ol>
   </div>
@@ -169,9 +170,9 @@
     <ol class="steps">
       <li><p><b>Plug in a USB data cable</b> between the goggles and your Mac.</p></li>
       <li><p><b>Power the goggles on and wear them.</b> They sleep when they are off your head, so keep them worn while you connect, and charge them first.</p></li>
-      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. Tap App Window and DayLink asks which app, listing the ones you have open right then. Pick your simulator from that list. If you send a sim this way, click into the sim once you have connected: a sim only draws its picture while it has your attention, so give it the click and the goggles fill in.</p></li>
+      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. DayLink opens on Full Screen every time; pick App Window when you want just the sim. App Window sends one app, like a sim. Tap App Window and DayLink asks which app, listing the ones you have open right then. Pick your simulator from that list. If you send a sim this way, click into the sim once you have connected: a sim only draws its picture while it has your attention, so give it the click and the goggles fill in.</p></li>
       <li><p><b>Pick a frame rate.</b> Start at the rate your display can feed. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
-      <li><p><b>Tap Connect.</b> DayLink runs its checks, then the goggles show the DayLink logo for about five seconds while the stream sets itself up. Then the picture cuts to your screen, live. Give it those five seconds. A still logo is the setup working, not a stall.</p></li>
+      <li><p><b>Tap Connect.</b> The app window shows setup as it happens: the DayLink logo, a progress bar, and a line that follows each step, looking for the goggles, setting up, then starting the stream. In the goggles the stock screens blink while setup runs, then your screen takes over, live. A first connect takes about half a minute; after that, a few seconds.</p></li>
     </ol>
     <figure class="shot mid">
       <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-picker.jpg" width="912" height="648" alt="DayLink asking which app to send, with a list of the apps currently open"></div>
@@ -247,7 +248,11 @@
       </div>
       <div class="t-item">
         <h3>The DayLink logo stays on screen</h3>
-        <p>That is the DayLink splash, and it holds for about <b>five seconds</b> while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, then tap Connect again.</p>
+        <p>That is DayLink between pictures. When a stream starts, and when you switch what you are sending, the logo covers the changeover; a wait past a second brings up the switching card. If it sits there, look at the app window: it names the holdup, and the usual one is the app you picked being minimized or not open yet. Bring that window forward and the picture follows on its own. If the logo stays for minutes with no message in the app, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use <b>Disconnect &amp; Reboot</b> under Troubleshooting, wait for the goggles to restart, then tap Connect again.</p>
+      </div>
+      <div class="t-item">
+        <h3>The picture never arrives after you pick an app</h3>
+        <p>Check the app window for an amber notice: if the app you picked is minimized, DayLink waits and shows the switching card in the goggles. Bring the window forward, or click its Dock icon, and the picture starts on its own.</p>
       </div>
       <div class="t-item">
         <h3>macOS asks to allow an accessory</h3>
