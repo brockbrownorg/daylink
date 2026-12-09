@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://getdaylink.com/assets/og-image.jpg">
 <meta name="twitter:title" content="Ajuda do DayLink para Windows — Configuração, voo e solução de problemas">
 <meta name="twitter:description" content="Passos curtos, na ordem em que você vai encontrá-los: instalação, a lista de verificação no app, o seu primeiro voo e o que fazer quando algo trava.">
-<link rel="icon" type="image/png" href="../../..//assets/DayLink-icon.png">
+<link rel="icon" type="image/png" href="../../../assets/DayLink-icon.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -46,8 +46,8 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="../../..//assets/site.css">
-<link rel="stylesheet" href="../../..//assets/pages.css">
+<link rel="stylesheet" href="../../../assets/site.css">
+<link rel="stylesheet" href="../../../assets/pages.css">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WCRHWPP6Y3"></script>
 <script>
@@ -66,6 +66,19 @@
 </head>
 <body>
 
+<div class="langbar">
+  <div class="wrap">
+    <nav class="langswitch" aria-label="Language">
+        <span class="langswitch-label">Ler em:</span>
+        <a class="langpill" href="../../../help/windows/" hreflang="en" lang="en">English</a>
+        <a class="langpill" href="../../../es/help/windows/" hreflang="es" lang="es">Español</a>
+        <a class="langpill" href="../../../fr/help/windows/" hreflang="fr" lang="fr">Français</a>
+        <a class="langpill" href="../../../de/help/windows/" hreflang="de" lang="de">Deutsch</a>
+        <a class="langpill on" href="./" hreflang="pt" lang="pt" aria-current="true">Português</a>
+        <a class="langpill" href="../../../it/help/windows/" hreflang="it" lang="it">Italiano</a>
+      </nav>
+  </div>
+</div>
 <header class="site">
   <div class="wrap nav">
     <a class="brandlink" href="../../../" aria-label="DayLink home">
@@ -101,7 +114,7 @@
   <div class="wrap">
     <span class="eyebrow">Ajuda · Windows</span>
     <h1>Ajuda do DayLink para Windows</h1>
-    <p class="lede">Passos curtos, na ordem em que você vai encontrá-los. O app para Windows é o mesmo DayLink, com a mesma linha de prontidão, os mesmos cinco números e o mesmo log da sessão. Está em um Mac? A <a href="../../mac/">página de ajuda do Mac</a> cobre essa versão.</p>
+    <p class="lede">Passos curtos, na ordem em que você vai encontrá-los. O app para Windows é o mesmo DayLink, com a mesma linha de prontidão, os mesmos cinco números e o mesmo log da sessão. Está em um Mac? A <a href="../mac/">página de ajuda do Mac</a> cobre essa versão.</p>
   </div>
 </div>
 
@@ -124,7 +137,7 @@
     <span class="eyebrow plain">Instalação</span>
     <h2>Instale o DayLink</h2>
     <ol class="steps">
-      <li><p><b>Baixe o DayLink para Windows</b> na <a href="../../..//buy/">página de compra</a> e abra o arquivo de instalação.</p></li>
+      <li><p><b>Baixe o DayLink para Windows</b> na <a href="../../buy/">página de compra</a> e abra o arquivo de instalação.</p></li>
       <li><p><b>O seu navegador pode pausar o download.</b> Como o DayLink ainda não é assinado, o Edge ou o Chrome pode dizer que o arquivo não é baixado com frequência. Escolha Keep (no Chrome, Keep anyway na lista de downloads). É o aviso que todo app pequeno sem assinatura recebe.</p></li>
       <li><p><b>Siga o assistente de instalação.</b> Ele instala o DayLink apenas para a sua conta de usuário, então não há senha de administrador para digitar, e tudo de que o DayLink precisa está dentro da instalação. A última página pode abrir o DayLink para você.</p></li>
       <li><p><b>Passe pela única mensagem do SmartScreen.</b> Na primeira vez que o DayLink roda, o Windows pode dizer que protegeu o seu PC de um app não reconhecido. Escolha More info, depois Run anyway. Essa mensagem aparece porque o DayLink para Windows ainda não é assinado. Uma versão assinada está a caminho, e quando ela chegar essa etapa desaparece.</p></li>
@@ -138,7 +151,7 @@
     <h2>A linha de prontidão no topo do app</h2>
     <p class="intro">Abaixo da linha de status, o DayLink mantém uma linha de prontidão, para que qualquer coisa que o Windows possa bloquear seja resolvida antes de você conectar, e não descoberta no meio da transmissão.</p>
     <figure class="shot">
-      <div class="frame"><img src="../../..//assets/help-main-win.jpg" width="1440" height="1252" alt="A janela do DayLink no Windows antes de conectar, mostrando a linha de status com um aviso de que os goggles não foram encontrados, a linha de prontidão, o que enviar, as opções de taxa de quadros, os números ao vivo e o log da sessão"></div>
+      <div class="frame"><img src="../../../assets/help-main-win.jpg" width="1440" height="1252" alt="A janela do DayLink no Windows antes de conectar, mostrando a linha de status com um aviso de que os goggles não foram encontrados, a linha de prontidão, o que enviar, as opções de taxa de quadros, os números ao vivo e o log da sessão"></div>
       <figcaption>A janela do DayLink antes de você conectar. A linha de prontidão fica abaixo do status, com o que enviar logo abaixo dela.</figcaption>
     </figure>
     <ol class="steps">
@@ -162,7 +175,7 @@
       <li><p><b>Toque em Connect.</b> O DayLink faz as verificações dele, e então os goggles mostram o logotipo do DayLink por cerca de cinco segundos enquanto a transmissão se prepara. Depois a imagem corta para a sua tela, ao vivo. Dê esses cinco segundos a ele. Um logotipo parado é a configuração trabalhando, não um travamento.</p></li>
     </ol>
     <figure class="shot mid">
-      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-picker-win.jpg" width="1300" height="483" alt="O DayLink para Windows com a lista suspensa do App Window aberta, listando os apps em execução no momento"></div>
+      <div class="frame"><img loading="lazy" decoding="async" src="../../../assets/help-picker-win.jpg" width="1300" height="483" alt="O DayLink para Windows com a lista suspensa do App Window aberta, listando os apps em execução no momento"></div>
       <figcaption>A lista suspensa do App Window lista os apps que você tem abertos. Escolha um, e é isso que os goggles mostram.</figcaption>
     </figure>
   </div>
@@ -174,7 +187,7 @@
     <h2>Os números e o log da sessão</h2>
     <p class="intro">Cinco números ao vivo ficam abaixo dos controles enquanto uma sessão roda, com o log da sessão abaixo deles.</p>
     <figure class="shot">
-      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-tiles-win.jpg" width="1440" height="203" alt="Os cinco números ao vivo no DayLink para Windows: Shown, Unique, Round trip, Decode e Queue"></div>
+      <div class="frame"><img loading="lazy" decoding="async" src="../../../assets/help-tiles-win.jpg" width="1440" height="203" alt="Os cinco números ao vivo no DayLink para Windows: Shown, Unique, Round trip, Decode e Queue"></div>
       <figcaption>Os cinco números, ao vivo enquanto você voa.</figcaption>
     </figure>
     <ul class="plainlist">
@@ -189,7 +202,7 @@
       <p><b>Stop</b> encerra apenas a transmissão e deixa tudo pronto para a próxima vez. O <b>Disconnect &amp; Reboot</b> fica na janela About, em Troubleshooting. Ele reinicia os goggles e os devolve ao estado original, exatamente como estavam antes de você conectar. O próximo Connect configura tudo de novo.</p>
     </div>
     <figure class="shot slim">
-      <div class="frame"><img loading="lazy" decoding="async" src="../../..//assets/help-about-win.jpg" width="720" height="1051" alt="A janela About do DayLink no Windows, mostrando os agradecimentos aos projetos de código aberto e o botão Disconnect and Reboot em Troubleshooting"></div>
+      <div class="frame"><img loading="lazy" decoding="async" src="../../../assets/help-about-win.jpg" width="720" height="1051" alt="A janela About do DayLink no Windows, mostrando os agradecimentos aos projetos de código aberto e o botão Disconnect and Reboot em Troubleshooting"></div>
       <figcaption>A janela About. Ela credita os projetos de código aberto sobre os quais o DayLink foi construído, e o Disconnect &amp; Reboot fica em Troubleshooting, na parte inferior.</figcaption>
     </figure>
     </div>
@@ -202,7 +215,7 @@
     <h2>Logs da sessão, e como conseguir ajuda rápido</h2>
     <div class="col">
       <p>Cada sessão salva o seu próprio arquivo de log no seu PC enquanto roda, na pasta Logs dentro da pasta do DayLink, no AppData do seu usuário, e cada arquivo começa com uma verificação de que tudo de que o DayLink precisa está no lugar. O nome e a pasta do log atual também aparecem abaixo do log no app, e o botão Open log folder leva você direto até eles. Se uma sessão algum dia travar, o log ainda guarda a história inteira até a última linha.</p>
-      <p>Se algo travar você, use primeiro o <b>Copy diagnostics</b> no app. Ele coloca um resumo curto na sua área de transferência: as versões do app e do Windows, as suas configurações e os últimos números da sessão. Cole esse resumo no <a href="../../..//support/">formulário de suporte</a> e anexe o arquivo de log da sessão, se puder. É o caminho mais rápido para uma resposta, porque ele mostra exatamente onde as coisas pararam.</p>
+      <p>Se algo travar você, use primeiro o <b>Copy diagnostics</b> no app. Ele coloca um resumo curto na sua área de transferência: as versões do app e do Windows, as suas configurações e os últimos números da sessão. Cole esse resumo no <a href="../../support/">formulário de suporte</a> e anexe o arquivo de log da sessão, se puder. É o caminho mais rápido para uma resposta, porque ele mostra exatamente onde as coisas pararam.</p>
     </div>
   </div>
 </section>
@@ -254,24 +267,13 @@
     <h2>Ainda travado?</h2>
     <p>Envie para nós. O formulário de suporte aceita o seu resumo do Copy diagnostics e o seu log da sessão, e você recebe uma resposta por e-mail com um código de referência para a conversa. As perguntas enviadas para lá moldam a próxima rodada de correções, e a página de desenvolvimento mostra no que essas correções se transformam.</p>
     <div class="row">
-      <a class="btn" href="../../..//support/">Falar com o suporte</a>
-      <a class="alt" href="../../..//development/">Ver a página de desenvolvimento</a>
+      <a class="btn" href="../../support/">Falar com o suporte</a>
+      <a class="alt" href="../../development/">Ver a página de desenvolvimento</a>
     </div>
   </div>
 </div>
 
 </main>
-<div class="wrap">
-  <nav class="langrow" aria-label="Language">
-    <span class="langrow-label">Ler em:</span>
-    <a class="langpill" href="../../../help/windows/" hreflang="en" lang="en">English</a>
-    <a class="langpill" href="../../../es/help/windows/" hreflang="es" lang="es">Español</a>
-    <a class="langpill" href="../../../fr/help/windows/" hreflang="fr" lang="fr">Français</a>
-    <a class="langpill" href="../../../de/help/windows/" hreflang="de" lang="de">Deutsch</a>
-    <a class="langpill on" href="./" hreflang="pt" lang="pt" aria-current="true">Português</a>
-    <a class="langpill" href="../../../it/help/windows/" hreflang="it" lang="it">Italiano</a>
-  </nav>
-</div>
 <footer class="site">
   <div class="wrap">
     <div class="foot">
@@ -301,6 +303,6 @@
   </div>
 </footer>
 
-<script src="../../..//assets/site.js" defer></script>
+<script src="../../../assets/site.js" defer></script>
 </body>
 </html>
