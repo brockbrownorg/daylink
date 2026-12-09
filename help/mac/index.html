@@ -31,6 +31,7 @@
     { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
     { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is DayLink between pictures. When a stream starts, and when you switch what you are sending, the logo covers the changeover; a wait past a second brings up the switching card. If it sits there, look at the app window: it names the holdup, and the usual one is the app you picked being minimized or not open yet. Bring that window forward and the picture follows on its own. If the logo stays for minutes with no message in the app, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
     { "@type": "Question", "name": "The picture never arrives after I pick an app. What do I check?", "acceptedAnswer": { "@type": "Answer", "text": "Check the app window for an amber notice: if the app you picked is minimized, DayLink waits and shows the switching card in the goggles. Bring the window forward, or click its Dock icon, and the picture starts on its own." } },
+    {"@type": "Question", "name": "The goggles come unplugged during setup. What happens?", "acceptedAnswer": {"@type": "Answer", "text": "DayLink stops the setup cleanly and the app shows an amber notice. Plug the goggles back in and turn them on; when the notice flips to say your goggles are back, tap Connect and the setup finishes from where it left off. Nothing is harmed, and DayLink waits for your tap instead of starting again on its own."}},
     { "@type": "Question", "name": "macOS asks to allow an accessory when I plug the goggles in. Should I allow it?", "acceptedAnswer": { "@type": "Answer", "text": "Click Allow. It is your Mac protecting itself, and it asks once per cable." } },
     { "@type": "Question", "name": "My goggles are on a different firmware. What happens?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is tested with Goggles 3 firmware 01.00.1600. On another version it will still try, and the app tells you plainly that the combination is untested. DayLink reads the firmware when you connect and shows it in the app. In the goggles, the version sits under Settings, then About." } }
   ]
@@ -253,6 +254,10 @@
       <div class="t-item">
         <h3>The picture never arrives after you pick an app</h3>
         <p>Check the app window for an amber notice: if the app you picked is minimized, DayLink waits and shows the switching card in the goggles. Bring the window forward, or click its Dock icon, and the picture starts on its own.</p>
+      </div>
+      <div class="t-item">
+        <h3>The goggles come unplugged during setup</h3>
+        <p>DayLink stops the setup cleanly and the app shows an amber notice. Plug the goggles back in and turn them on; when the notice flips to say your goggles are back, tap Connect and the setup finishes from where it left off. Nothing is harmed, and DayLink waits for your tap instead of starting again on its own.</p>
       </div>
       <div class="t-item">
         <h3>macOS asks to allow an accessory</h3>
