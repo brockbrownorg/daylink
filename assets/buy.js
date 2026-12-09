@@ -206,7 +206,7 @@ async function apply(){
   const hash = await sha256(val);
   if (CODE_HASHES.includes(hash)){
     codeOk = true; codeScope = "full"; setWinLocked(false);
-    $("wasPrice").textContent = "$29.00";
+    $("wasPrice").textContent = "$15.00";
     const now = $("nowPrice");
     now.textContent = "$0.00"; now.classList.add("free");
     msg.className = "msg ok";
@@ -215,7 +215,7 @@ async function apply(){
       : S.appliedPick;
   } else if (MAC_ONLY_HASHES.includes(hash)){
     codeOk = true; codeScope = "mac"; setWinLocked(true);
-    $("wasPrice").textContent = "$29.00";
+    $("wasPrice").textContent = "$15.00";
     const now = $("nowPrice");
     now.textContent = "$0.00"; now.classList.add("free");
     msg.className = "msg ok";
@@ -225,7 +225,7 @@ async function apply(){
     codeOk = false; codeScope = null; setWinLocked(false);
     $("wasPrice").textContent = "";
     const now = $("nowPrice");
-    now.textContent = "$29.00"; now.classList.remove("free");
+    now.textContent = "$15.00"; now.classList.remove("free");
     msg.className = "msg err";
     msg.textContent = S.badCode;
   }
