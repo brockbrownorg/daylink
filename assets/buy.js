@@ -9,6 +9,11 @@ const CODE_HASHES = [
 const MAC_ONLY_HASHES = [
   "6979ce2825cb3f440f987bbc487d62087c333abb99b56062c561ca557392d960"
 ];
+// Windows only codes: these take the Windows version to zero
+// and do not open the Mac download.
+const WIN_ONLY_HASHES = [
+  "5ca253234b5830128cf0b7f9fba7760d1e176d8f731a2b705ad28e7a9e0efa58"
+];
 // Page language strings: the buy page speaks the language of its
 // <html lang> attribute. English is the fallback.
 const STRINGS = {
@@ -25,14 +30,16 @@ const STRINGS = {
    "The installer puts DayLink in your own user folder, so there is no admin password to enter. Leave Launch DayLink ticked on the last page.",
    "Plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, and tap Connect in DayLink."
   ],
-  "macOnly": S.macOnly,
-  "appliedBelow": S.appliedBelow,
-  "typeFirst": S.typeFirst,
-  "appliedPick": S.appliedPick,
-  "appliedMac": S.appliedMac,
-  "badCode": S.badCode,
-  "tagLocked": S.tagLocked,
-  "tagReady": S.tagReady
+  "macOnly": "That code covers the Mac version only.",
+  "winOnly": "That code covers the Windows version only.",
+  "appliedBelow": "Code applied — this one is on us. Your download and the steps are below.",
+  "typeFirst": "Type your code first.",
+  "appliedPick": "Code applied — this one is on us. Pick your version above and your download will appear here.",
+  "appliedMac": "Code applied — this one covers the Mac version, and it is on us. Your download and the steps are below.",
+  "appliedWin": "Code applied — this one covers the Windows version, and it is on us. Your download and the steps are below.",
+  "badCode": "That code does not look right. Check it and try again.",
+  "tagLocked": "NOT IN THIS CODE",
+  "tagReady": "READY TO FLY"
  },
  "it": {
   "dlMac": "Scarica DayLink per Mac",
@@ -48,10 +55,12 @@ const STRINGS = {
    "Collega i Goggles 3 al PC con un cavo dati USB, apri Uncrashed e tocca Connect in DayLink."
   ],
   "macOnly": "Quel codice copre solo la versione Mac.",
+  "winOnly": "Quel codice copre solo la versione Windows.",
   "appliedBelow": "Codice applicato — questo lo offriamo noi. Il tuo download e i passaggi sono qui sotto.",
   "typeFirst": "Prima digita il tuo codice.",
   "appliedPick": "Codice applicato — questo lo offriamo noi. Scegli la tua versione qui sopra e il tuo download apparirà qui.",
   "appliedMac": "Codice applicato — questo copre la versione Mac, e lo offriamo noi. Il tuo download e i passaggi sono qui sotto.",
+  "appliedWin": "Codice applicato — questo copre la versione Windows, e lo offriamo noi. Il tuo download e i passaggi sono qui sotto.",
   "badCode": "Quel codice non sembra giusto. Controllalo e riprova.",
   "tagLocked": "NON IN QUESTO CODICE",
   "tagReady": "PRONTO A VOLARE"
@@ -70,10 +79,12 @@ const STRINGS = {
    "Conecta las Goggles 3 al PC con un cable de datos USB, abre Uncrashed y toca Connect en DayLink."
   ],
   "macOnly": "Ese código cubre solo la versión para Mac.",
+  "winOnly": "Ese código cubre solo la versión para Windows.",
   "appliedBelow": "Código aplicado — esta corre por nuestra cuenta. Tu descarga y los pasos están abajo.",
   "typeFirst": "Escribe primero tu código.",
   "appliedPick": "Código aplicado — esta corre por nuestra cuenta. Elige tu versión arriba y tu descarga aparecerá aquí.",
   "appliedMac": "Código aplicado — este cubre la versión para Mac, y corre por nuestra cuenta. Tu descarga y los pasos están abajo.",
+  "appliedWin": "Código aplicado — este cubre la versión para Windows, y corre por nuestra cuenta. Tu descarga y los pasos están abajo.",
   "badCode": "Ese código no parece correcto. Compruébalo e inténtalo de nuevo.",
   "tagLocked": "NO INCLUIDO EN ESTE CÓDIGO",
   "tagReady": "LISTO PARA VOLAR"
@@ -92,10 +103,12 @@ const STRINGS = {
    "Steck die Goggles 3 mit einem USB-Datenkabel in den PC, öffne Uncrashed und tippe in DayLink auf Connect."
   ],
   "macOnly": "Dieser Code deckt nur die Mac-Version ab.",
+  "winOnly": "Dieser Code deckt nur die Windows-Version ab.",
   "appliedBelow": "Code angewendet — das geht auf uns. Dein Download und die Schritte sind unten.",
   "typeFirst": "Gib zuerst deinen Code ein.",
   "appliedPick": "Code angewendet — das geht auf uns. Wähle oben deine Version, und dein Download erscheint hier.",
   "appliedMac": "Code angewendet — dieser deckt die Mac-Version ab, und er geht auf uns. Dein Download und die Schritte sind unten.",
+  "appliedWin": "Code angewendet — dieser deckt die Windows-Version ab, und er geht auf uns. Dein Download und die Schritte sind unten.",
   "badCode": "Dieser Code sieht nicht richtig aus. Prüfe ihn und versuch es noch einmal.",
   "tagLocked": "NICHT IN DIESEM CODE",
   "tagReady": "BEREIT ZUM FLIEGEN"
@@ -114,10 +127,12 @@ const STRINGS = {
    "Conecte os Goggles 3 ao PC com um cabo de dados USB, abra o Uncrashed e toque em Connect no DayLink."
   ],
   "macOnly": "Esse código cobre apenas a versão para Mac.",
+  "winOnly": "Esse código cobre apenas a versão para Windows.",
   "appliedBelow": "Código aplicado — este é por nossa conta. O seu download e os passos estão abaixo.",
   "typeFirst": "Digite o seu código primeiro.",
   "appliedPick": "Código aplicado — este é por nossa conta. Escolha a sua versão acima e o seu download vai aparecer aqui.",
   "appliedMac": "Código aplicado — este cobre a versão para Mac, e é por nossa conta. O seu download e os passos estão abaixo.",
+  "appliedWin": "Código aplicado — este cobre a versão para Windows, e é por nossa conta. O seu download e os passos estão abaixo.",
   "badCode": "Esse código não parece certo. Confira e tente de novo.",
   "tagLocked": "NÃO ESTÁ NESTE CÓDIGO",
   "tagReady": "PRONTO PARA VOAR"
@@ -136,10 +151,12 @@ const STRINGS = {
    "Branchez les Goggles 3 au PC avec un câble de données USB, ouvrez Uncrashed, et appuyez sur Connect dans DayLink."
   ],
   "macOnly": "Ce code ne couvre que la version Mac.",
+  "winOnly": "Ce code ne couvre que la version Windows.",
   "appliedBelow": "Code appliqué — c'est pour nous. Votre téléchargement et les étapes sont ci-dessous.",
   "typeFirst": "Saisissez d'abord votre code.",
   "appliedPick": "Code appliqué — c'est pour nous. Choisissez votre version ci-dessus et votre téléchargement apparaîtra ici.",
   "appliedMac": "Code appliqué — celui-ci couvre la version Mac, et c'est pour nous. Votre téléchargement et les étapes sont ci-dessous.",
+  "appliedWin": "Code appliqué — celui-ci couvre la version Windows, et c'est pour nous. Votre téléchargement et les étapes sont ci-dessous.",
   "badCode": "Ce code ne semble pas correct. Vérifiez-le et réessayez.",
   "tagLocked": "NON INCLUS DANS CE CODE",
   "tagReady": "PRÊT À VOLER"
@@ -177,6 +194,12 @@ function pick(v){
     msg.textContent = S.macOnly;
     return;
   }
+  if (v === "mac" && codeScope === "win"){
+    const msg = $("msg");
+    msg.className = "msg err";
+    msg.textContent = S.winOnly;
+    return;
+  }
   version = v;
   $("card-mac").classList.toggle("sel", v === "mac");
   $("card-win").classList.toggle("sel", v === "win");
@@ -199,13 +222,18 @@ function setWinLocked(locked){
   card.classList.toggle("locked", locked);
   card.querySelector(".tag").textContent = locked ? S.tagLocked : S.tagReady;
 }
+function setMacLocked(locked){
+  const card = $("card-mac");
+  card.classList.toggle("locked", locked);
+  card.querySelector(".tag").textContent = locked ? S.tagLocked : S.tagReady;
+}
 async function apply(){
   const val = $("code").value.trim().toLowerCase();
   const msg = $("msg");
   if (!val){ msg.className = "msg err"; msg.textContent = S.typeFirst; return; }
   const hash = await sha256(val);
   if (CODE_HASHES.includes(hash)){
-    codeOk = true; codeScope = "full"; setWinLocked(false);
+    codeOk = true; codeScope = "full"; setWinLocked(false); setMacLocked(false);
     $("wasPrice").textContent = "$15.00";
     const now = $("nowPrice");
     now.textContent = "$0.00"; now.classList.add("free");
@@ -214,15 +242,23 @@ async function apply(){
       ? S.appliedBelow
       : S.appliedPick;
   } else if (MAC_ONLY_HASHES.includes(hash)){
-    codeOk = true; codeScope = "mac"; setWinLocked(true);
+    codeOk = true; codeScope = "mac"; setWinLocked(true); setMacLocked(false);
     $("wasPrice").textContent = "$15.00";
     const now = $("nowPrice");
     now.textContent = "$0.00"; now.classList.add("free");
     msg.className = "msg ok";
     if (version !== "mac") pick("mac");
     msg.textContent = S.appliedMac;
+  } else if (WIN_ONLY_HASHES.includes(hash)){
+    codeOk = true; codeScope = "win"; setWinLocked(false); setMacLocked(true);
+    $("wasPrice").textContent = "$15.00";
+    const now = $("nowPrice");
+    now.textContent = "$0.00"; now.classList.add("free");
+    msg.className = "msg ok";
+    if (version !== "win") pick("win");
+    msg.textContent = S.appliedWin;
   } else {
-    codeOk = false; codeScope = null; setWinLocked(false);
+    codeOk = false; codeScope = null; setWinLocked(false); setMacLocked(false);
     $("wasPrice").textContent = "";
     const now = $("nowPrice");
     now.textContent = "$15.00"; now.classList.remove("free");
@@ -241,7 +277,7 @@ $("downloadBtn").addEventListener("click", () => {
   if (window.gtag && version){
     gtag("event", "download", {
       platform: version,
-      access: codeScope === "mac" ? "code_mac_only" : "code_full",
+      access: codeScope === "mac" ? "code_mac_only" : codeScope === "win" ? "code_win_only" : "code_full",
       file_name: FILES[version].file.split("/").pop()
     });
   }
