@@ -16,8 +16,8 @@ const STRINGS = {
   "dlMac": "Download DayLink for Mac",
   "dlWin": "Download DayLink for Windows",
   "stepsMac": [
-   "Open the zip and drag DayLink.app into your Applications folder.",
-   "Open DayLink from Applications. It is signed and notarized, so it opens clean, with no warning to click through.",
+   "Open the file the download saves, DayLink-0.9-Mac.pkg, and step through the installer. It puts DayLink in your Applications folder and leaves a DayLink shortcut on your Desktop.",
+   "Open DayLink from Applications, or from the Desktop shortcut. The package is signed and notarized, so it runs clean, with no warning to click through.",
    "The first time it opens, DayLink asks for Screen Recording. Flip the DayLink toggle in the Settings pane it takes you to, and DayLink restarts itself onto Ready. Then plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
   ],
   "stepsWin": [
@@ -38,8 +38,8 @@ const STRINGS = {
   "dlMac": "Scarica DayLink per Mac",
   "dlWin": "Scarica DayLink per Windows",
   "stepsMac": [
-   "Apri lo zip e trascina DayLink.app nella tua cartella Applications.",
-   "Apri DayLink da Applications. È firmato e autenticato, così si apre pulito, senza avvisi da superare.",
+   "Apri il file salvato dal download, DayLink-0.9-Mac.pkg, e segui l'installazione guidata. Installa DayLink nella cartella Applications e lascia un collegamento a DayLink sul Desktop.",
+   "Apri DayLink da Applications, oppure dal collegamento sul Desktop. Il pacchetto è firmato e autenticato, così si avvia pulito, senza avvisi da superare.",
    "La prima volta che si apre, DayLink chiede Screen Recording. Attiva l'interruttore di DayLink nel pannello Settings a cui ti porta, e DayLink si riavvia da solo su Ready. Poi collega i Goggles 3 al Mac con un cavo dati USB, apri Uncrashed e tocca Connect."
   ],
   "stepsWin": [
@@ -60,8 +60,8 @@ const STRINGS = {
   "dlMac": "Descargar DayLink para Mac",
   "dlWin": "Descargar DayLink para Windows",
   "stepsMac": [
-   "Abre el zip y arrastra DayLink.app a tu carpeta Applications.",
-   "Abre DayLink desde Applications. Está firmado y notarizado, así que se abre sin problemas, sin avisos que haya que aceptar.",
+   "Abre el archivo que guarda la descarga, DayLink-0.9-Mac.pkg, y sigue el instalador. Pone DayLink en tu carpeta Applications y deja un acceso directo a DayLink en tu escritorio.",
+   "Abre DayLink desde Applications, o desde el acceso directo del escritorio. El paquete está firmado y notarizado, así que se ejecuta sin problemas, sin avisos que haya que aceptar.",
    "La primera vez que se abre, DayLink pide Screen Recording. Activa el interruptor de DayLink en el panel de Settings al que te lleva, y DayLink se reinicia solo hasta Ready. Después conecta las Goggles 3 al Mac con un cable de datos USB, abre Uncrashed y toca Connect."
   ],
   "stepsWin": [
@@ -82,8 +82,8 @@ const STRINGS = {
   "dlMac": "DayLink für Mac herunterladen",
   "dlWin": "DayLink für Windows herunterladen",
   "stepsMac": [
-   "Öffne die Zip-Datei und ziehe DayLink.app in deinen Applications Ordner.",
-   "Öffne DayLink aus Applications. Es ist signiert und notarisiert, sodass es sauber öffnet, ohne Warnung zum Wegklicken.",
+   "Öffne die Datei, die der Download speichert, DayLink-0.9-Mac.pkg, und folge dem Installationsprogramm. Es legt DayLink in deinen Applications Ordner und hinterlässt eine DayLink Verknüpfung auf deinem Schreibtisch.",
+   "Öffne DayLink aus Applications oder über die Verknüpfung auf dem Schreibtisch. Das Paket ist signiert und notarisiert, sodass es sauber läuft, ohne Warnung zum Wegklicken.",
    "Beim ersten Öffnen bittet DayLink um Screen Recording. Aktiviere den DayLink Schalter in der Settings Ansicht, zu der es dich bringt, und DayLink startet von selbst neu auf Ready. Steck dann die Goggles 3 mit einem USB-Datenkabel in den Mac, öffne Uncrashed und tippe auf Connect."
   ],
   "stepsWin": [
@@ -104,8 +104,8 @@ const STRINGS = {
   "dlMac": "Baixar o DayLink para Mac",
   "dlWin": "Baixar o DayLink para Windows",
   "stepsMac": [
-   "Abra o arquivo zip e arraste o DayLink.app para a sua pasta Applications.",
-   "Abra o DayLink de Applications. Ele é assinado e notarizado, então abre sem problemas, sem nenhum aviso para clicar.",
+   "Abra o arquivo que o download salva, DayLink-0.9-Mac.pkg, e siga o instalador. Ele coloca o DayLink na sua pasta Applications e deixa um atalho do DayLink na sua área de trabalho.",
+   "Abra o DayLink de Applications, ou pelo atalho na área de trabalho. O pacote é assinado e notarizado, então ele roda sem problemas, sem nenhum aviso para clicar.",
    "Na primeira vez que abre, o DayLink pede o Screen Recording. Ative a chave do DayLink no painel de Settings para onde ele leva você, e o DayLink se reinicia sozinho já no estado Ready. Depois conecte os Goggles 3 ao Mac com um cabo de dados USB, abra o Uncrashed e toque em Connect."
   ],
   "stepsWin": [
@@ -126,8 +126,8 @@ const STRINGS = {
   "dlMac": "Télécharger DayLink pour Mac",
   "dlWin": "Télécharger DayLink pour Windows",
   "stepsMac": [
-   "Ouvrez le zip et glissez DayLink.app dans votre dossier Applications.",
-   "Ouvrez DayLink depuis Applications. Il est signé et notarié, donc il s'ouvre proprement, sans avertissement à franchir.",
+   "Ouvrez le fichier que le téléchargement enregistre, DayLink-0.9-Mac.pkg, et suivez l'installateur. Il place DayLink dans votre dossier Applications et laisse un raccourci DayLink sur votre bureau.",
+   "Ouvrez DayLink depuis Applications, ou depuis le raccourci sur le bureau. Le paquet est signé et notarié, donc il s'exécute proprement, sans avertissement à franchir.",
    "La première fois qu'il s'ouvre, DayLink demande Screen Recording. Basculez l'interrupteur DayLink dans le panneau Settings auquel il vous emmène, et DayLink redémarre tout seul et arrive sur Ready. Branchez ensuite les Goggles 3 au Mac avec un câble de données USB, ouvrez Uncrashed, et appuyez sur Connect."
   ],
   "stepsWin": [
@@ -151,7 +151,7 @@ const S = STRINGS[document.documentElement.lang] || STRINGS.en;
 // 0.9 Preview release, hosted as GitHub Release assets (the repo
 // itself cannot hold files this size).
 const FILES = {
-  mac: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Mac.zip",     label: S.dlMac },
+  mac: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Mac.pkg",     label: S.dlMac },
   win: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Windows.exe", label: S.dlWin }
 };
 const STEPS = { mac: S.stepsMac, win: S.stepsWin };
