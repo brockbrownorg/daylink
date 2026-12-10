@@ -25,13 +25,78 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Windows SmartScreen stops DayLink. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Choose More info, then Run anyway. DayLink for Windows is not yet signed, so SmartScreen shows that message the first time. A signed build is on the way, and once it lands the message goes away." } },
-    { "@type": "Question", "name": "My browser would not keep the DayLink download. What do I do?", "acceptedAnswer": { "@type": "Answer", "text": "Browsers give the same caution to small unsigned apps. In Microsoft Edge, choose Keep on the download message. In Chrome, open the downloads list and choose Keep anyway. Then run the setup file." } },
-    { "@type": "Question", "name": "DayLink says the goggles are not connected. What do I check?", "acceptedAnswer": { "@type": "Answer", "text": "Use a USB data cable, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. Then unplug the cable, plug it back in, and tap Connect. A different cable or a different USB port settles most cases." } },
-    { "@type": "Question", "name": "The stream fails right at the start. What is wrong?", "acceptedAnswer": { "@type": "Answer", "text": "Give Windows a moment the first time the goggles are plugged in, and allow anything it asks about the device. Then open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, and tap Connect again." } },
-    { "@type": "Question", "name": "The picture repeats or feels choppy at 100 fps. Why?", "acceptedAnswer": { "@type": "Answer", "text": "Your display may refresh at 60 Hz, so it has no new frames to give DayLink above 60. Pick the rate your display can feed, or use a faster display. In your simulator, turn VSync off and set its frame limit at or above the rate you pick in DayLink." } },
-    { "@type": "Question", "name": "The goggles show the DayLink logo and nothing else. What is happening?", "acceptedAnswer": { "@type": "Answer", "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again." } },
-    { "@type": "Question", "name": "My goggles are on a different firmware. What happens?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink is tested with Goggles 3 firmware 01.00.1600. On another version it will still try, and the app tells you plainly that the combination is untested. DayLink reads the firmware when you connect and shows it in the app. In the goggles, the version sits under Settings, then About." } }
+    {
+      "@type": "Question",
+      "name": "Windows SmartScreen stops DayLink. What do I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is SmartScreen meeting an app it does not know yet. Choose More info, then Run anyway. DayLink for Windows is not yet signed, so the message appears the first time. A signed build is on the way, and once it lands this step goes away."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My browser would not keep the DayLink download. What do I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Browsers give the same caution to small unsigned apps. In Microsoft Edge, choose Keep on the download message. In Chrome, open the downloads list and choose Keep anyway. Then run the setup file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DayLink says the goggles are not connected. What do I check?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DayLink stops right away now and says: Goggles not found — check the cable, that they're powered on, and that they're not plugged into another computer. Use a USB data cable, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. A different cable or a different USB port settles most cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DayLink says no video encoder on this PC could start. What do I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At Connect, DayLink test-runs your PC's video encoder and steps down through the ones it finds: NVIDIA, then AMD, then Intel Quick Sync, then a software encoder. If none of them starts, it lands on: No video encoder on this PC could start. Update the graphics driver, then tap Connect again. Get the newest driver from your graphics maker's own site (NVIDIA, AMD, or Intel), install it, restart the PC, and tap Connect again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DayLink could not finish setting up the goggles. What do I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The first time you connect a pair of goggles, DayLink sets them up itself; you will see Setting up DayLink on the goggles… while it works. If it lands on DayLink could not finish setting up the goggles. Tap Connect to try again., tap Connect and let it run again. If DayLink says the goggles side will not start, follow its line: Power the goggles off and back on, then tap Connect to try again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The stream fails right at the start. What is wrong?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Give Windows a moment the first time the goggles are plugged in, and allow anything it asks about the device. Then open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, and tap Connect again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The picture repeats or feels choppy at 100 fps. Why?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The goggles show the DayLink logo and nothing else. What is happening?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is the DayLink splash, and it holds for about five seconds while the stream starts, then the picture cuts to your screen. If the logo stays well past that, stop the session, unplug the cable, plug it back in, and tap Connect again. If it still sticks, open the About window and use Disconnect & Reboot under Troubleshooting, wait for the goggles to restart, then tap Connect again."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My goggles are on a different firmware. What happens?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DayLink is tested with Goggles 3 firmware 01.00.1600. On another version it will still try, and the app tells you plainly that the combination is untested. DayLink reads the firmware when you connect and shows it in the app. In the goggles, the version sits under Settings, then About."
+      }
+    }
   ]
 }
 </script>
@@ -157,7 +222,7 @@
       <li><p><b>Everything is built in.</b> When the line reads Ready, the streaming tools are installed and StreamCore is built into the app itself. There is nothing extra to download, and Recheck tests it again. If it ever reports something missing, reinstalling DayLink is the fix.</p></li>
       <li><p><b>No screen permission to grant.</b> Windows does not gate screen capture the way a Mac does, so the Screen Recording step from the Mac page does not apply here.</p></li>
       <li><p><b>Give the first plug in a moment.</b> The first time the goggles are plugged into a PC, Windows may take a few seconds with the new USB device, and may ask about it. Let it finish, and allow anything it asks, before you tap Connect.</p></li>
-      <li><p><b>Note your display rate.</b> The app reads your main display and starts the frame rate picker at a rate it can feed. More on that below.</p></li>
+      <li><p><b>Note the frame rate.</b> The picker starts at 60 fps, the rate that suits most PCs. More on the rates below.</p></li>
     </ol>
   </div>
 </section>
@@ -169,9 +234,9 @@
     <ol class="steps">
       <li><p><b>Plug in a USB data cable</b> between the goggles and your PC.</p></li>
       <li><p><b>Power the goggles on and wear them.</b> They sleep when they are off your head, so keep them worn while you connect, and charge them first.</p></li>
-      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. Pick your simulator from the dropdown under the two choices; it lists the apps you have open, and the round button beside it refreshes the list. If a line under the dropdown says your sim is not running, open the sim first, then pick it. And once you have connected, click into the sim: a sim only draws its picture while it has your attention, so give it the click and the goggles fill in.</p></li>
-      <li><p><b>Pick a frame rate.</b> Start at the rate your display can feed. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
-      <li><p><b>Tap Connect.</b> DayLink runs its checks, then the goggles show the DayLink logo for about five seconds while the stream sets itself up. Then the picture cuts to your screen, live. Give it those five seconds. A still logo is the setup working, not a stall.</p></li>
+      <li><p><b>Choose what to send.</b> Full Screen mirrors the whole display. App Window sends one app, like a sim. The dropdown under the two choices rests on Choose window and lists only the windows you actually have open; it rescans every time you open it. Connect stays off until you pick a real window: DayLink asks you to choose a window to send, then tap Connect. If your sim is not open yet, open it first, then pick it. And once you have connected, click into the sim: a sim only draws its picture while it has your attention, so give it the click and the goggles fill in.</p></li>
+      <li><p><b>Pick a frame rate.</b> The picker starts at 60 fps. On a fast display, 100 fps is the proven setting. 120 fps is experimental. For the smoothest picture, turn VSync off in your sim and set its frame limit at or above the rate you pick here.</p></li>
+      <li><p><b>Tap Connect.</b> DayLink runs its checks. The first time, it sets up the goggles itself: you will see Setting up DayLink on the goggles while that runs, about a minute. Then the goggles show the DayLink logo for about five seconds while the stream sets itself up. Then the picture cuts to your screen, live. Give it those five seconds. A still logo is the setup working, not a stall.</p></li>
     </ol>
     <figure class="shot mid">
       <div class="frame"><img loading="lazy" decoding="async" src="../../assets/help-picker-win.jpg" width="1300" height="483" alt="DayLink for Windows with the App Window dropdown open, listing the apps currently running"></div>
@@ -235,7 +300,15 @@
       </div>
       <div class="t-item">
         <h3>The app says the goggles are not connected</h3>
-        <p>Use a <b>USB data cable</b>, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. Then unplug the cable, plug it back in, and tap Connect. A different cable or a different USB port settles most cases.</p>
+        <p>DayLink stops right away now and says: <b>Goggles not found — check the cable, that they're powered on, and that they're not plugged into another computer.</b> Use a <b>USB data cable</b>, not a charge only cable. Power the goggles on and wear them, since they sleep off your head. A different cable or a different USB port settles most cases.</p>
+      </div>
+      <div class="t-item">
+        <h3>DayLink says no video encoder could start</h3>
+        <p>At Connect, DayLink test-runs your PC's video encoder and steps down through the ones it finds: NVIDIA, then AMD, then Intel Quick Sync, then a software encoder. If none of them starts, it lands on: <b>No video encoder on this PC could start. Update the graphics driver, then tap Connect again.</b> Get the newest driver from your graphics maker's own site (NVIDIA, AMD, or Intel), install it, restart the PC, and tap Connect again.</p>
+      </div>
+      <div class="t-item">
+        <h3>DayLink could not finish setting up the goggles</h3>
+        <p>The first time you connect a pair of goggles, DayLink sets them up itself; you will see <b>Setting up DayLink on the goggles…</b> while it works. If it lands on <b>DayLink could not finish setting up the goggles. Tap Connect to try again.</b>, tap Connect and let it run again. If DayLink says the goggles side will not start, follow its line: <b>Power the goggles off and back on, then tap Connect to try again.</b></p>
       </div>
       <div class="t-item">
         <h3>The stream fails right at the start</h3>
