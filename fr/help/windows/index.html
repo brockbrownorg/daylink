@@ -25,13 +25,78 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Windows SmartScreen arrête DayLink. Que faire ?", "acceptedAnswer": { "@type": "Answer", "text": "Choisissez More info, puis Run anyway. DayLink pour Windows n'est pas encore signé, alors SmartScreen affiche ce message la première fois. Une version signée est en route, et quand elle arrivera, le message disparaîtra." } },
-    { "@type": "Question", "name": "Mon navigateur n'a pas voulu garder le téléchargement DayLink. Que faire ?", "acceptedAnswer": { "@type": "Answer", "text": "Les navigateurs donnent le même avertissement aux petites applications non signées. Dans Microsoft Edge, choisissez Keep sur le message de téléchargement. Dans Chrome, ouvrez la liste des téléchargements et choisissez Keep anyway. Lancez ensuite le fichier d'installation." } },
-    { "@type": "Question", "name": "DayLink dit que les goggles ne sont pas connectées. Que dois-je vérifier ?", "acceptedAnswer": { "@type": "Answer", "text": "Utilisez un câble USB de données, pas un câble fait seulement pour charger. Allumez les goggles et portez-les, car elles se mettent en veille hors de votre tête. Débranchez ensuite le câble, rebranchez-le, et touchez Connect. Un autre câble ou un autre port USB règle la plupart des cas." } },
-    { "@type": "Question", "name": "Le flux échoue dès le départ. Qu'est-ce qui ne va pas ?", "acceptedAnswer": { "@type": "Answer", "text": "Laissez un moment à Windows la première fois que les goggles sont branchées, et autorisez ce qu'il demande au sujet de l'appareil. Ouvrez ensuite la fenêtre About et utilisez Disconnect & Reboot sous Troubleshooting, attendez que les goggles redémarrent, puis touchez Connect à nouveau." } },
-    { "@type": "Question", "name": "L'image se répète ou semble saccadée à 100 fps. Pourquoi ?", "acceptedAnswer": { "@type": "Answer", "text": "Votre écran se rafraîchit peut-être à 60 Hz, alors il n'a pas de nouvelles images à donner à DayLink au-dessus de 60. Choisissez la fréquence que votre écran peut fournir, ou utilisez un écran plus rapide. Dans votre simulateur, désactivez VSync et réglez sa limite d'images à la fréquence que vous choisissez dans DayLink, ou au-dessus." } },
-    { "@type": "Question", "name": "Les goggles montrent le logo DayLink et rien d'autre. Que se passe-t-il ?", "acceptedAnswer": { "@type": "Answer", "text": "C'est l'écran du logo DayLink, et il reste environ cinq secondes pendant que le flux démarre, puis l'image passe à votre écran. Si le logo reste bien plus longtemps, arrêtez la session, débranchez le câble, rebranchez-le, et touchez Connect à nouveau. Si ça reste bloqué, ouvrez la fenêtre About et utilisez Disconnect & Reboot sous Troubleshooting, attendez que les goggles redémarrent, puis touchez Connect à nouveau." } },
-    { "@type": "Question", "name": "Mes goggles ont un autre firmware. Que se passe-t-il ?", "acceptedAnswer": { "@type": "Answer", "text": "DayLink est testé avec le firmware 01.00.1600 des Goggles 3. Avec une autre version, il essaiera quand même, et l'application vous dira clairement que la combinaison n'est pas testée. DayLink lit le firmware quand vous vous connectez et l'affiche dans l'application. Dans les goggles, la version se trouve sous Settings, puis About." } }
+    {
+      "@type": "Question",
+      "name": "Windows SmartScreen arrête DayLink. Que faire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est SmartScreen qui rencontre une application qu'il ne connaît pas encore. Choisissez More info, puis Run anyway. DayLink pour Windows n'est pas encore signé, alors le message apparaît la première fois. Une version signée est en route, et quand elle arrivera, cette étape disparaîtra."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mon navigateur n'a pas voulu garder le téléchargement DayLink. Que faire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les navigateurs donnent le même avertissement aux petites applications non signées. Dans Microsoft Edge, choisissez Keep sur le message de téléchargement. Dans Chrome, ouvrez la liste des téléchargements et choisissez Keep anyway. Lancez ensuite le fichier d'installation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DayLink dit que les goggles ne sont pas connectées. Que dois-je vérifier ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DayLink s'arrête tout de suite maintenant et dit : Goggles not found — check the cable, that they're powered on, and that they're not plugged into another computer. (goggles introuvables : vérifiez le câble, qu'elles sont allumées et qu'elles ne sont pas branchées à un autre ordinateur). Utilisez un câble USB de données, pas un câble de charge seulement. Allumez les goggles et portez-les, car elles se mettent en veille hors de votre tête. Un autre câble ou un autre port USB règle la plupart des cas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DayLink dit qu'aucun encodeur vidéo sur ce PC n'a pu démarrer. Que faire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "À Connect, DayLink teste l'encodeur vidéo de votre PC et descend parmi ceux qu'il trouve : NVIDIA, puis AMD, puis Intel Quick Sync, puis un encodeur logiciel. Si aucun ne démarre, il termine sur : No video encoder on this PC could start. Update the graphics driver, then tap Connect again. (aucun encodeur vidéo sur ce PC n'a pu démarrer ; mettez à jour le pilote graphique, puis touchez Connect à nouveau). Prenez le pilote le plus récent sur le site officiel du fabricant de votre carte graphique (NVIDIA, AMD ou Intel), installez-le, redémarrez le PC et touchez Connect à nouveau."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DayLink n'a pas pu terminer la configuration des goggles. Que faire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La première fois que vous branchez une paire de goggles, DayLink les configure lui-même ; vous verrez Setting up DayLink on the goggles… pendant qu'il travaille. S'il termine sur DayLink could not finish setting up the goggles. Tap Connect to try again. (DayLink n'a pas pu terminer la configuration des goggles ; touchez Connect pour réessayer), touchez Connect et laissez-le recommencer. Si DayLink dit que le côté goggles ne veut pas démarrer, suivez sa ligne : Power the goggles off and back on, then tap Connect to try again. (éteignez les goggles, rallumez-les, puis touchez Connect pour réessayer)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le flux échoue dès le départ. Qu'est-ce qui ne va pas ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Laissez un moment à Windows la première fois que les goggles sont branchées, et autorisez ce qu'il demande au sujet de l'appareil. Ouvrez ensuite la fenêtre About et utilisez Disconnect & Reboot sous Troubleshooting, attendez que les goggles redémarrent, puis touchez Connect à nouveau."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "L'image se répète ou semble saccadée à 100 fps. Pourquoi ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est l'écran du logo DayLink, et il reste environ cinq secondes pendant que le flux démarre, puis l'image passe à votre écran. Si le logo reste bien plus longtemps, arrêtez la session, débranchez le câble, rebranchez-le, et touchez Connect à nouveau. Si ça reste bloqué, ouvrez la fenêtre About et utilisez Disconnect & Reboot sous Troubleshooting, attendez que les goggles redémarrent, puis touchez Connect à nouveau."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les goggles montrent le logo DayLink et rien d'autre. Que se passe-t-il ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est l'écran du logo DayLink, et il reste environ cinq secondes pendant que le flux démarre, puis l'image passe à votre écran. Si le logo reste bien plus longtemps, arrêtez la session, débranchez le câble, rebranchez-le, et touchez Connect à nouveau. Si ça reste bloqué, ouvrez la fenêtre About et utilisez Disconnect & Reboot sous Troubleshooting, attendez que les goggles redémarrent, puis touchez Connect à nouveau."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Mes goggles ont un autre firmware. Que se passe-t-il ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DayLink est testé avec le firmware 01.00.1600 des Goggles 3. Avec une autre version, il essaiera quand même, et l'application vous dira clairement que la combinaison n'est pas testée. DayLink lit le firmware quand vous vous connectez et l'affiche dans l'application. Dans les goggles, la version se trouve sous Settings, puis About."
+      }
+    }
   ]
 }
 </script>
@@ -158,7 +223,7 @@
       <li><p><b>Tout est intégré.</b> Quand la ligne indique Ready, les outils de diffusion sont installés et StreamCore est intégré à l'application elle-même. Il n'y a rien de plus à télécharger, et Recheck le teste à nouveau. Si elle signale un jour quelque chose de manquant, réinstaller DayLink est la solution.</p></li>
       <li><p><b>Aucune autorisation d'écran à donner.</b> Windows ne contrôle pas la capture d'écran comme le fait un Mac, alors l'étape Screen Recording de la page Mac ne s'applique pas ici.</p></li>
       <li><p><b>Laissez un moment au premier branchement.</b> La première fois que les goggles sont branchées à un PC, Windows peut prendre quelques secondes avec le nouvel appareil USB, et peut poser des questions à son sujet. Laissez-le finir, et autorisez ce qu'il demande, avant de toucher Connect.</p></li>
-      <li><p><b>Notez la fréquence de votre écran.</b> L'application lit votre écran principal et démarre le sélecteur de fréquence d'images à une valeur qu'il peut fournir. Plus de détails ci-dessous.</p></li>
+      <li><p><b>Notez la fréquence d'images.</b> Le sélecteur démarre à 60 fps, la fréquence qui convient à la plupart des PC. Plus sur les fréquences ci-dessous.</p></li>
     </ol>
   </div>
 </section>
@@ -170,9 +235,9 @@
     <ol class="steps">
       <li><p><b>Branchez un câble USB de données</b> entre les goggles et votre PC.</p></li>
       <li><p><b>Allumez les goggles et portez-les.</b> Elles se mettent en veille hors de votre tête, alors gardez-les portées pendant que vous vous connectez, et chargez-les d'abord.</p></li>
-      <li><p><b>Choisissez quoi envoyer.</b> Full Screen reflète tout l'écran. App Window envoie une seule application, comme un simulateur. Choisissez votre simulateur dans la liste déroulante sous les deux choix ; elle liste les applications que vous avez ouvertes, et le bouton rond à côté actualise la liste. Si une ligne sous la liste dit que votre simulateur ne tourne pas, ouvrez d'abord le simulateur, puis choisissez-le. Et une fois connecté, cliquez dans le simulateur : un simulateur ne dessine son image que pendant qu'il a votre attention, alors donnez-lui le clic et les goggles se remplissent.</p></li>
-      <li><p><b>Choisissez une fréquence d'images.</b> Commencez à la fréquence que votre écran peut fournir. Sur un écran rapide, 100 fps est le réglage éprouvé. 120 fps est expérimental. Pour l'image la plus fluide, désactivez VSync dans votre simulateur et réglez sa limite d'images à la fréquence choisie ici, ou au-dessus.</p></li>
-      <li><p><b>Touchez Connect.</b> DayLink fait ses vérifications, puis les goggles montrent le logo DayLink pendant environ cinq secondes pendant que le flux se met en place. Ensuite, l'image passe à votre écran, en direct. Laissez-lui ces cinq secondes. Un logo immobile, c'est l'installation qui travaille, pas un blocage.</p></li>
+      <li><p><b>Choisissez quoi envoyer.</b> Full Screen reflète tout l'écran. App Window envoie une seule application, comme un simulateur. La liste déroulante sous les deux choix reste sur Choose window et ne liste que les fenêtres que vous avez réellement ouvertes ; elle rescanne à chaque ouverture. Connect reste désactivé jusqu'à ce que vous choisissiez une vraie fenêtre : DayLink vous demande de choisir une fenêtre à envoyer, puis de toucher Connect. Si votre simulateur n'est pas encore ouvert, ouvrez-le d'abord, puis choisissez-le. Et une fois connecté, cliquez dans le simulateur : un simulateur ne dessine son image que pendant qu'il a votre attention, alors donnez-lui le clic et les goggles se remplissent.</p></li>
+      <li><p><b>Choisissez une fréquence d'images.</b> Le sélecteur démarre à 60 fps. Sur un écran rapide, 100 fps est le réglage éprouvé. 120 fps est expérimental. Pour l'image la plus fluide, désactivez VSync dans votre simulateur et réglez sa limite d'images à la fréquence choisie ici, ou au-dessus.</p></li>
+      <li><p><b>Touchez Connect.</b> DayLink fait ses vérifications. La première fois, il configure aussi les goggles lui-même : vous verrez Setting up DayLink on the goggles pendant ce temps, environ une minute. Puis les goggles montrent le logo DayLink pendant environ cinq secondes pendant que le flux se met en place. Ensuite, l'image passe à votre écran, en direct. Laissez-lui ces cinq secondes. Un logo immobile, c'est l'installation qui travaille, pas un blocage.</p></li>
     </ol>
     <figure class="shot mid">
       <div class="frame"><img loading="lazy" decoding="async" src="../../../assets/help-picker-win.jpg" width="1300" height="483" alt="DayLink pour Windows avec la liste déroulante App Window ouverte, listant les applications en cours"></div>
@@ -236,7 +301,15 @@
       </div>
       <div class="t-item">
         <h3>L'application dit que les goggles ne sont pas connectées</h3>
-        <p>Utilisez un <b>câble USB de données</b>, pas un câble fait seulement pour charger. Allumez les goggles et portez-les, car elles se mettent en veille hors de votre tête. Débranchez ensuite le câble, rebranchez-le, et touchez Connect. Un autre câble ou un autre port USB règle la plupart des cas.</p>
+        <p>DayLink s'arrête tout de suite maintenant et dit : <b>Goggles not found — check the cable, that they're powered on, and that they're not plugged into another computer.</b> (goggles introuvables : vérifiez le câble, qu'elles sont allumées et qu'elles ne sont pas branchées à un autre ordinateur). Utilisez un <b>câble USB de données</b>, pas un câble de charge seulement. Allumez les goggles et portez-les, car elles se mettent en veille hors de votre tête. Un autre câble ou un autre port USB règle la plupart des cas.</p>
+      </div>
+      <div class="t-item">
+        <h3>DayLink dit qu'aucun encodeur vidéo n'a pu démarrer</h3>
+        <p>À Connect, DayLink teste l'encodeur vidéo de votre PC et descend parmi ceux qu'il trouve : NVIDIA, puis AMD, puis Intel Quick Sync, puis un encodeur logiciel. Si aucun ne démarre, il termine sur : <b>No video encoder on this PC could start. Update the graphics driver, then tap Connect again.</b> (aucun encodeur vidéo sur ce PC n'a pu démarrer ; mettez à jour le pilote graphique, puis touchez Connect à nouveau). Prenez le pilote le plus récent sur le site officiel du fabricant de votre carte graphique (NVIDIA, AMD ou Intel), installez-le, redémarrez le PC et touchez Connect à nouveau.</p>
+      </div>
+      <div class="t-item">
+        <h3>DayLink n'a pas pu terminer la configuration des goggles</h3>
+        <p>La première fois que vous branchez une paire de goggles, DayLink les configure lui-même ; vous verrez <b>Setting up DayLink on the goggles…</b> pendant qu'il travaille. S'il termine sur <b>DayLink could not finish setting up the goggles. Tap Connect to try again.</b> (DayLink n'a pas pu terminer la configuration des goggles ; touchez Connect pour réessayer), touchez Connect et laissez-le recommencer. Si DayLink dit que le côté goggles ne veut pas démarrer, suivez sa ligne : <b>Power the goggles off and back on, then tap Connect to try again.</b> (éteignez les goggles, rallumez-les, puis touchez Connect pour réessayer).</p>
       </div>
       <div class="t-item">
         <h3>Le flux échoue dès le départ</h3>
