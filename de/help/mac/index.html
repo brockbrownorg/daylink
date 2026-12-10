@@ -26,7 +26,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "DayLink sagt, die Goggles seien nicht verbunden. Was prüfe ich?", "acceptedAnswer": { "@type": "Answer", "text": "Nutze ein USB-Datenkabel, kein reines Ladekabel. Schalte die Goggles ein und trage sie, denn sie schlafen ein, wenn sie nicht auf deinem Kopf sitzen. Ziehe dann das Kabel ab, stecke es wieder ein und tippe auf Connect. Ein anderes Kabel oder ein anderer Anschluss löst die meisten Fälle." } },
-    { "@type": "Question", "name": "macOS öffnet DayLink nicht. Was tue ich?", "acceptedAnswer": { "@type": "Answer", "text": "Das aktuelle DayLink ist von Apple signiert und notariell beglaubigt, es öffnet sich also ohne Hürden. Wenn macOS deine Kopie trotzdem stoppt, ist es wahrscheinlich ein älterer Download aus der Zeit vor der Signierung. Lade DayLink erneut von der Kaufseite und öffne stattdessen die frische Kopie." } },
+    { "@type": "Question", "name": "macOS öffnet DayLink nicht. Was tue ich?", "acceptedAnswer": { "@type": "Answer", "text": "Das aktuelle DayLink ist von Apple signiert und notariell beglaubigt, es öffnet sich also ohne Hürden. Wenn macOS deine Kopie trotzdem stoppt, ist es wahrscheinlich ein älterer Download aus der Zeit vor der Signierung. Lade DayLink erneut von der Downloadseite und öffne stattdessen die frische Kopie." } },
     { "@type": "Question", "name": "Der Stream schlägt gleich am Anfang fehl. Was ist los?", "acceptedAnswer": { "@type": "Answer", "text": "Fast immer ist es die Berechtigung für Screen Recording. DayLink bittet beim ersten Öffnen darum. Wenn sie fehlt, öffne System Settings, dann Privacy and Security, dann Screen Recording, und schalte DayLink ein. DayLink startet sich einmal neu, damit die Freigabe greift. Verbinde dich dann erneut." } },
     { "@type": "Question", "name": "Das Bild wiederholt sich oder wirkt bei 100 fps ruckelig. Warum?", "acceptedAnswer": { "@type": "Answer", "text": "Dein Display läuft vielleicht mit 60 Hz, dann hat es oberhalb von 60 keine neuen Bilder für DayLink. Wähle die Rate, die dein Display liefern kann, oder nutze ein schnelleres Display. Schalte in deinem Simulator VSync aus und stelle sein Frame-Limit auf oder über die Rate, die du in DayLink wählst." } },
     { "@type": "Question", "name": "Die Goggles zeigen das DayLink Logo und sonst nichts. Was passiert da?", "acceptedAnswer": { "@type": "Answer", "text": "Das ist DayLink zwischen zwei Bildern. Wenn ein Stream startet, und wenn du wechselst, was du sendest, deckt das Logo den Übergang ab; dauert das Warten länger als eine Sekunde, erscheint die Wechselkarte. Bleibt sie stehen, schau ins App-Fenster: Es nennt das Problem, und das übliche ist, dass die App, die du gewählt hast, minimiert oder noch nicht offen ist. Hole das Fenster nach vorn, und das Bild folgt von selbst. Bleibt das Logo minutenlang ohne Meldung in der App, beende die Sitzung, ziehe das Kabel ab, stecke es wieder ein und tippe erneut auf Connect. Bleibt es trotzdem hängen, öffne das About-Fenster und nutze Disconnect & Reboot unter Troubleshooting, warte, bis die Goggles neu gestartet sind, und tippe dann wieder auf Connect." } },
@@ -96,7 +96,7 @@
       <a href="../../development/">Entwicklung</a>
       <a class="here" href="../">Hilfe</a>
       <a href="../../../blog/">Blog</a>
-      <a class="shopbtn" href="../../buy/">Kaufen</a>
+      <a class="shopbtn" href="../../buy/">Herunterladen</a>
     </nav>
     <button class="menu-btn" id="menuBtn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
   </div>
@@ -108,7 +108,7 @@
     <a href="../../development/">Entwicklung</a>
     <a href="../">Hilfe</a>
       <a href="../../../blog/">Blog</a>
-    <a class="mshop" href="../../buy/">DayLink kaufen</a>
+    <a class="mshop" href="../../buy/">DayLink herunterladen</a>
   </div>
 </header>
 <main>
@@ -140,7 +140,7 @@
     <span class="eyebrow plain">Installation</span>
     <h2>DayLink installieren</h2>
     <ol class="steps">
-      <li><p><b>Lade DayLink</b> von der <a href="../../buy/">Kaufseite</a> herunter und öffne die Datei, die gespeichert wird, DayLink-0.9-Mac.pkg.</p></li>
+      <li><p><b>Lade DayLink</b> von der <a href="../../buy/">Downloadseite</a> herunter und öffne die Datei, die gespeichert wird, DayLink-0.9-Mac.pkg.</p></li>
       <li><p><b>Folge dem Installationsprogramm.</b> Es legt DayLink in deinen Applications Ordner und hinterlässt eine DayLink Verknüpfung auf deinem Schreibtisch. Das Paket ist von Apple signiert und notariell beglaubigt, es läuft also sauber, ohne Warnung, durch die du dich klicken müsstest.</p></li>
       <li><p><b>Öffne DayLink</b> aus Applications oder über die Verknüpfung auf deinem Schreibtisch.</p></li>
       <li><p><b>Folge der kurzen Einrichtung, mit der DayLink startet.</b> Sie bittet macOS um Screen Recording, die eine Berechtigung, die sie braucht, um deinen Bildschirm aufzunehmen. Schalte den DayLink-Schalter in dem Settings-Bereich ein, zu dem sie dich führt. DayLink merkt es von selbst, startet sich einmal neu und landet auf Ready. Diese Freigabe ist eine einmalige Sache.</p></li>
@@ -239,7 +239,7 @@
       </div>
       <div class="t-item">
         <h3>macOS öffnet DayLink nicht</h3>
-        <p>Das aktuelle DayLink ist von Apple <b>signiert und notariell beglaubigt</b>, es öffnet sich also ohne Hürden. Wenn macOS deine Kopie trotzdem stoppt, ist es wahrscheinlich ein älterer Download aus der Zeit vor der Signierung. Lade DayLink erneut von der Kaufseite und öffne stattdessen die frische Kopie.</p>
+        <p>Das aktuelle DayLink ist von Apple <b>signiert und notariell beglaubigt</b>, es öffnet sich also ohne Hürden. Wenn macOS deine Kopie trotzdem stoppt, ist es wahrscheinlich ein älterer Download aus der Zeit vor der Signierung. Lade DayLink erneut von der Downloadseite und öffne stattdessen die frische Kopie.</p>
       </div>
       <div class="t-item">
         <h3>Der Stream schlägt gleich am Anfang fehl</h3>
