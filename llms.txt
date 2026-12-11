@@ -1,0 +1,41 @@
+# DayLink
+
+> DayLink is a Mac and Windows app by DayOneJourneys that sends your computer screen, or a single app window such as an FPV simulator, to DJI Goggles 3 over one USB data cable, so you can keep flying your simulator when the weather keeps you indoors.
+
+## What DayLink does
+
+- Streams a full screen or one app window to DJI Goggles 3 at 1080p and a steady 60 frames per second over a USB data cable. The stream travels over the cable only.
+- Works with the FPV simulator you already use. Uncrashed is the tested lead.
+- Powered by StreamCore, DayLink's streaming engine, which grew out of the open source dji-goggles3-pc-display project by suhocki.
+- Checks the goggles firmware when you connect. DayLink is tested with Goggles 3 firmware 01.00.1600.
+- Installs like a normal app. The Mac version is signed and notarized by Apple.
+- DayLink is an open source project: https://github.com/dayonejourneys/daylink
+
+## What you need
+
+- A Mac with Apple Silicon (M1 or newer) running macOS 14 or later, or a PC running Windows 10 or 11. Intel Macs are not supported.
+- DJI Goggles 3, tested on firmware 01.00.1600.
+- A USB data cable.
+- An FPV simulator installed, such as Uncrashed.
+
+## Download
+
+- Download page, with the Mac and Windows versions: https://getdaylink.com/buy/
+
+## Help and guides
+
+- Help hub: https://getdaylink.com/help/
+- Mac install and troubleshooting: https://getdaylink.com/help/mac/
+- Windows install and troubleshooting: https://getdaylink.com/help/windows/
+- Support: https://getdaylink.com/support/
+
+## More
+
+- Development and release notes: https://getdaylink.com/development/
+- Blog: https://getdaylink.com/blog/
+- Source code: https://github.com/dayonejourneys/daylink
+- DayOneJourneys on YouTube: https://www.youtube.com/@DayOneJourneys
+
+## Languages
+
+This site is also published in Spanish, French, German, Portuguese, and Italian, at https://getdaylink.com/es/, https://getdaylink.com/fr/, https://getdaylink.com/de/, https://getdaylink.com/pt/, and https://getdaylink.com/it/.
