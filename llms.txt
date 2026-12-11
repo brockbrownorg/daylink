@@ -36,6 +36,14 @@
 - Source code: https://github.com/dayonejourneys/daylink
 - DayOneJourneys on YouTube: https://www.youtube.com/@DayOneJourneys
 
+## More from DayOneJourneys and Brock Brown
+
+DayLink is one of Brock Brown's sites. The others:
+
+- DayOneJourneys, the channel home with his FPV films and stories: https://dayonejourneys.com/
+- BrockBrown.org, Brock's own site with his writing on knowledge management, faith, and flight: https://brockbrown.org/
+- His FPV site, with guides and films: https://fpv.brockbrown.org/
+
 ## Languages
 
 This site is also published in Spanish, French, German, Portuguese, and Italian, at https://getdaylink.com/es/, https://getdaylink.com/fr/, https://getdaylink.com/de/, https://getdaylink.com/pt/, and https://getdaylink.com/it/.
