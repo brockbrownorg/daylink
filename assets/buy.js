@@ -1,272 +1,186 @@
-// Code check: the page carries only SHA-256 hashes of the
-// codes, never the codes themselves.
-const CODE_HASHES = [
-  "fc26a87052c1a8fd6065459bfed895439c62159637c17bc9ea6ec6293913d647",
-  "0b17adc3c579d233e588670a83940b653fdfcab7576ae3bd9fe7c28c7964d78a"
-];
-// Mac only codes: these cover the Mac version only and do
-// not open the Windows download.
-const MAC_ONLY_HASHES = [
-  "6979ce2825cb3f440f987bbc487d62087c333abb99b56062c561ca557392d960"
-];
-// Windows only codes: these cover the Windows version only
-// and do not open the Mac download.
-const WIN_ONLY_HASHES = [
-  "5ca253234b5830128cf0b7f9fba7760d1e176d8f731a2b705ad28e7a9e0efa58"
-];
-// Page language strings: the buy page speaks the language of its
-// <html lang> attribute. English is the fallback.
+// Download page: no code since Dec 11, 2026 (Brock's call, the
+// page now works like the beta page). Pick a version, enter name
+// and email, and the Download button starts the Mac file. The
+// Windows version is in development: its card only says so.
+// Name and email are collected to the DayOne inbox with each
+// download; the social tag is optional.
+
+// Page language strings: the page speaks the language of its
+// <html lang> attribute. English is the fallback. The record
+// sent to the inbox stays in English either way.
 const STRINGS = {
  "en": {
-  "dlMac": "Download DayLink for Mac",
-  "dlWin": "Download DayLink for Windows",
+  "soon": "The Windows version is in development and will be released soon.",
+  "nameFirst": "Type your name first.",
+  "emailFirst": "Type your email first.",
+  "emailBad": "That email does not look right. Check it and try again.",
+  "socialPick": "Pick the social platform for that tag, or clear the tag.",
+  "started": "Your download is starting shortly.",
   "stepsMac": [
    "Open the file the download saves, DayLink-0.9-Mac.pkg, and step through the installer. It puts DayLink in your Applications folder and leaves a DayLink shortcut on your Desktop.",
    "Open DayLink from Applications, or from the Desktop shortcut. The package is signed and notarized, so it runs clean, with no warning to click through.",
    "The first time it opens, DayLink asks for Screen Recording. Flip the DayLink toggle in the Settings pane it takes you to, and DayLink restarts itself onto Ready. Then plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
-  ],
-  "stepsWin": [
-   "Run DayLink-0.9-Windows.exe. If Windows SmartScreen stops it, choose More info, then Run anyway.",
-   "The installer puts DayLink in your own user folder, so there is no admin password to enter. Leave Launch DayLink ticked on the last page.",
-   "Plug the Goggles 3 into the PC with a USB data cable, open Uncrashed, and tap Connect in DayLink."
-  ],
-  "macOnly": "That code covers the Mac version only.",
-  "winOnly": "That code covers the Windows version only.",
-  "appliedBelow": "Code applied. Your download and the steps are below.",
-  "typeFirst": "Type your code first.",
-  "appliedPick": "Code applied. Pick your version above and your download will appear here.",
-  "appliedMac": "Code applied — this one covers the Mac version. Your download and the steps are below.",
-  "appliedWin": "Code applied — this one covers the Windows version. Your download and the steps are below.",
-  "badCode": "That code does not look right. Check it and try again.",
-  "tagLocked": "NOT IN THIS CODE",
-  "tagReady": "READY TO FLY"
- },
- "it": {
-  "dlMac": "Scarica DayLink per Mac",
-  "dlWin": "Scarica DayLink per Windows",
-  "stepsMac": [
-   "Apri il file salvato dal download, DayLink-0.9-Mac.pkg, e segui l'installazione guidata. Installa DayLink nella cartella Applications e lascia un collegamento a DayLink sul Desktop.",
-   "Apri DayLink da Applications, oppure dal collegamento sul Desktop. Il pacchetto è firmato e autenticato, così si avvia pulito, senza avvisi da superare.",
-   "La prima volta che si apre, DayLink chiede Screen Recording. Attiva l'interruttore di DayLink nel pannello Settings a cui ti porta, e DayLink si riavvia da solo su Ready. Poi collega i Goggles 3 al Mac con un cavo dati USB, apri Uncrashed e tocca Connect."
-  ],
-  "stepsWin": [
-   "Esegui DayLink-0.9-Windows.exe. Se Windows SmartScreen lo ferma, scegli More info, poi Run anyway.",
-   "Il programma di installazione mette DayLink nella tua cartella utente, così non c'è nessuna password di amministratore da inserire. Lascia selezionato Launch DayLink nell'ultima pagina.",
-   "Collega i Goggles 3 al PC con un cavo dati USB, apri Uncrashed e tocca Connect in DayLink."
-  ],
-  "macOnly": "Quel codice copre solo la versione Mac.",
-  "winOnly": "Quel codice copre solo la versione Windows.",
-  "appliedBelow": "Codice applicato. Il tuo download e i passaggi sono qui sotto.",
-  "typeFirst": "Prima digita il tuo codice.",
-  "appliedPick": "Codice applicato. Scegli la tua versione qui sopra e il tuo download apparirà qui.",
-  "appliedMac": "Codice applicato — questo copre la versione Mac. Il tuo download e i passaggi sono qui sotto.",
-  "appliedWin": "Codice applicato — questo copre la versione Windows. Il tuo download e i passaggi sono qui sotto.",
-  "badCode": "Quel codice non sembra giusto. Controllalo e riprova.",
-  "tagLocked": "NON IN QUESTO CODICE",
-  "tagReady": "PRONTO A VOLARE"
+  ]
  },
  "es": {
-  "dlMac": "Descargar DayLink para Mac",
-  "dlWin": "Descargar DayLink para Windows",
+  "soon": "La versión de Windows está en desarrollo y saldrá pronto.",
+  "nameFirst": "Primero escribe tu nombre.",
+  "emailFirst": "Primero escribe tu correo.",
+  "emailBad": "Ese correo no se ve bien. Revísalo e inténtalo de nuevo.",
+  "socialPick": "Elige la plataforma social para ese usuario, o borra el usuario.",
+  "started": "Tu descarga empezará en breve.",
   "stepsMac": [
    "Abre el archivo que guarda la descarga, DayLink-0.9-Mac.pkg, y sigue el instalador. Pone DayLink en tu carpeta Applications y deja un acceso directo a DayLink en tu escritorio.",
    "Abre DayLink desde Applications, o desde el acceso directo del escritorio. El paquete está firmado y notarizado, así que se ejecuta sin problemas, sin avisos que haya que aceptar.",
    "La primera vez que se abre, DayLink pide Screen Recording. Activa el interruptor de DayLink en el panel de Settings al que te lleva, y DayLink se reinicia solo hasta Ready. Después conecta las Goggles 3 al Mac con un cable de datos USB, abre Uncrashed y toca Connect."
-  ],
-  "stepsWin": [
-   "Ejecuta DayLink-0.9-Windows.exe. Si Windows SmartScreen lo detiene, elige More info y después Run anyway.",
-   "El instalador pone DayLink en tu propia carpeta de usuario, así que no hay contraseña de administrador que introducir. Deja marcado Launch DayLink en la última página.",
-   "Conecta las Goggles 3 al PC con un cable de datos USB, abre Uncrashed y toca Connect en DayLink."
-  ],
-  "macOnly": "Ese código cubre solo la versión para Mac.",
-  "winOnly": "Ese código cubre solo la versión para Windows.",
-  "appliedBelow": "Código aplicado. Tu descarga y los pasos están abajo.",
-  "typeFirst": "Escribe primero tu código.",
-  "appliedPick": "Código aplicado. Elige tu versión arriba y tu descarga aparecerá aquí.",
-  "appliedMac": "Código aplicado — este cubre la versión para Mac. Tu descarga y los pasos están abajo.",
-  "appliedWin": "Código aplicado — este cubre la versión para Windows. Tu descarga y los pasos están abajo.",
-  "badCode": "Ese código no parece correcto. Compruébalo e inténtalo de nuevo.",
-  "tagLocked": "NO INCLUIDO EN ESTE CÓDIGO",
-  "tagReady": "LISTO PARA VOLAR"
- },
- "de": {
-  "dlMac": "DayLink für Mac herunterladen",
-  "dlWin": "DayLink für Windows herunterladen",
-  "stepsMac": [
-   "Öffne die Datei, die der Download speichert, DayLink-0.9-Mac.pkg, und folge dem Installationsprogramm. Es legt DayLink in deinen Applications Ordner und hinterlässt eine DayLink Verknüpfung auf deinem Schreibtisch.",
-   "Öffne DayLink aus Applications oder über die Verknüpfung auf dem Schreibtisch. Das Paket ist signiert und notarisiert, sodass es sauber läuft, ohne Warnung zum Wegklicken.",
-   "Beim ersten Öffnen bittet DayLink um Screen Recording. Aktiviere den DayLink Schalter in der Settings Ansicht, zu der es dich bringt, und DayLink startet von selbst neu auf Ready. Steck dann die Goggles 3 mit einem USB-Datenkabel in den Mac, öffne Uncrashed und tippe auf Connect."
-  ],
-  "stepsWin": [
-   "Führe DayLink-0.9-Windows.exe aus. Wenn Windows SmartScreen es stoppt, wähle More info, dann Run anyway.",
-   "Das Installationsprogramm legt DayLink in deinen eigenen Benutzerordner, sodass kein Admin-Passwort einzugeben ist. Lass Launch DayLink auf der letzten Seite angehakt.",
-   "Steck die Goggles 3 mit einem USB-Datenkabel in den PC, öffne Uncrashed und tippe in DayLink auf Connect."
-  ],
-  "macOnly": "Dieser Code deckt nur die Mac-Version ab.",
-  "winOnly": "Dieser Code deckt nur die Windows-Version ab.",
-  "appliedBelow": "Code angewendet. Dein Download und die Schritte sind unten.",
-  "typeFirst": "Gib zuerst deinen Code ein.",
-  "appliedPick": "Code angewendet. Wähle oben deine Version, und dein Download erscheint hier.",
-  "appliedMac": "Code angewendet — dieser deckt die Mac-Version ab. Dein Download und die Schritte sind unten.",
-  "appliedWin": "Code angewendet — dieser deckt die Windows-Version ab. Dein Download und die Schritte sind unten.",
-  "badCode": "Dieser Code sieht nicht richtig aus. Prüfe ihn und versuch es noch einmal.",
-  "tagLocked": "NICHT IN DIESEM CODE",
-  "tagReady": "BEREIT ZUM FLIEGEN"
- },
- "pt": {
-  "dlMac": "Baixar o DayLink para Mac",
-  "dlWin": "Baixar o DayLink para Windows",
-  "stepsMac": [
-   "Abra o arquivo que o download salva, DayLink-0.9-Mac.pkg, e siga o instalador. Ele coloca o DayLink na sua pasta Applications e deixa um atalho do DayLink na sua área de trabalho.",
-   "Abra o DayLink de Applications, ou pelo atalho na área de trabalho. O pacote é assinado e notarizado, então ele roda sem problemas, sem nenhum aviso para clicar.",
-   "Na primeira vez que abre, o DayLink pede o Screen Recording. Ative a chave do DayLink no painel de Settings para onde ele leva você, e o DayLink se reinicia sozinho já no estado Ready. Depois conecte os Goggles 3 ao Mac com um cabo de dados USB, abra o Uncrashed e toque em Connect."
-  ],
-  "stepsWin": [
-   "Execute o DayLink-0.9-Windows.exe. Se o Windows SmartScreen o interromper, escolha More info e depois Run anyway.",
-   "O instalador coloca o DayLink na sua própria pasta de usuário, então não há senha de administrador para digitar. Deixe a opção Launch DayLink marcada na última página.",
-   "Conecte os Goggles 3 ao PC com um cabo de dados USB, abra o Uncrashed e toque em Connect no DayLink."
-  ],
-  "macOnly": "Esse código cobre apenas a versão para Mac.",
-  "winOnly": "Esse código cobre apenas a versão para Windows.",
-  "appliedBelow": "Código aplicado. O seu download e os passos estão abaixo.",
-  "typeFirst": "Digite o seu código primeiro.",
-  "appliedPick": "Código aplicado. Escolha a sua versão acima e o seu download vai aparecer aqui.",
-  "appliedMac": "Código aplicado — este cobre a versão para Mac. O seu download e os passos estão abaixo.",
-  "appliedWin": "Código aplicado — este cobre a versão para Windows. O seu download e os passos estão abaixo.",
-  "badCode": "Esse código não parece certo. Confira e tente de novo.",
-  "tagLocked": "NÃO ESTÁ NESTE CÓDIGO",
-  "tagReady": "PRONTO PARA VOAR"
+  ]
  },
  "fr": {
-  "dlMac": "Télécharger DayLink pour Mac",
-  "dlWin": "Télécharger DayLink pour Windows",
+  "soon": "La version Windows est en développement et sortira bientôt.",
+  "nameFirst": "Entrez d'abord votre nom.",
+  "emailFirst": "Entrez d'abord votre e-mail.",
+  "emailBad": "Cet e-mail ne semble pas correct. Vérifiez-le et réessayez.",
+  "socialPick": "Choisissez la plateforme sociale pour ce pseudo, ou effacez le pseudo.",
+  "started": "Votre téléchargement commence dans un instant.",
   "stepsMac": [
    "Ouvrez le fichier que le téléchargement enregistre, DayLink-0.9-Mac.pkg, et suivez l'installateur. Il place DayLink dans votre dossier Applications et laisse un raccourci DayLink sur votre bureau.",
    "Ouvrez DayLink depuis Applications, ou depuis le raccourci sur le bureau. Le paquet est signé et notarié, donc il s'exécute proprement, sans avertissement à franchir.",
    "La première fois qu'il s'ouvre, DayLink demande Screen Recording. Basculez l'interrupteur DayLink dans le panneau Settings auquel il vous emmène, et DayLink redémarre tout seul et arrive sur Ready. Branchez ensuite les Goggles 3 au Mac avec un câble de données USB, ouvrez Uncrashed, et appuyez sur Connect."
-  ],
-  "stepsWin": [
-   "Lancez DayLink-0.9-Windows.exe. Si Windows SmartScreen l'arrête, choisissez More info, puis Run anyway.",
-   "L'installateur place DayLink dans votre propre dossier utilisateur, donc aucun mot de passe administrateur à saisir. Laissez Launch DayLink coché sur la dernière page.",
-   "Branchez les Goggles 3 au PC avec un câble de données USB, ouvrez Uncrashed, et appuyez sur Connect dans DayLink."
-  ],
-  "macOnly": "Ce code ne couvre que la version Mac.",
-  "winOnly": "Ce code ne couvre que la version Windows.",
-  "appliedBelow": "Code appliqué. Votre téléchargement et les étapes sont ci-dessous.",
-  "typeFirst": "Saisissez d'abord votre code.",
-  "appliedPick": "Code appliqué. Choisissez votre version ci-dessus et votre téléchargement apparaîtra ici.",
-  "appliedMac": "Code appliqué — celui-ci couvre la version Mac. Votre téléchargement et les étapes sont ci-dessous.",
-  "appliedWin": "Code appliqué — celui-ci couvre la version Windows. Votre téléchargement et les étapes sont ci-dessous.",
-  "badCode": "Ce code ne semble pas correct. Vérifiez-le et réessayez.",
-  "tagLocked": "NON INCLUS DANS CE CODE",
-  "tagReady": "PRÊT À VOLER"
+  ]
+ },
+ "de": {
+  "soon": "Die Windows Version ist in Entwicklung und erscheint bald.",
+  "nameFirst": "Gib zuerst deinen Namen ein.",
+  "emailFirst": "Gib zuerst deine E-Mail ein.",
+  "emailBad": "Diese E-Mail sieht nicht richtig aus. Prüfe sie und versuch es noch einmal.",
+  "socialPick": "Wähle die Social Plattform für diesen Tag, oder lösche den Tag.",
+  "started": "Dein Download startet gleich.",
+  "stepsMac": [
+   "Öffne die Datei, die der Download speichert, DayLink-0.9-Mac.pkg, und folge dem Installationsprogramm. Es legt DayLink in deinen Applications Ordner und hinterlässt eine DayLink Verknüpfung auf deinem Schreibtisch.",
+   "Öffne DayLink aus Applications oder über die Verknüpfung auf dem Schreibtisch. Das Paket ist signiert und notarisiert, sodass es sauber läuft, ohne Warnung zum Wegklicken.",
+   "Beim ersten Öffnen bittet DayLink um Screen Recording. Aktiviere den DayLink Schalter in der Settings Ansicht, zu der es dich bringt, und DayLink startet von selbst neu auf Ready. Steck dann die Goggles 3 mit einem USB-Datenkabel in den Mac, öffne Uncrashed und tippe auf Connect."
+  ]
+ },
+ "pt": {
+  "soon": "A versão para Windows está em desenvolvimento e será lançada em breve.",
+  "nameFirst": "Digite primeiro o seu nome.",
+  "emailFirst": "Digite primeiro o seu e-mail.",
+  "emailBad": "Esse e-mail não parece certo. Confira e tente de novo.",
+  "socialPick": "Escolha a plataforma social desse usuário, ou apague o usuário.",
+  "started": "Seu download começará em breve.",
+  "stepsMac": [
+   "Abra o arquivo que o download salva, DayLink-0.9-Mac.pkg, e siga o instalador. Ele coloca o DayLink na sua pasta Applications e deixa um atalho do DayLink na sua área de trabalho.",
+   "Abra o DayLink de Applications, ou pelo atalho na área de trabalho. O pacote é assinado e notarizado, então ele roda sem problemas, sem nenhum aviso para clicar.",
+   "Na primeira vez que abre, o DayLink pede o Screen Recording. Ative a chave do DayLink no painel de Settings para onde ele leva você, e o DayLink se reinicia sozinho já no estado Ready. Depois conecte os Goggles 3 ao Mac com um cabo de dados USB, abra o Uncrashed e toque em Connect."
+  ]
+ },
+ "it": {
+  "soon": "La versione Windows è in sviluppo e uscirà presto.",
+  "nameFirst": "Prima inserisci il tuo nome.",
+  "emailFirst": "Prima inserisci la tua email.",
+  "emailBad": "Quella email non sembra giusta. Controllala e riprova.",
+  "socialPick": "Scegli la piattaforma social per quel tag, oppure cancella il tag.",
+  "started": "Il tuo download partirà a breve.",
+  "stepsMac": [
+   "Apri il file salvato dal download, DayLink-0.9-Mac.pkg, e segui l'installazione guidata. Installa DayLink nella cartella Applications e lascia un collegamento a DayLink sul Desktop.",
+   "Apri DayLink da Applications, oppure dal collegamento sul Desktop. Il pacchetto è firmato e autenticato, così si avvia pulito, senza avvisi da superare.",
+   "La prima volta che si apre, DayLink chiede Screen Recording. Attiva l'interruttore di DayLink nel pannello Settings a cui ti porta, e DayLink si riavvia da solo su Ready. Poi collega i Goggles 3 al Mac con un cavo dati USB, apri Uncrashed e tocca Connect."
+  ]
  }
 };
 const S = STRINGS[document.documentElement.lang] || STRINGS.en;
-// Both versions are downloadable. Picking a card chooses which
-// installer the download button points at. Both files are the
-// 0.9 Preview release, hosted as GitHub Release assets (the repo
-// itself cannot hold files this size).
-const FILES = {
-  mac: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Mac.pkg",     label: S.dlMac },
-  win: { file: "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Windows.exe", label: S.dlWin }
-};
-const STEPS = { mac: S.stepsMac, win: S.stepsWin };
-let version = null, codeOk = false, codeScope = null;
+const MAC_FILE = "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Mac.pkg";
 
 const $ = id => document.getElementById(id);
-function refresh(){
-  const panel = $("result");
-  if (version && codeOk){
-    const btn = $("downloadBtn");
-    btn.textContent = FILES[version].label;
-    btn.setAttribute("href", FILES[version].file);
-    $("stepsList").innerHTML = STEPS[version].map(s => "<li>" + s + "</li>").join("");
-    panel.style.display = "block";
-  } else {
-    panel.style.display = "none";
-  }
-}
+let version = null;
 function pick(v){
-  if (v === "win" && codeScope === "mac"){
-    const msg = $("msg");
-    msg.className = "msg err";
-    msg.textContent = S.macOnly;
-    return;
-  }
-  if (v === "mac" && codeScope === "win"){
-    const msg = $("msg");
-    msg.className = "msg err";
-    msg.textContent = S.winOnly;
-    return;
-  }
   version = v;
+  if (window.gtag) gtag("event", "platform_select", { platform: v === "win" ? "windows" : "mac" });
   $("card-mac").classList.toggle("sel", v === "mac");
   $("card-win").classList.toggle("sel", v === "win");
-  if (codeOk){
-    const msg = $("msg");
-    msg.className = "msg ok";
-    msg.textContent = S.appliedBelow;
-  }
-  refresh();
 }
 $("card-mac").addEventListener("click", () => pick("mac"));
-$("card-win").addEventListener("click", () => pick("win"));
-
-async function sha256(text){
-  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
-  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
-}
-function setWinLocked(locked){
-  const card = $("card-win");
-  card.classList.toggle("locked", locked);
-  card.querySelector(".tag").textContent = locked ? S.tagLocked : S.tagReady;
-}
-function setMacLocked(locked){
-  const card = $("card-mac");
-  card.classList.toggle("locked", locked);
-  card.querySelector(".tag").textContent = locked ? S.tagLocked : S.tagReady;
-}
-async function apply(){
-  const val = $("code").value.trim().toLowerCase();
+$("card-win").addEventListener("click", () => {
+  // Windows is in development: the card never selects, it just says so.
   const msg = $("msg");
-  if (!val){ msg.className = "msg err"; msg.textContent = S.typeFirst; return; }
-  const hash = await sha256(val);
-  if (CODE_HASHES.includes(hash)){
-    codeOk = true; codeScope = "full"; setWinLocked(false); setMacLocked(false);
-    msg.className = "msg ok";
-    msg.textContent = version
-      ? S.appliedBelow
-      : S.appliedPick;
-  } else if (MAC_ONLY_HASHES.includes(hash)){
-    codeOk = true; codeScope = "mac"; setWinLocked(true); setMacLocked(false);
-    msg.className = "msg ok";
-    if (version !== "mac") pick("mac");
-    msg.textContent = S.appliedMac;
-  } else if (WIN_ONLY_HASHES.includes(hash)){
-    codeOk = true; codeScope = "win"; setWinLocked(false); setMacLocked(true);
-    msg.className = "msg ok";
-    if (version !== "win") pick("win");
-    msg.textContent = S.appliedWin;
-  } else {
-    codeOk = false; codeScope = null; setWinLocked(false); setMacLocked(false);
-    msg.className = "msg err";
-    msg.textContent = S.badCode;
-  }
-  refresh();
-}
-$("applyBtn").addEventListener("click", apply);
-$("code").addEventListener("keydown", e => { if (e.key === "Enter") apply(); });
+  msg.className = "msg err"; msg.textContent = S.soon;
+});
+// Mac starts out selected: it is the version this page downloads.
+version = "mac";
+$("card-mac").classList.add("sel");
 
-// Download tracking: every download tap reports to Google
-// Analytics with the platform and which kind of code opened
-// it. The code itself is never sent, only its kind.
-$("downloadBtn").addEventListener("click", () => {
-  if (window.gtag && version){
+function socialValues(){
+  const platformEl = $("tsocialPlatform");
+  const handleEl = $("tsocialHandle");
+  const platform = platformEl ? platformEl.value.trim() : "";
+  let handle = handleEl ? handleEl.value.trim() : "";
+  handle = handle.replace(/^@+/, "").replace(/\s+/g, "");
+  return { platform: platform, handle: handle, tag: handle ? "@" + handle : "" };
+}
+// Collect the name and email to the DayOne inbox. Sent
+// alongside the download, never awaited: a slow or failed
+// send must not delay the download itself.
+async function collect(){
+  const name = $("tname").value.trim();
+  const email = $("temail").value.trim();
+  const social = socialValues();
+  try { localStorage.setItem("daylink-download", JSON.stringify({ name, email, social_platform: social.platform, social_handle: social.tag })); } catch (e) {}
+  try {
+    await fetch("https://formsubmit.co/ajax/2a2a5c6183541303911af1c1d3eb4195", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        social_platform: social.platform,
+        social_handle: social.tag,
+        platform: "Mac",
+        access: "No code (open download)",
+        _subject: "DayLink Download: " + name + " (Mac)",
+        _template: "table"
+      })
+    });
+  } catch (e) {}
+}
+function startDownload(){
+  const a = document.createElement("a");
+  a.href = MAC_FILE;
+  a.setAttribute("download", "");
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  if (window.gtag){
     gtag("event", "download", {
-      platform: version,
-      access: codeScope === "mac" ? "code_mac_only" : codeScope === "win" ? "code_win_only" : "code_full",
-      file_name: FILES[version].file.split("/").pop()
+      platform: "mac",
+      access: "open_no_code",
+      file_name: MAC_FILE.split("/").pop()
     });
   }
-});
+  $("stepsList").innerHTML = S.stepsMac.map(s => "<li>" + s + "</li>").join("");
+  $("result").style.display = "block";
+}
+function download(){
+  const msg = $("msg");
+  const tname = $("tname").value.trim();
+  const temail = $("temail").value.trim();
+  if (!tname){ msg.className = "msg err"; msg.textContent = S.nameFirst; return; }
+  if (!temail){ msg.className = "msg err"; msg.textContent = S.emailFirst; return; }
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(temail)){ msg.className = "msg err"; msg.textContent = S.emailBad; return; }
+  const socialCheck = socialValues();
+  if (socialCheck.handle && !socialCheck.platform){ msg.className = "msg err"; msg.textContent = S.socialPick; return; }
+  // No code gate: a valid name and email is all it takes.
+  msg.className = "msg ok";
+  msg.textContent = S.started;
+  collect();
+  startDownload();
+}
+$("downloadBtn").addEventListener("click", download);
+// Prefill a returning visitor's details.
+try {
+  const saved = JSON.parse(localStorage.getItem("daylink-download") || "null");
+  if (saved){
+    $("tname").value = saved.name || ""; $("temail").value = saved.email || "";
+    if (saved.social_platform && $("tsocialPlatform")) $("tsocialPlatform").value = saved.social_platform;
+    if (saved.social_handle && $("tsocialHandle")) $("tsocialHandle").value = String(saved.social_handle).replace(/^@+/, "");
+  }
+} catch (e) {}

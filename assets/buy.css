@@ -29,8 +29,6 @@
   .card.sel{border-color:var(--blue);box-shadow:0 0 0 3px rgba(44,95,163,.18)}
   .card.soon{border-style:dashed;cursor:default;opacity:.72}
   .card.soon:hover{border-color:var(--line)}
-  .card.locked{border-style:dashed;opacity:.72}
-  .card.locked:hover{border-color:var(--line)}
   .card h3{margin:0 0 4px;font-size:19px;color:var(--navy)}
   .card p{margin:0;color:var(--muted);font-size:14px}
   .tag{display:inline-block;margin-top:10px;font-size:11px;font-weight:700;
@@ -42,12 +40,6 @@
   .was{color:var(--muted);text-decoration:line-through}
   .now{font-size:26px;font-weight:700;color:var(--navy)}
   .now.free{color:var(--good)}
-  .coderow{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-  .coderow input{flex:1;min-width:200px;font:inherit;padding:11px 13px;
-                 border:1px solid var(--line);border-radius:10px;background:#fff}
-  button.apply{font:inherit;font-weight:600;padding:11px 18px;border-radius:10px;
-               border:1px solid var(--blue);background:#fff;color:var(--blue);cursor:pointer}
-  button.apply:hover{background:#eef3fa}
   .msg{min-height:22px;margin-top:10px;font-size:14px}
   .msg.ok{color:var(--good)} .msg.err{color:var(--bad)}
   .result{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:18px}
@@ -62,6 +54,21 @@
   .steps li{margin-bottom:8px}
   .steps .readme-note{color:var(--muted);font-size:14px;margin-top:12px}
   .fineprint{color:var(--muted);font-size:13px;margin-top:16px}
+  .tag.soon{background:#FBF0DC;color:var(--navy)}
+  .started{margin:0;font-weight:600;color:var(--good)}
+  .idrow{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .idrow input{flex:1;min-width:200px;font:inherit;padding:11px 13px;
+               border:1px solid var(--line);border-radius:10px;background:#fff}
+  .socialrow{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  .socialrow select{flex:1;min-width:200px;font:inherit;padding:11px 13px;
+               border:1px solid var(--line);border-radius:10px;background:#fff;color:inherit}
+  .handlebox{flex:1;min-width:200px;display:flex;align-items:stretch;
+               border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
+  .handlebox .atprefix{display:flex;align-items:center;padding:0 12px;
+               background:#F1F1EC;color:var(--muted);font-weight:700;
+               border-right:1px solid var(--line);user-select:none;-webkit-user-select:none}
+  .handlebox input{flex:1;min-width:0;font:inherit;padding:11px 13px;
+               border:0;background:#fff;outline:none}
   .fineprint a{color:var(--blue)}
   footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
 .pricenote{color:var(--muted)}
