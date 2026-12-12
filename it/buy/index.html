@@ -76,7 +76,6 @@
   <h1>Il tempo mette a terra il volo. Non deve mettere a terra te.</h1>
   <p class="lede">DayLink invia il tuo schermo, o solo il tuo simulatore, ai tuoi DJI
      Goggles 3 con un solo cavo USB. Scegli la tua versione qui sotto.</p>
-  <p class="sub">Hai un codice da parte nostra? Apre il tuo download.</p>
 
   <p class="langnote">Questa pagina è tradotta per aiutare più piloti a leggerla. DayLink stesso, comprese le parole sui suoi pulsanti e nei suoi menu, è in inglese per ora.</p>
   <h2>1 · Scegli la tua versione</h2>
@@ -84,32 +83,53 @@
     <button class="card" id="card-mac" type="button">
       <h3>DayLink per Mac</h3>
       <p>Apple Silicon (M1 o successivo) · macOS 14 o successivo · DJI Goggles 3</p>
-      <span class="tag">PRONTO A VOLARE</span>
+      <span class="tag">VERSIONE IN ANTEPRIMA</span>
     </button>
-    <button class="card" id="card-win" type="button">
+    <button class="card soon" id="card-win" type="button">
       <h3>DayLink per Windows</h3>
       <p>Windows 10 o 11 · DJI Goggles 3</p>
-      <span class="tag">PRONTO A VOLARE</span>
+      <span class="tag soon">IN SVILUPPO</span>
     </button>
   </div>
 
-  <h2>2 · Il tuo codice</h2>
+  <h2>2 · Inserisci il tuo nome e la tua email</h2>
   <div class="panel">
-    <div class="coderow">
-      <input id="code" type="text" placeholder="Codice" autocomplete="off"
-             autocapitalize="none" spellcheck="false">
-      <button class="apply" id="applyBtn" type="button">Applica codice</button>
+    <div class="idrow">
+      <input id="tname" type="text" placeholder="Il tuo nome (Obbligatorio)" autocomplete="name"
+             spellcheck="false" required aria-required="true">
+      <input id="temail" type="email" placeholder="La tua email (Obbligatorio)" autocomplete="email"
+             autocapitalize="none" spellcheck="false" required aria-required="true">
     </div>
+    <div class="socialrow">
+      <select id="tsocialPlatform" aria-label="Piattaforma social (facoltativo)">
+        <option value="">Piattaforma social (Facoltativo)</option>
+        <option value="Instagram">Instagram</option>
+        <option value="Facebook">Facebook</option>
+        <option value="TikTok">TikTok</option>
+        <option value="YouTube">YouTube</option>
+        <option value="Threads">Threads</option>
+        <option value="X">X</option>
+        <option value="Discord">Discord</option>
+        <option value="Reddit">Reddit</option>
+      </select>
+      <div class="handlebox">
+        <span class="atprefix" aria-hidden="true">@</span>
+        <input id="tsocialHandle" type="text" placeholder="Il tuo tag (Facoltativo)"
+               autocomplete="off" autocapitalize="none" spellcheck="false"
+               aria-label="Tag social (facoltativo)">
+      </div>
+    </div>
+    <button class="download" id="downloadBtn" type="button">Scarica</button>
     <div class="msg" id="msg"></div>
     <div class="result" id="result">
-      <a class="download" id="downloadBtn" href="#" download>Scarica</a>
+      <p class="started">Il tuo download è iniziato. I passaggi per l'installazione sono subito sotto.</p>
       <div class="steps">
         <h3>Poi, in passaggi semplici</h3>
         <ol id="stepsList"></ol>
         <p class="readme-note">Il README dentro la cartella copre il resto, incluso come disinstallare.</p>
       </div>
     </div>
-    <p class="fineprint">DayLink è testato con il firmware 01.00.1600 dei Goggles 3. I Mac con Intel non sono supportati.</p>
+    <p class="fineprint">Il download per Mac è la versione in anteprima 0.9. La versione Windows è in sviluppo e uscirà presto. DayLink è testato con il firmware 01.00.1600 dei Goggles 3. I Mac con Intel non sono supportati.</p>
   </div>
 
   <h2>Perché DayLink</h2>
