@@ -62,7 +62,7 @@
       "name": "DayLink non è riuscito a finire la configurazione dei goggles. Cosa faccio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La prima volta che colleghi un paio di goggles, DayLink li configura da solo; vedrai Setting up DayLink on the goggles… mentre lavora. Se finisce su DayLink could not finish setting up the goggles. Tap Connect to try again. (DayLink non è riuscito a finire la configurazione dei goggles; tocca Connect per riprovare), tocca Connect e lascialo riprovare. Se DayLink dice che il lato goggles non vuole avviarsi, segui la sua riga: Power the goggles off and back on, then tap Connect to try again. (spegni i goggles, riaccendili e poi tocca Connect per riprovare)."
+        "text": "La prima volta che colleghi un paio di goggles, DayLink li configura da solo, e una scheda di configurazione nell'app mostra i passaggi mentre si eseguono. Se finisce su DayLink could not finish setting up the goggles. Tap Connect to try again. (DayLink non è riuscito a finire la configurazione dei goggles; tocca Connect per riprovare), tocca Connect e lascialo riprovare. Se DayLink dice che il lato goggles non vuole avviarsi, segui la sua riga: Power the goggles off and back on, then tap Connect to try again. (spegni i goggles, riaccendili e poi tocca Connect per riprovare)."
       }
     },
     {
@@ -70,7 +70,7 @@
       "name": "Lo streaming si interrompe subito all'inizio. Cosa c'è che non va?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dai a Windows un momento la prima volta che i goggles vengono collegati, e consenti tutto ciò che chiede sul dispositivo. Poi apri la finestra About e usa Disconnect & Reboot sotto Troubleshooting, aspetta che i goggles si riavviino, poi tocca di nuovo Connect."
+        "text": "Dai a Windows un momento la prima volta che i goggles vengono collegati, e consenti tutto ciò che chiede sul dispositivo. Poi ferma la sessione, spegni i goggles e riaccendili, ricollega il cavo e tocca di nuovo Connect."
       }
     },
     {
@@ -78,7 +78,7 @@
       "name": "L'immagine si ripete o sembra a scatti a 100 fps. Perché?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "È la schermata iniziale di DayLink, e resta per circa cinque secondi mentre lo streaming si avvia, poi l'immagine passa al tuo schermo. Se il logo resta ben oltre, ferma la sessione, scollega il cavo, ricollegalo e tocca di nuovo Connect. Se resta ancora bloccato, apri la finestra About e usa Disconnect & Reboot sotto Troubleshooting, aspetta che i goggles si riavviino, poi tocca di nuovo Connect."
+        "text": "Il tuo schermo può aggiornarsi a 60 Hz, quindi non ha fotogrammi nuovi da dare a DayLink sopra i 60. Scegli la frequenza che il tuo schermo può fornire, oppure usa uno schermo più veloce. Nel tuo simulatore, disattiva VSync e imposta il suo limite dei fotogrammi pari o superiore alla frequenza che scegli in DayLink."
       }
     },
     {
@@ -86,7 +86,7 @@
       "name": "I goggles mostrano il logo DayLink e nient'altro. Cosa sta succedendo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "È la schermata iniziale di DayLink, e resta per circa cinque secondi mentre lo streaming si avvia, poi l'immagine passa al tuo schermo. Se il logo resta ben oltre, ferma la sessione, scollega il cavo, ricollegalo e tocca di nuovo Connect. Se resta ancora bloccato, apri la finestra About e usa Disconnect & Reboot sotto Troubleshooting, aspetta che i goggles si riavviino, poi tocca di nuovo Connect."
+        "text": "È la schermata iniziale di DayLink. Si mostra mentre lo streaming si avvia, poi l'immagine passa al tuo schermo. Se il logo resta ben oltre qualche secondo, ferma la sessione, scollega il cavo, ricollegalo e tocca di nuovo Connect. Se resta ancora bloccato, spegni i goggles e riaccendili, aspetta che si riavviino, poi tocca di nuovo Connect."
       }
     },
     {
@@ -94,7 +94,7 @@
       "name": "I miei goggles hanno un firmware diverso. Cosa succede?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "DayLink è testato con il firmware 01.00.1600 dei Goggles 3. Con un'altra versione proverà comunque, e l'app ti dirà chiaramente che la combinazione non è testata. DayLink legge il firmware quando ti connetti e lo mostra nell'app. Nei goggles, la versione si trova sotto Settings, poi About."
+        "text": "DayLink funziona con il firmware 01.00.1600 dei Goggles 3 e controlla la versione quando ti connetti. Con qualsiasi altra versione non si connetterà, e ti dirà la versione che ha trovato. Nei goggles, la versione si trova sotto Settings, poi About."
       }
     }
   ]
@@ -204,8 +204,8 @@
     <ol class="steps">
       <li><p><b>Scarica DayLink per Windows</b> dalla <a href="../../buy/">pagina di download</a> e apri il file di installazione.</p></li>
       <li><p><b>Il tuo browser può mettere in pausa il download.</b> Poiché DayLink non è ancora firmato, Edge o Chrome possono dire che il file non viene scaricato comunemente. Scegli Keep (in Chrome, Keep anyway nell'elenco dei download). È l'avviso che riceve ogni piccola app senza firma.</p></li>
+      <li><p><b>Supera l'unico messaggio di SmartScreen.</b> Quando il file di installazione si apre, Windows può dire di aver protetto il tuo PC da un'app non riconosciuta. Scegli More info, poi Run anyway. Quel messaggio appare perché DayLink per Windows non è ancora firmato. Una versione firmata è in arrivo, e quando arriverà questo passaggio sparirà.</p></li>
       <li><p><b>Segui la procedura guidata di installazione.</b> Installa DayLink solo per il tuo account utente, quindi non c'è nessuna password di amministratore da inserire, e tutto ciò che serve a DayLink è dentro l'installazione. L'ultima pagina può aprire DayLink per te.</p></li>
-      <li><p><b>Supera l'unico messaggio di SmartScreen.</b> La prima volta che DayLink si avvia, Windows può dire di aver protetto il tuo PC da un'app non riconosciuta. Scegli More info, poi Run anyway. Quel messaggio appare perché DayLink per Windows non è ancora firmato. Una versione firmata è in arrivo, e quando arriverà questo passaggio sparirà.</p></li>
     </ol>
   </div>
 </section>
@@ -220,7 +220,7 @@
       <figcaption>La finestra di DayLink prima di connetterti. La riga di verifica sta sotto lo stato, con cosa inviare sotto di essa.</figcaption>
     </figure>
     <ol class="steps">
-      <li><p><b>Tutto è già incluso.</b> Quando la riga dice Ready, gli strumenti di streaming sono installati e StreamCore è integrato nell'app stessa. Non c'è nient'altro da scaricare, e Recheck lo verifica di nuovo. Se segnala mai qualcosa di mancante, la soluzione è reinstallare DayLink.</p></li>
+      <li><p><b>Tutto è già incluso.</b> Quando la riga dice Ready, gli strumenti di streaming sono installati e StreamCore è integrato nell'app stessa. Non c'è nient'altro da scaricare. Se segnala mai qualcosa di mancante, la soluzione è reinstallare DayLink.</p></li>
       <li><p><b>Nessun permesso per lo schermo da concedere.</b> Windows non controlla la cattura dello schermo come fa un Mac, quindi il passaggio Screen Recording della pagina Mac qui non si applica.</p></li>
       <li><p><b>Dai un momento al primo collegamento.</b> La prima volta che i goggles vengono collegati a un PC, Windows può impiegare qualche secondo con il nuovo dispositivo USB, e può fare domande al riguardo. Lascialo finire, e consenti tutto ciò che chiede, prima di toccare Connect.</p></li>
       <li><p><b>Nota la frequenza dei fotogrammi.</b> Il selettore parte da 60 fps, la frequenza adatta alla maggior parte dei PC. Altro sulle frequenze qui sotto.</p></li>
@@ -235,9 +235,9 @@
     <ol class="steps">
       <li><p><b>Collega un cavo USB dati</b> tra i goggles e il tuo PC.</p></li>
       <li><p><b>Accendi i goggles e indossali.</b> Vanno in standby quando non li hai in testa, quindi tienili indossati mentre ti connetti e caricali prima.</p></li>
-      <li><p><b>Scegli cosa inviare.</b> Full Screen rispecchia l'intero schermo. App Window invia una sola app, come un simulatore. Il menu a tendina sotto le due scelte resta su Choose window ed elenca solo le finestre che hai davvero aperte; si aggiorna ogni volta che lo apri. Connect resta disattivato finché non scegli una finestra vera: DayLink ti chiede di scegliere una finestra da inviare e poi toccare Connect. Se il tuo simulatore non è ancora aperto, aprilo prima e poi sceglilo. E una volta connesso, fai clic dentro il simulatore: un simulatore disegna la sua immagine solo mentre ha la tua attenzione, quindi dagli il clic e i goggles si riempiono.</p></li>
-      <li><p><b>Scegli una frequenza dei fotogrammi.</b> Il selettore parte da 60 fps. Su uno schermo veloce, 100 fps è l'impostazione collaudata. 120 fps è sperimentale. Per l'immagine più fluida, disattiva VSync nel tuo simulatore e imposta il suo limite dei fotogrammi pari o superiore alla frequenza che scegli qui.</p></li>
-      <li><p><b>Tocca Connect.</b> DayLink esegue i suoi controlli. La prima volta, configura anche i goggles da solo: vedrai Setting up DayLink on the goggles mentre lo fa, circa un minuto. Poi i goggles mostrano il logo DayLink per circa cinque secondi mentre lo streaming si prepara. Poi l'immagine passa al tuo schermo, in diretta. Dagli quei cinque secondi. Un logo fermo è la configurazione al lavoro, non un blocco.</p></li>
+      <li><p><b>Scegli cosa inviare.</b> Full Screen rispecchia l'intero schermo. App Window invia una sola app, come un simulatore: tocca Choose window sotto di essa, poi tocca la tua app nell'elenco. L'elenco mostra le finestre che hai davvero aperte e si aggiorna ogni volta che lo apri, e la tua scelta compare sotto App Window. Se il tuo simulatore non è ancora aperto, aprilo prima e poi sceglilo. Quando lo streaming parte, DayLink porta in primo piano da solo l'app che hai scelto, così ha la tua attenzione e disegna la sua immagine.</p></li>
+      <li><p><b>Scegli una frequenza dei fotogrammi.</b> Il selettore parte da 60 fps, e l'app ti avvisa se scegli una frequenza che il tuo schermo non può fornire. Per l'immagine più fluida, disattiva VSync nel tuo simulatore e imposta il suo limite dei fotogrammi pari o superiore alla frequenza che scegli qui.</p></li>
+      <li><p><b>Tocca Connect.</b> DayLink esegue i suoi controlli, e una scheda di configurazione nell'app mostra la configurazione mentre avviene. La primissima volta, DayLink chiede prima di configurare la connessione dei goggles: scegli Set it up, poi Sì nella richiesta di Windows. Quel passaggio unico permette a Windows di parlare con i goggles, e non ti verrà più chiesto su questo computer. Se i goggles restano in silenzio dopo quella prima configurazione, scollega il cavo, ricollegalo e tocca Connect un'altra volta. Poi i goggles mostrano il logo DayLink mentre lo streaming parte, e l'immagine passa al tuo schermo, in diretta.</p></li>
     </ol>
     <figure class="shot mid">
       <div class="frame"><img loading="lazy" decoding="async" src="../../../assets/help-picker-win.jpg" width="1300" height="483" alt="DayLink per Windows con il menu a tendina di App Window aperto, che elenca le app in esecuzione in quel momento"></div>
@@ -264,12 +264,8 @@
     </ul>
     <div class="about-row">
     <div class="notebox">
-      <p><b>Stop</b> termina solo lo streaming e lascia tutto pronto per la prossima volta. <b>Disconnect &amp; Reboot</b> si trova nella finestra About, sotto Troubleshooting. Riavvia i goggles e li riporta allo stato originale, proprio com'erano prima che ti connettessi. Il prossimo Connect configura tutto di nuovo.</p>
+      <p><b>Stop</b> termina solo lo streaming e lascia tutto pronto per la prossima volta. Per riportare i goggles allo stato originale, basta spegnerli e riaccenderli: ciò che DayLink configura sui goggles si annulla a ogni riavvio. Il prossimo Connect configura tutto di nuovo.</p>
     </div>
-    <figure class="shot slim">
-      <div class="frame"><img loading="lazy" decoding="async" src="../../../assets/help-about-win.jpg" width="720" height="1051" alt="La finestra About di DayLink su Windows, con i riconoscimenti open source e il pulsante Disconnect and Reboot sotto Troubleshooting"></div>
-      <figcaption>La finestra About. Attribuisce i crediti ai progetti open source su cui DayLink è costruito, e Disconnect &amp; Reboot sta sotto Troubleshooting, in fondo.</figcaption>
-    </figure>
     </div>
   </div>
 </section>
@@ -279,7 +275,7 @@
     <span class="eyebrow plain">Registri e supporto</span>
     <h2>I registri delle sessioni e come ottenere aiuto rapidamente</h2>
     <div class="col">
-      <p>Ogni sessione salva il proprio file di registro sul tuo PC mentre è attiva, nella cartella Logs dentro la cartella di DayLink sotto il tuo AppData utente, e ogni file si apre con un controllo che tutto ciò che serve a DayLink sia al suo posto. Il nome e la cartella del registro corrente compaiono anche sotto il registro nell'app, e il pulsante Open log folder ti porta dritto a essi. Se una sessione si blocca mai, il registro conserva comunque tutta la storia fino all'ultima riga.</p>
+      <p>Ogni sessione salva il proprio file di registro sul tuo PC mentre è attiva, nella cartella Logs dentro la cartella di DayLink sotto il tuo AppData utente. Il pulsante Open log folder, sotto il registro nell'app, ti porta dritto a essi, e Copy diagnostics si trova accanto. Se una sessione si blocca mai, il registro conserva comunque tutta la storia fino all'ultima riga.</p>
       <p>Se qualcosa ti ferma, usa prima <b>Copy diagnostics</b> nell'app. Mette un breve riepilogo negli appunti: le versioni dell'app e di Windows, le tue impostazioni e gli ultimi numeri della sessione. Incolla quel riepilogo nel <a href="../../support/">modulo di supporto</a> e allega il file di registro della sessione se puoi. È la via più veloce per una risposta, perché mostra esattamente dove le cose si sono fermate.</p>
     </div>
   </div>
@@ -309,11 +305,11 @@
       </div>
       <div class="t-item">
         <h3>DayLink non è riuscito a finire la configurazione dei goggles</h3>
-        <p>La prima volta che colleghi un paio di goggles, DayLink li configura da solo; vedrai <b>Setting up DayLink on the goggles…</b> mentre lavora. Se finisce su <b>DayLink could not finish setting up the goggles. Tap Connect to try again.</b> (DayLink non è riuscito a finire la configurazione dei goggles; tocca Connect per riprovare), tocca Connect e lascialo riprovare. Se DayLink dice che il lato goggles non vuole avviarsi, segui la sua riga: <b>Power the goggles off and back on, then tap Connect to try again.</b> (spegni i goggles, riaccendili e poi tocca Connect per riprovare).</p>
+        <p>La prima volta che colleghi un paio di goggles, DayLink li configura da solo, e una scheda di configurazione nell'app mostra i passaggi mentre si eseguono. Se finisce su <b>DayLink could not finish setting up the goggles. Tap Connect to try again.</b> (DayLink non è riuscito a finire la configurazione dei goggles; tocca Connect per riprovare), tocca Connect e lascialo riprovare. Se DayLink dice che il lato goggles non vuole avviarsi, segui la sua riga: <b>Power the goggles off and back on, then tap Connect to try again.</b> (spegni i goggles, riaccendili e poi tocca Connect per riprovare).</p>
       </div>
       <div class="t-item">
         <h3>Lo streaming si interrompe subito all'inizio</h3>
-        <p>Dai a Windows un momento la prima volta che i goggles vengono collegati, e consenti tutto ciò che chiede sul dispositivo. Poi apri la finestra About e usa <b>Disconnect &amp; Reboot</b> sotto Troubleshooting, aspetta che i goggles si riavviino, poi tocca di nuovo Connect.</p>
+        <p>Dai a Windows un momento la prima volta che i goggles vengono collegati, e consenti tutto ciò che chiede sul dispositivo. Poi ferma la sessione, spegni i goggles e riaccendili, ricollega il cavo e tocca di nuovo Connect.</p>
       </div>
       <div class="t-item">
         <h3>L'immagine si ripete o sembra a scatti a 100 fps</h3>
@@ -321,7 +317,7 @@
       </div>
       <div class="t-item">
         <h3>Il logo DayLink resta sullo schermo</h3>
-        <p>È la schermata iniziale di DayLink, e resta per circa <b>cinque secondi</b> mentre lo streaming si avvia, poi l'immagine passa al tuo schermo. Se il logo resta ben oltre, ferma la sessione, scollega il cavo, ricollegalo e tocca di nuovo Connect. Se resta ancora bloccato, apri la finestra About e usa <b>Disconnect &amp; Reboot</b> sotto Troubleshooting, aspetta che i goggles si riavviino, poi tocca di nuovo Connect.</p>
+        <p>È la schermata iniziale di DayLink. Si mostra mentre lo streaming si avvia, poi l'immagine passa al tuo schermo. Se il logo resta ben oltre qualche secondo, ferma la sessione, scollega il cavo, ricollegalo e tocca di nuovo Connect. Se resta ancora bloccato, spegni i goggles e riaccendili, aspetta che si riavviino, poi tocca di nuovo Connect.</p>
       </div>
       <div class="t-item">
         <h3>Windows fa domande sui goggles quando li collego</h3>
@@ -329,7 +325,7 @@
       </div>
       <div class="t-item">
         <h3>I tuoi goggles hanno un firmware diverso</h3>
-        <p>DayLink è testato con il firmware <b>01.00.1600</b> dei Goggles 3. Con un'altra versione proverà comunque, e l'app ti dirà chiaramente che la combinazione non è testata. DayLink legge il firmware quando ti connetti e lo mostra nell'app. Nei goggles, la versione si trova sotto Settings, poi About.</p>
+        <p>DayLink funziona con il firmware <b>01.00.1600</b> dei Goggles 3 e controlla la versione quando ti connetti. Con qualsiasi altra versione non si connetterà, e ti dirà la versione che ha trovato. Nei goggles, la versione si trova sotto Settings, poi About.</p>
       </div>
     </div>
   </div>
