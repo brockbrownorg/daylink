@@ -23,7 +23,7 @@ const STRINGS = {
    "The first time it opens, DayLink asks for Screen Recording. Flip the DayLink toggle in the Settings pane it takes you to, and DayLink restarts itself onto Ready. Then plug the Goggles 3 into the Mac with a USB data cable, open Uncrashed, and tap Connect."
   ],
   "stepsWin": [
-   "Open the file the download saves, DayLink-0.9-Windows.exe, and step through the installer. It puts DayLink on this computer for your Windows user account, with a DayLink shortcut on your Desktop and in the Start Menu.",
+   "Open the zip the download saves, DayLink-0.9-Windows.zip. Inside are a README with instructions and the installer, DayLink-0.9-Windows.exe. Run the installer. It puts DayLink on this computer for your Windows user account, with a DayLink shortcut on your Desktop and in the Start Menu.",
    "If Windows SmartScreen stops the installer, choose More info, then Run anyway. The Windows build is not signed yet; a signed build is on the way.",
    "Open DayLink from the Desktop shortcut. The first time you tap Connect, DayLink asks to set up the goggles connection: choose Set it up, then Yes on the Windows prompt. Then plug the Goggles 3 in with a USB data cable, open Uncrashed, and tap Connect."
   ]
@@ -41,7 +41,7 @@ const STRINGS = {
    "La primera vez que se abre, DayLink pide Screen Recording. Activa el interruptor de DayLink en el panel de Settings al que te lleva, y DayLink se reinicia solo hasta Ready. Después conecta las Goggles 3 al Mac con un cable de datos USB, abre Uncrashed y toca Connect."
   ],
   "stepsWin": [
-   "Abre el archivo que guarda la descarga, DayLink-0.9-Windows.exe, y sigue el instalador. Pone DayLink en esta computadora para tu cuenta de usuario de Windows, con un acceso directo a DayLink en tu escritorio y en el menú Inicio.",
+   "Abre el archivo zip que guarda la descarga, DayLink-0.9-Windows.zip. Dentro hay un README con instrucciones y el instalador, DayLink-0.9-Windows.exe. Ejecuta el instalador. Pone DayLink en esta computadora para tu cuenta de usuario de Windows, con un acceso directo a DayLink en tu escritorio y en el menú Inicio.",
    "Si SmartScreen de Windows detiene el instalador, elige Más información y luego Ejecutar de todos modos. La versión de Windows aún no está firmada; una versión firmada está en camino.",
    "Abre DayLink desde el acceso directo del escritorio. La primera vez que toques Connect, DayLink te pide configurar la conexión de las gafas: elige Set it up y luego Sí en el aviso de Windows. Después conecta las Goggles 3 con un cable de datos USB, abre Uncrashed y toca Connect."
   ]
@@ -59,7 +59,7 @@ const STRINGS = {
    "La première fois qu'il s'ouvre, DayLink demande Screen Recording. Basculez l'interrupteur DayLink dans le panneau Settings auquel il vous emmène, et DayLink redémarre tout seul et arrive sur Ready. Branchez ensuite les Goggles 3 au Mac avec un câble de données USB, ouvrez Uncrashed, et appuyez sur Connect."
   ],
   "stepsWin": [
-   "Ouvrez le fichier que le téléchargement enregistre, DayLink-0.9-Windows.exe, et suivez l'installateur. Il place DayLink sur cet ordinateur pour votre compte utilisateur Windows, avec un raccourci DayLink sur le Bureau et dans le menu Démarrer.",
+   "Ouvrez le fichier zip que le téléchargement enregistre, DayLink-0.9-Windows.zip. Il contient un README avec les instructions et l'installateur, DayLink-0.9-Windows.exe. Lancez l'installateur. Il place DayLink sur cet ordinateur pour votre compte utilisateur Windows, avec un raccourci DayLink sur le Bureau et dans le menu Démarrer.",
    "Si SmartScreen de Windows arrête l'installateur, choisissez Plus d'infos, puis Exécuter quand même. La version Windows n'est pas encore signée ; une version signée est en route.",
    "Ouvrez DayLink depuis le raccourci du Bureau. La première fois que vous touchez Connect, DayLink vous propose de configurer la connexion des lunettes : choisissez Set it up, puis Oui à l'invite Windows. Branchez ensuite les Goggles 3 avec un câble de données USB, ouvrez Uncrashed et touchez Connect."
   ]
@@ -77,7 +77,7 @@ const STRINGS = {
    "Beim ersten Öffnen bittet DayLink um Screen Recording. Aktiviere den DayLink Schalter in der Settings Ansicht, zu der es dich bringt, und DayLink startet von selbst neu auf Ready. Steck dann die Goggles 3 mit einem USB-Datenkabel in den Mac, öffne Uncrashed und tippe auf Connect."
   ],
   "stepsWin": [
-   "Öffne die Datei, die der Download speichert, DayLink-0.9-Windows.exe, und folge dem Installationsprogramm. Es legt DayLink auf diesem Computer für dein Windows Benutzerkonto an, mit einer DayLink Verknüpfung auf dem Desktop und im Startmenü.",
+   "Öffne die Zip Datei, die der Download speichert, DayLink-0.9-Windows.zip. Darin sind eine README mit Anleitung und das Installationsprogramm, DayLink-0.9-Windows.exe. Starte das Installationsprogramm. Es legt DayLink auf diesem Computer für dein Windows Benutzerkonto an, mit einer DayLink Verknüpfung auf dem Desktop und im Startmenü.",
    "Wenn Windows SmartScreen das Installationsprogramm stoppt, wähle Weitere Informationen und dann Trotzdem ausführen. Die Windows Version ist noch nicht signiert; eine signierte Version ist unterwegs.",
    "Öffne DayLink über die Verknüpfung auf dem Desktop. Beim ersten Tippen auf Connect bittet DayLink darum, die Verbindung zur Brille einzurichten: Wähle Set it up und dann Ja in der Windows Abfrage. Steck dann die Goggles 3 mit einem USB-Datenkabel an, öffne Uncrashed und tippe auf Connect."
   ]
@@ -95,7 +95,7 @@ const STRINGS = {
    "Na primeira vez que abre, o DayLink pede o Screen Recording. Ative a chave do DayLink no painel de Settings para onde ele leva você, e o DayLink se reinicia sozinho já no estado Ready. Depois conecte os Goggles 3 ao Mac com um cabo de dados USB, abra o Uncrashed e toque em Connect."
   ],
   "stepsWin": [
-   "Abra o arquivo que o download salva, DayLink-0.9-Windows.exe, e siga o instalador. Ele coloca o DayLink neste computador para a sua conta de usuário do Windows, com um atalho do DayLink na Área de Trabalho e no menu Iniciar.",
+   "Abra o arquivo zip que o download salva, DayLink-0.9-Windows.zip. Dentro há um README com instruções e o instalador, DayLink-0.9-Windows.exe. Execute o instalador. Ele coloca o DayLink neste computador para a sua conta de usuário do Windows, com um atalho do DayLink na Área de Trabalho e no menu Iniciar.",
    "Se o SmartScreen do Windows parar o instalador, escolha Mais informações e depois Executar assim mesmo. A versão para Windows ainda não é assinada; uma versão assinada está a caminho.",
    "Abra o DayLink pelo atalho da Área de Trabalho. Na primeira vez que tocar em Connect, o DayLink pede para configurar a conexão dos óculos: escolha Set it up e depois Sim no aviso do Windows. Depois conecte os Goggles 3 com um cabo de dados USB, abra o Uncrashed e toque em Connect."
   ]
@@ -113,7 +113,7 @@ const STRINGS = {
    "La prima volta che si apre, DayLink chiede Screen Recording. Attiva l'interruttore di DayLink nel pannello Settings a cui ti porta, e DayLink si riavvia da solo su Ready. Poi collega i Goggles 3 al Mac con un cavo dati USB, apri Uncrashed e tocca Connect."
   ],
   "stepsWin": [
-   "Apri il file salvato dal download, DayLink-0.9-Windows.exe, e segui l'installazione guidata. Installa DayLink su questo computer per il tuo account utente Windows, con un collegamento a DayLink sul Desktop e nel menu Start.",
+   "Apri il file zip salvato dal download, DayLink-0.9-Windows.zip. Dentro ci sono un README con le istruzioni e il programma di installazione, DayLink-0.9-Windows.exe. Avvia il programma di installazione. Installa DayLink su questo computer per il tuo account utente Windows, con un collegamento a DayLink sul Desktop e nel menu Start.",
    "Se SmartScreen di Windows ferma l'installazione, scegli Ulteriori informazioni e poi Esegui comunque. La versione Windows non è ancora firmata; una versione firmata è in arrivo.",
    "Apri DayLink dal collegamento sul Desktop. La prima volta che tocchi Connect, DayLink chiede di configurare la connessione degli occhiali: scegli Set it up e poi Sì nella richiesta di Windows. Poi collega i Goggles 3 con un cavo dati USB, apri Uncrashed e tocca Connect."
   ]
@@ -121,7 +121,7 @@ const STRINGS = {
 };
 const S = STRINGS[document.documentElement.lang] || STRINGS.en;
 const MAC_FILE = "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Mac.pkg";
-const WIN_FILE = "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Windows.exe";
+const WIN_FILE = "https://github.com/brockbrownorg/daylink/releases/download/v0.9/DayLink-0.9-Windows.zip";
 
 const $ = id => document.getElementById(id);
 let version = null;
